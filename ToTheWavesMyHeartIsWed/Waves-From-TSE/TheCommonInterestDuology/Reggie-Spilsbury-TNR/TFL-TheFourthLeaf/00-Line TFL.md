@@ -23,7 +23,7 @@ In April 1963 Gamma, the old female the Martin has kept since before 1954, dies.
 
 ## Reading order
 
-1. 01-TFL_Gross_Findings *(up to and including "He said something else to me on that step.")*
+1. 01-TFL_Gross_Findings *(up to and including "He said something else to me on that step."; the rest is an alternate)*
 2. 01b-TFL_Unblinded
 3. 02-TFL_Terms_of_Appointment
 4. 03-TFL_Collateral_History *(Marguerite's POV)*

@@ -131,7 +131,7 @@ The same format as `../Modern AU/`'s line files, with three additions (marked **
 - **New: borrowed files.** `*(from the TSE line)*` means the file belongs to another line but is read here too. It's listed, and owned, in its own line's file.
 - **New: part of a file.** `*(up to "…")*` reads a file up to, not including, the paragraph or heading that starts with or contains the quoted text; `*(up to and including "…")*` keeps that paragraph; `*(from "…")*` starts there. A quoted `## X` heading matches that heading line exactly. A file may appear more than once in one reading order this way (Discontinuation splits three files so that inserts are read where they belong).
 - **Not in the reading sequence:** a bulleted list, `- name: *alternate*, …`, `- name: *retired draft*, …` or `- name: *reference*, …`. Alternates go in an "Alternates" section at the end of the book (or of their section); retired drafts and reference notes are left out.
-- **New: the remainder of a split file as an alternate.** TFL reads 01 *Gross Findings* only up to the divergence; the rest of 01 goes in the Alternates section. The build does this for TFL 01 (the only case so far).
+- **New: the remainder of a split file as an alternate.** Add `the rest is an alternate` to an `up to` note, and the build puts the rest of that file in the Alternates section. TFL 01 *Gross Findings* is the only case so far: read up to the divergence, then 01b.
 
 ## 4. Settled
 
