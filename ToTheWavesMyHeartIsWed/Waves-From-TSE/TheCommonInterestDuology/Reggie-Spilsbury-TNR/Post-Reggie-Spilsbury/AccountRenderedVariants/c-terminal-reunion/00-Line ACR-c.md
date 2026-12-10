@@ -22,7 +22,7 @@ Pascual married Dr Marguerite Sealy in 1962. In the spring of 1970 Alec wrote a 
 ## Reading order
 
 1. 05c-ACR_Reply_Paid
-2. 06c-ACR_Not_for_Circulation (Peter Ansell's POV)
+2. 06c-ACR_Not_for_Circulation *(Peter Ansell's POV)*
 3. 07c-ACR_For_Information
 
 All three are only in a past chat so far. Take exact filenames from the downloaded files.

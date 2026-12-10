@@ -44,7 +44,7 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 **Charles**
 
-13. 20j-ACR_Omitted_Variable (1977)
+13. 20j-ACR_Omitted_Variable *(1977)*
 14. 21j-ACR_Sensitivity_Analysis
 
 **Cambridge interludes** (side pieces, 1978–82, comic, set in and around the College Combination Room; suggested here as a section rather than at 19j, Line Map §5.7)
@@ -59,10 +59,10 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 **Alec, and the symposia**
 
-15. 22j-ACR_Inter-Observer_Agreement (Penhale's symposium, 1983)
+15. 22j-ACR_Inter-Observer_Agreement *(Penhale's symposium, 1983)*
 16. 23j-ACR_Time_Series
-17. 24j-ACR_Meta-Analysis (Frances's symposium, 1985)
-18. 25j-ACR_Type_II_Error (Reggie's symposium, 1986)
+17. 24j-ACR_Meta-Analysis *(Frances's symposium, 1985)*
+18. 25j-ACR_Type_II_Error *(Reggie's symposium, 1986)*
 19. 26j-ACR_Lost_to_Follow-Up
 
 **The wedding**
@@ -82,7 +82,7 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 **Coda**
 
-22. 29j-ACR_Resighting (Reggie dies in 1999; Charles is found in 2003)
+22. 29j-ACR_Resighting *(Reggie dies in 1999; Charles is found in 2003)*
 
 ## Branches off this line
 

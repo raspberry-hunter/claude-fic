@@ -25,11 +25,11 @@ On 19 May 1954 Charles Cholmondeley took Monty to sea with Reggie's chart of the
 
 **Main sequence** (folder `main/`)
 
-1. 01k-ACR_Search_Effort (1954 – March 1957)
-2. 02k-ACR_Encounter_History (1957–72)
-3. 03k-ACR_Known_Fate (the Christmas 1977 reveal)
+1. 01k-ACR_Search_Effort *(1954 – March 1957)*
+2. 02k-ACR_Encounter_History *(1957–72)*
+3. 03k-ACR_Known_Fate *(the Christmas 1977 reveal)*
 4. 04k-ACR_Response_Rate
-5. 05k-ACR_Home_Range (Charles's POV)
+5. 05k-ACR_Home_Range *(Charles's POV)*
 6. 06k-ACR_Founder_Effect
 7. 07k-ACR_Recruitment
 8. 08k-ACR_Open_Population

@@ -23,12 +23,12 @@ Clement Nembhard was born at the Bay, the son of a pot fisherman. He went to Eng
 
 ## Reading order
 
-1. 09h-ACR_In_Case_of_Need (the referee's report, then letters)
-2. 10h-ACR_By_Return (the visit)
-3. 11h-ACR_Next_of_Kin (Christmas; telling his children)
-4. 12h-ACR_Value_Received (the homecoming, January 1974)
-5. 13h-ACR_Status_Enquiry (Kate and Peter visit)
-6. 14h-ACR_Accommodation_Bill (the Desmond con as a heist)
+1. 09h-ACR_In_Case_of_Need *(the referee's report, then letters)*
+2. 10h-ACR_By_Return *(the visit)*
+3. 11h-ACR_Next_of_Kin *(Christmas; telling his children)*
+4. 12h-ACR_Value_Received *(the homecoming, January 1974)*
+5. 13h-ACR_Status_Enquiry *(Kate and Peter visit)*
+6. 14h-ACR_Accommodation_Bill *(the Desmond con as a heist)*
 
 All six are only in a past chat so far. Take exact filenames from the downloaded files.
 

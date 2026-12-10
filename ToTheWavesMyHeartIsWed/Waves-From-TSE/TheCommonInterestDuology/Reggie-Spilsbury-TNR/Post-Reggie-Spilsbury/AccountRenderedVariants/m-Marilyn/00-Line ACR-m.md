@@ -26,11 +26,11 @@ Since then he has left the Martin for a post in Cambridge, where he is happier t
 1. 08m-ACR_Female_Choice
 2. 09m-ACR_Goodness_of_Fit
 3. 10m-ACR_Re-pairing
-4. 11m-ACR_Sensitization (the Strasbourg wedding)
-5. 11m2-ACR_Free-Ranging (the Sunday after)
-6. 11m3-ACR_Carryover_Effect (the trip home with the Bertrams)
+4. 11m-ACR_Sensitization *(the Strasbourg wedding)*
+5. 11m2-ACR_Free-Ranging *(the Sunday after)*
+6. 11m3-ACR_Carryover_Effect *(the trip home with the Bertrams)*
 7. 12m-ACR_Proximity_Maintenance
-8. 13m-ACR_Joint_Distribution (Huntingdon register office, December 1984)
+8. 13m-ACR_Joint_Distribution *(Huntingdon register office, December 1984)*
 
 ## Branches off this line
 

@@ -25,16 +25,16 @@ In April 1963 Gamma, the old female the Martin has kept since before 1954, dies.
 
 1. 01b-TFL_Unblinded
 2. 02-TFL_Terms_of_Appointment
-3. 03-TFL_Collateral_History (Marguerite's POV)
+3. 03-TFL_Collateral_History *(Marguerite's POV)*
 4. 04-TFL_Enclosures
-5. 05-TFL_In_Company (Alec's POV)
+5. 05-TFL_In_Company *(Alec's POV)*
 6. 06-TFL_Resident
-7. 07-TFL_Freely_Pass (Pascual's POV)
+7. 07-TFL_Freely_Pass *(Pascual's POV)*
 8. 08-TFL_In_Discussion
 9. 09-TFL_Personal_Communication
-10. 10-TFL_Signatories (Hester's POV)
-11. 11-TFL_Indeterminate (rotating POV)
-12. 12-TFL_Continuous_Service (Alec's POV)
+10. 10-TFL_Signatories *(Hester's POV)*
+11. 11-TFL_Indeterminate *(rotating POV)*
+12. 12-TFL_Continuous_Service *(Alec's POV)*
 
 **To check:** 01b diverges from 01 *Gross Findings* at half past midnight and replaces everything after. If 01b doesn't include the evening before that, the book should read 01 up to half past midnight, then 01b. If it does, 01 is an alternate.
 

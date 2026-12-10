@@ -29,11 +29,11 @@ Pascual married Dr Marguerite Sealy in 1962. In 1970 she found trouble with Regg
 2. 10g-ACR_Refer_to_Drawer
 3. 11g-ACR_Cleared
 4. 12g-ACR_Closing_Balance
-5. 13g-ACR_Pin_Money (Marcia's POV of the wedding)
+5. 13g-ACR_Pin_Money *(Marcia's POV of the wedding)*
 6. 14g-ACR_Joint_Account
 7. 15g-ACR_Compound_Interest
 8. 16g-ACR_Reconciliation
-9. 17g-ACR_Credit_Limit (Ike's POV)
+9. 17g-ACR_Credit_Limit *(Ike's POV)*
 
 **g1: Samuel Grant** (folder `g1/`)
 
@@ -42,9 +42,9 @@ Pascual married Dr Marguerite Sealy in 1962. In 1970 she found trouble with Regg
 **g2: Sammy Tillerman** (folder `g2/`)
 
 1. 18g2-ACR_Foreign_Exchange
-2. 20g2-ACR_Joint_Names (June 1998; read before 19g2)
-3. 19g2-ACR_Account_Rendered (letters; Reggie's death and his last letter to Pearl)
-4. 24g-ACR_Promissory_Note (Ike's POV on Reggie's death)
+2. 20g2-ACR_Joint_Names *(June 1998; read before 19g2)*
+3. 19g2-ACR_Account_Rendered *(letters; Reggie's death and his last letter to Pearl)*
+4. 24g-ACR_Promissory_Note *(Ike's POV on Reggie's death)*
 
 **g2, Marcia's installments** (1968–2000s, Marcia's POV, running alongside 15g–19g2 in time). Where they go is still to decide (Line Map §5.6). The current suggestion is a section at the end:
 

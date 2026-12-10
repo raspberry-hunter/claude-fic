@@ -26,13 +26,13 @@ In 1957 Reggie sent Alec away, after giving the evidence against him at the lice
 **f: *Windfall***
 
 1. 09f-ACR_Windfall
-2. 10f-ACR_Remarks (side piece: the students' view)
+2. 10f-ACR_Remarks *(side piece: the students' view)*
 
 **f2: the kiss isn't interrupted**
 
 1. 09f2-ACR_On_Demand
-2. 09f2x-ACR_Remarks (side piece: Baptiste's view of the same night)
-3. 09f2y-ACR_Countersigned (continuation: Pascual at dawn the next morning)
+2. 09f2x-ACR_Remarks *(side piece: Baptiste's view of the same night)*
+3. 09f2y-ACR_Countersigned *(continuation: Pascual at dawn the next morning)*
 
 **f3: the shoulder rub and falling asleep**
 
@@ -56,8 +56,8 @@ Alternates, at the end of the section: 09f3b-ACR_Sound (comic denial over four n
 
 1. 09f8-ACR_Reversing_Entry
 2. 10f8-ACR_Normal_Range
-3. 10f8x-ACR_None_of_Ours (side piece: the students' view)
-4. 11f8-ACR_Steady_State (the year after)
+3. 10f8x-ACR_None_of_Ours *(side piece: the students' view)*
+4. 11f8-ACR_Steady_State *(the year after)*
 
 In the past chats so far, and not yet in the Project: 10f, 09f2x, 09f2y, 09f3b, 09f5, 09f6, 09f7, 11f8. Take exact filenames from the downloaded files.
 

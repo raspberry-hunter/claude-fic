@@ -27,9 +27,9 @@ John Weald's family arranged a match for him with Nora Benfield in the summer of
 3. 05-DFLN_In_Duplicate
 4. 06-DFLN_Joint_Reading
 5. 07-DFLN_Revised_Estimate
-6. 08-DFLN_Not_Struck_Out (Alec's POV)
-7. 09b-DFLN_Paragraph_Nine (the wedding; consistent with TNR 15)
-8. 10-DFLN_Uncontrolled (Alec's POV, the wedding week; companion to TNR 15)
+6. 08-DFLN_Not_Struck_Out *(Alec's POV)*
+7. 09b-DFLN_Paragraph_Nine *(the wedding; consistent with TNR 15)*
+8. 10-DFLN_Uncontrolled *(Alec's POV, the wedding week; companion to TNR 15)*
 
 **Not in the book (alternate):** 09-DFLN_Cohabitation. The first version of the wedding, superseded by 09b, and kept as "one of the speeches Reggie discarded."
 
