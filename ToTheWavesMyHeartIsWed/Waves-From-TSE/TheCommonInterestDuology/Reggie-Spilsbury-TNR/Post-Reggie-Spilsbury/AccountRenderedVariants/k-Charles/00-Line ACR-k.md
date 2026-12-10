@@ -47,7 +47,7 @@ Two books (C, 10 December 2026): the main sequence with the ending it assumes, t
 
 1. 10k-ACR_Survivorship
 
-### Book 2: *ACR k line: the other endings* (title to choose: it should say what's in it)
+### Book 2: *Terminal Events* (the other endings: k2, k3, k4; title C, 10 December 2026)
 
 *Previously:* *(To write: the k line up to 09k; these endings change events from 1999 on.)*
 
