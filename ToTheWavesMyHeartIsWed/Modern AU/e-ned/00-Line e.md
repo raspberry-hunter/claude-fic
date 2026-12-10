@@ -9,7 +9,7 @@ status: finished (C: 31e "a great cap"; 32e closes it)
 
 # e line: Ned
 
-> Draft written when the folder was set up (8 December 2026). The "Previously" note in particular is Claude's first attempt, from the rulings and the bible rather than a fresh read of the text: check it against the installments before it goes into a book.
+> Draft written when the folder was set up (8 December 2026). The "Previously" note was checked against the installments on 9 December 2026 and corrected; C hasn't reviewed it yet.
 
 ## Where it comes from
 
@@ -17,7 +17,7 @@ Branches inside 25, at the birth of Reggie and Frances's second child. In this l
 
 ## Previously
 
-Reggie and Frances got together in April 2026, five years to the day after they first met in the Botanic Garden, and started trying for a second child. They have Iris, now four. In May 2027 Frances is in labour at the Rosie, with Reggie in the room this time. Everything in 25 happens as written up to the moment the baby arrives: "And there he was."
+Reggie and Frances got together on 24 April 2026, on the bench in the Botanic Garden where they had first met five years to the day before, and started trying for a second child straight away. They are bringing up Iris (born April 2023, and now four; Reggie is her legal father) in a house off Mill Road in Cambridge. In May 2027 Frances is in labour at the Rosie, with Reggie in the room this time. Everything in 25 happens as written up to the moment the baby arrives: "And there he was."
 
 ## Reading order
 

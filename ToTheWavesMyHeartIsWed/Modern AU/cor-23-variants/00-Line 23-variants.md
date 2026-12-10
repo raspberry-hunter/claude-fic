@@ -9,7 +9,7 @@ status: b–i written; each is a short alternate
 
 # The 23 variants
 
-> Draft written when the folder was set up (8 December 2026). The "Previously" note in particular is Claude's first attempt, from the rulings and the bible rather than a fresh read of the text: check it against the installments before it goes into a book.
+> Draft written when the folder was set up (8 December 2026). The "Previously" note was checked against the installments on 9 December 2026 and corrected; C hasn't reviewed it yet.
 
 ## Where it comes from
 
@@ -17,7 +17,7 @@ Alternate ways for Reggie and Frances to get together, replacing 23 (and sometim
 
 ## Previously
 
-See each variant below. The shared background: By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger.
+See each variant below. The shared background: By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers.
 
 ## Reading order
 
@@ -25,7 +25,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* An experiment: 23 and 24 rewritten blind from the same prompt, without reading the originals, to see how much they repeat. Not to be revised.
 
-*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. 22 ends with Reggie rubbing the knots out of Frances's neck, and thinking: *oh crap.*
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers. 22 ends with Reggie rubbing the knots out of Frances's neck, and thinking: *Oh, bugger.*
 
 1. 23b-COR Informative Censoring
 2. 24b-COR Stopping for Benefit
@@ -34,7 +34,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* Reggie means to stop touching Frances, but can't stop giving her neck rubs.
 
-*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. 22 ends with Reggie rubbing the knots out of Frances's neck, and thinking: *oh crap.*
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers. 22 ends with Reggie rubbing the knots out of Frances's neck, and thinking: *Oh, bugger.*
 
 1. 23c-COR Protocol Deviation
 2. EXTRA-23c-1 Source Data *(extra · side piece)*
@@ -43,7 +43,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* One bed at a wedding, with Iris away.
 
-*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. 22 ends with Reggie rubbing the knots out of Frances's neck, and thinking: *oh crap.*
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers. 22 ends with Reggie rubbing the knots out of Frances's neck, and thinking: *Oh, bugger.*
 
 1. 23d-COR Allocation Concealment
 2. 24d-COR Dose Escalation
@@ -52,7 +52,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* Priya's wedding, neither of them aware of anything.
 
-*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. In this version the neck rub at the end of 22 never happens (Frances books a physio), so neither of them has a clue.
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers. In this version the neck rub at the end of 22 never happens (Frances books a physio instead), so neither of them has a clue.
 
 1. 23f-COR Sensitivity Analysis
 
@@ -60,7 +60,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* Fake dating at a York methods meeting.
 
-*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. In this version the neck rub at the end of 22 never happens (Frances books a physio), so neither of them has a clue.
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers. In this version the neck rub at the end of 22 never happens: Reggie is in London that Thursday, and Frances sees to her neck with a bag of frozen peas. Neither of them has a clue.
 
 1. 23g-COR Matching Placebo
 2. EXTRA-23g-1 Hawthorne Effect *(extra · side piece)*
@@ -78,7 +78,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* Iris asks for Mummy and Daddy in the big bed, and decides to make them.
 
-*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. In this version the neck rub at the end of 22 never happens (Frances books a physio), so neither of them has a clue.
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born 19 April 2023) together for two and a half years, in Frances's flat in Cambridge, with Reggie in the box room. Reggie is Iris's legal father, by agreement from the start, not a donor. They are not a couple, though everyone assumes they are. Reggie works three days a week for Martingale, Frances is back at the trials unit full-time, and Bryony is the nanny. On the statistics board, where they first met as thirdline and setter, they still answer each other's threads as if they were strangers. In this version the neck rub at the end of 22 never happens, so neither of them has a clue.
 
 1. 23h-COR Patient Preference
 
@@ -86,7 +86,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 *What changes:* Frances comes home to find Reggie asleep in her bed.
 
-*Previously:* As in 23h, up to the night Frances comes home late: Iris has been campaigning for family hugs and the big bed, and both of them have been pining without admitting it.
+*Previously:* As in 23h, up to the mistletoe: Iris has been campaigning for family hugs and the big bed, and they have negotiated her down to a kiss on the cheek, twice a day, in the doorway of the big bedroom. Both of them have been pining without admitting it. From here, the rest of 23h doesn't happen; instead Frances comes home late from Leeds.
 
 1. 23i-COR Unscheduled Visit
 2. EXTRA-23i-1 Observer Bias *(extra · side piece)*

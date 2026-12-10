@@ -375,7 +375,7 @@ Existing filenames stay as they are, since everything refers to them.
 ### 4.1 The move
 
 1. **Copy the 211 docs out of the Project exactly, not by retyping.** Done 8 December 2026: all 215 Project docs were downloaded from the Project's docs list on claude.ai with a SHA-256 checksum each, every checksum verified, and `tools/import_project_docs.py` placed the 211 modern-AU files using `tools/file-manifest.csv`. Each file is byte for byte what was in the Project, apart from `line:` and `kind:` added to its front matter.
-2. Write a line file (§3.1) and a rulings file (§4.5) for each folder. (Done 8 December 2026: drafts of all 13 of each are in the folder. The "Previously" notes need checking against the text.)
+2. Write a line file (§3.1) and a rulings file (§4.5) for each folder. (Done 8 December 2026: drafts of all 13 of each are in the folder. The "Previously" notes were checked against the text on 9 December 2026 and corrected; they await C's review.)
 3. After the move, the Project can be slimmed down to what a chat needs: the bible, the Writing Rules, this map, and whatever line is being worked on.
 
 ### 4.2 Front matter

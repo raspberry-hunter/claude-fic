@@ -9,7 +9,7 @@ status: open
 
 # Main line: No Competing Interests, Expression of Concern, Correspondence
 
-> Draft written when the folder was set up (8 December 2026). The "Previously" note in particular is Claude's first attempt, from the rulings and the bible rather than a fresh read of the text: check it against the installments before it goes into a book.
+> Draft written when the folder was set up (8 December 2026). The "Previously" note was checked against the installments on 9 December 2026 and corrected; C hasn't reviewed it yet.
 
 ## Where it comes from
 

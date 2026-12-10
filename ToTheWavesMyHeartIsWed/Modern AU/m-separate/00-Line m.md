@@ -9,7 +9,7 @@ status: open (last written: 43m)
 
 # m line: they separate for good
 
-> Draft written when the folder was set up (8 December 2026). The "Previously" note in particular is Claude's first attempt, from the rulings and the bible rather than a fresh read of the text: check it against the installments before it goes into a book.
+> Draft written when the folder was set up (8 December 2026). The "Previously" note was checked against the installments on 9 December 2026 and corrected; C hasn't reviewed it yet.
 
 ## Where it comes from
 
@@ -17,7 +17,7 @@ Branches from the l line after 23l. In the l line the washout works and they rec
 
 ## Previously
 
-Alec Spilsbury (in this line a woman) and Reggie Tar married in January 2018. In 2019 Reggie asked for a child; Alec was pregnant when the Limen file came out, and didn't tell him before the brutal conversation that ended the marriage. Reggie left, then came back for the baby. Jonah was born in March 2020, and lockdown meant Reggie had to move in: the newborn months, a long-overdue row, Alec starting therapy, Alec going back to work early. In March 2021 they agreed on a planned "washout": Reggie moved back to his own flat on 29 March until 17 May, to find out whether what they'd learned held when they weren't stuck together. Frances (setter on the board, whom Reggie has never met and still thinks of as possibly a man) has just had a positive IVF result.
+**Alec is a woman here: Dr Alec Spilsbury, a neurologist.** She and Reggie Tar married in January 2018. In June 2019 Reggie asked for a child, and she said yes. That September the pilot result she had hidden from him since 2016 came out, and he left her. She was eleven weeks pregnant, and hadn't told him. He found out a few days later, from a message, and came back for the pregnancy and the baby, though not to live: by the winter he had a flat of his own in Kentish Town. Jonah was born on 11 March 2020, and lockdown meant Reggie had to move in: the newborn months, a long-overdue row, Alec starting therapy, Alec going back to work early so that Reggie could take the rest of the leave. In March 2021 they agreed on a planned "washout": Reggie went back to his own flat from 29 March until 17 May, to find out whether what they'd learned held when they weren't stuck together. On the statistics board, setter (whom Reggie has never met, and takes for a man) is waiting on the result of a third IVF cycle, due on the Thursday.
 
 ## Reading order
 
