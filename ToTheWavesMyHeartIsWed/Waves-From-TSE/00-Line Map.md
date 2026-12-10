@@ -82,7 +82,7 @@ Folders are relative to `Waves-From-TSE/`. **ARV** is `TheCommonInterestDuology/
 | acr-h | (to decide) | `ARV/h-Clement/` | 6 | 70,254 | |
 | acr-i | (to decide) | `ARV/i-Alec-lives-Reggie-healing/` | 15 | 138,651 | |
 | acr-j | (to decide) | `ARV/j-Frances/` | 36 | 286,669 | two books: 08j–21j, then the rest; 22 installments, 14 side pieces |
-| acr-k | (to decide) | `ARV/k-Charles/` | 16 | 165,904 | two books: 01k–09k and the k ending, then the other endings, *Terminal Events* |
+| acr-k | (to decide) | `ARV/k-Charles/` | 16 | 165,904 | two books: 01k–09k and the k ending, then the other endings, *Part 2: Terminal Events* |
 | acr-m | (to decide) | `ARV/m-Marilyn/` | 8 | 84,051 | |
 | ff | *Fellow Feeling* | `RST/Post-Reggie-Spilsbury/FF-FellowFeeling/` | 16 | 139,517 | |
 
@@ -176,7 +176,7 @@ The same format as `../Modern AU/`'s line files, with three additions (marked **
 
 - The 135,000-word limit is a guide, not a hard rule: Kindle copes because each installment is its own file inside the EPUB.
 - **j:** two books. Part 1 is 08j–21j (125k); Part 2 is the Cambridge interludes, 22j–26j, the wedding, *Other eyes* and the coda (162k).
-- **k:** two books. Part 1 is 01k–09k and the k ending, 10k (117k). The other endings (k2, k3, k4; 53k) are a book of their own, *Terminal Events* (no subtitle).
+- **k:** two books. Part 1 is 01k–09k and the k ending, 10k (117k). The other endings (k2, k3, k4; 53k) are a book of their own, *ACR k line, Part 2: Terminal Events*.
 - **g:** two books. Part 1 runs to Reggie's death: 09g–17g, 18g2, 20g2, 19g2 (109k). Part 2 has the other installments: 24g, then Marcia's 21g–23g (43k). The g1 ending, 18g *In Credit* (Samuel Grant), is retired as `x18g-ACR_In_Credit`: kept, but not in a book.
 
 ## 5. Still open
