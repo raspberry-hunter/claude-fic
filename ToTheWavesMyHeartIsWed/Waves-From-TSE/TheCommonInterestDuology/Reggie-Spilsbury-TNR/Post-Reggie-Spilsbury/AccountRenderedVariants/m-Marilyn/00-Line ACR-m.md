@@ -1,7 +1,7 @@
 ---
 title: ACR m line
 line: acr-m
-book_title: (to be decided; statistics or primate-research term)
+book_title: Account Rendered, m line
 branches_from: 07i-ACR_Balance_Struck
 branch_point: after 07i; a sibling of the j line
 status: open

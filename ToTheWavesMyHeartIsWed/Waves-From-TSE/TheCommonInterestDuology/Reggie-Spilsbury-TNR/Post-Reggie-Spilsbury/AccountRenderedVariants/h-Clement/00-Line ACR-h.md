@@ -1,7 +1,7 @@
 ---
 title: ACR h line
 line: acr-h
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, h line
 branches_from: 08d-ACR_Per_Pro
 branch_point: after 08d (spring 1973)
 status: open

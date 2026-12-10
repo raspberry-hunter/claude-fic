@@ -1,7 +1,7 @@
 ---
 title: ACR a line
 line: acr-a
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, a line
 branches_from: 12-TNR_Four_Months
 branch_point: February 1957, in place of TNR 13 onward (check whether it forks inside 12)
 status: finished

@@ -1,7 +1,7 @@
 ---
 title: ACR k line
 line: acr-k
-book_title: (to be decided; statistics or primate-research term)
+book_title: Account Rendered, k line
 branches_from: the j line, from 1954
 branch_point: same history as j, plus Jean's secret; the reveal comes after 21j (Christmas 1977)
 status: open
@@ -25,7 +25,7 @@ On 19 May 1954 Charles Cholmondeley took Monty to sea with Reggie's chart of the
 
 Two books (C, 10 December 2026): the main sequence with the ending it assumes, then the other endings as a book of their own, with its own title.
 
-### Book 1: *ACR k line, Part 1* (01k–09k, then the k ending)
+### Book 1: *Account Rendered, k line, Part 1* (01k–09k, then the k ending)
 
 *Previously:* the line's "Previously", above.
 
@@ -47,7 +47,7 @@ Two books (C, 10 December 2026): the main sequence with the ending it assumes, t
 
 1. 10k-ACR_Survivorship
 
-### Book 2: *ACR k line, Part 2: Terminal Events* (the other endings: k2, k3, k4; title C, 10 December 2026)
+### Book 2: *Account Rendered, k line, Part 2: Terminal Events* (the other endings: k2, k3, k4; title C, 10 December 2026)
 
 *Previously:* *(To write: the k line up to 09k; these endings change events from 1999 on.)*
 

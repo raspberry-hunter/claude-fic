@@ -1,7 +1,7 @@
 ---
 title: ACR d line
 line: acr-d
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, d line
 branches_from: 07b-ACR_Discharged
 branch_point: inside 07b, in the winter of 1971
 status: open

@@ -1,7 +1,7 @@
 ---
 title: ACR c line
 line: acr-c
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, c line
 branches_from: 05b-ACR_Standing_Orders
 branch_point: inside 05b, at Marguerite's tracing (September 1970)
 status: open

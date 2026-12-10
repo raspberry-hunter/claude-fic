@@ -1,7 +1,7 @@
 ---
 title: ACR i line
 line: acr-i
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, i line
 branches_from: 05b-ACR_Standing_Orders
 branch_point: after 05b (November 1970)
 status: open

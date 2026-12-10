@@ -1,7 +1,7 @@
 ---
 title: ACR e line
 line: acr-e
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, e line
 branches_from: 03b-ACR_Yours_Faithfully
 branch_point: inside 03b (check the exact point); Pascual never meets Marguerite
 status: open

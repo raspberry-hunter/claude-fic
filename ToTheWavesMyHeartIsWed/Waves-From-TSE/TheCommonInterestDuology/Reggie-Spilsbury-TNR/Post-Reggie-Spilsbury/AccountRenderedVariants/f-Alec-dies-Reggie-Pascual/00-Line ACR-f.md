@@ -1,7 +1,7 @@
 ---
 title: ACR f line
 line: acr-f
-book_title: (to be decided)
+book_title: Account Rendered, f line
 branches_from: 08d-ACR_Per_Pro
 branch_point: after 08d (March 1973), in a world with no Marguerite
 status: open

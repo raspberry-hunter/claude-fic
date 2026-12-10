@@ -1,7 +1,7 @@
 ---
 title: ACR j line
 line: acr-j
-book_title: (to be decided; statistics or primate-research term)
+book_title: Account Rendered, j line
 branches_from: 07i-ACR_Balance_Struck
 branch_point: after 07i
 status: finished
@@ -23,7 +23,7 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 Two books (C, 10 December 2026): the first ends with 21j, the second has everything after.
 
-### Book 1: *ACR j line, Part 1* (08j–21j: courtship, the move, the trial year, Charles)
+### Book 1: *Account Rendered, j line, Part 1* (08j–21j: courtship, the move, the trial year, Charles)
 
 *Previously:* the line's "Previously", above.
 
@@ -53,7 +53,7 @@ Two books (C, 10 December 2026): the first ends with 21j, the second has everyth
 13. 20j-ACR_Omitted_Variable *(1977)*
 14. 21j-ACR_Sensitivity_Analysis
 
-### Book 2: *ACR j line, Part 2* (the Cambridge interludes, the symposia, the wedding and after)
+### Book 2: *Account Rendered, j line, Part 2* (the Cambridge interludes, the symposia, the wedding and after)
 
 *Previously:* *(To write: the j line up to 21j.)*
 

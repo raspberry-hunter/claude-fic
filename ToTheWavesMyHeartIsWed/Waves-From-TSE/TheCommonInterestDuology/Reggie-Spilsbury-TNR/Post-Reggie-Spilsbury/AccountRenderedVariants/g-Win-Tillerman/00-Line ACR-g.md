@@ -1,7 +1,7 @@
 ---
 title: ACR g line
 line: acr-g
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, g line
 branches_from: 08d-ACR_Per_Pro
 branch_point: after 08d (1973)
 status: open
@@ -25,7 +25,7 @@ Pascual married Dr Marguerite Sealy in 1962. In 1970 she found trouble with Regg
 
 Two books (C, 10 December 2026): the first runs to Reggie's death, the second has the other g2 installments.
 
-### Book 1: *ACR g line, Part 1* (09g–17g, then the g2 run to Reggie's death)
+### Book 1: *Account Rendered, g line, Part 1* (09g–17g, then the g2 run to Reggie's death)
 
 *Previously:* the line's "Previously", above.
 
@@ -47,7 +47,7 @@ Two books (C, 10 December 2026): the first runs to Reggie's death, the second ha
 11. 20g2-ACR_Joint_Names *(June 1998; read before 19g2)*
 12. 19g2-ACR_Account_Rendered *(letters; Reggie's death and his last letter to Pearl)*
 
-### Book 2: *ACR g line, Part 2* (the other g2 installments)
+### Book 2: *Account Rendered, g line, Part 2* (the other g2 installments)
 
 *Previously:* *(To write: the g line up to Reggie's death in 19g2.)*
 

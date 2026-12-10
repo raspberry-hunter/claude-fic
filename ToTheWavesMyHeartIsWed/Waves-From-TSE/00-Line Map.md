@@ -176,7 +176,7 @@ The same format as `../Modern AU/`'s line files, with three additions (marked **
 
 - The 135,000-word limit is a guide, not a hard rule: Kindle copes because each installment is its own file inside the EPUB.
 - **j:** two books. Part 1 is 08j–21j (125k); Part 2 is the Cambridge interludes, 22j–26j, the wedding, *Other eyes* and the coda (162k).
-- **k:** two books. Part 1 is 01k–09k and the k ending, 10k (117k). The other endings (k2, k3, k4; 53k) are a book of their own, *ACR k line, Part 2: Terminal Events*.
+- **k:** two books. Part 1 is 01k–09k and the k ending, 10k (117k). The other endings (k2, k3, k4; 53k) are a book of their own, *Account Rendered, k line, Part 2: Terminal Events*.
 - **g:** two books. Part 1 runs to Reggie's death: 09g–17g, 18g2, 20g2, 19g2 (109k). Part 2 has the other installments: 24g, then Marcia's 21g–23g (43k). The g1 ending, 18g *In Credit* (Samuel Grant), is retired as `x18g-ACR_In_Credit`: kept, but not in a book.
 
 ## 5. Still open
@@ -184,7 +184,7 @@ The same format as `../Modern AU/`'s line files, with three additions (marked **
 **For C to decide**
 
 1. **TSE 06 and the retcon patch** (`B-ASA/PATCH-06-TSE_Negative_Result.md`): apply it to the shared 06, or give the Trilogy book its own patched copy? (TSE-T line file.)
-2. **Book titles** for every line marked "(to decide)" in §2. Series titles exist for TSE, TCI, DFL, TNR, TFL, AER, FF, ASA, NFT, SS, NH, Discontinuation, Item Four and Signal and Noise.
+2. **Book titles** for every line marked "(to decide)" in §2. The ACR books are called *Account Rendered, a line* and so on for now (C, 10 December 2026: ACR spelled out, with the line letter); a real title for any of them can replace that. Series titles exist for TSE, TCI, DFL, TNR, TFL, AER, FF, ASA, NFT, SS, NH, Discontinuation, Item Four and Signal and Noise.
 3. **Where the k endings branch from** (k2, k3, k4 change events from 1999 on, but 07k–09k assume Reggie died in 1999). (ACR-k line file.)
 4. **TNR's order:** number order, or story order (17, 18, 16, 20, 19)? (TNR line file; the Waves map leaned to number order.)
 5. **DFLN:** include DFL 01–02 at the front (as now), or summarise them in the "Previously"?
