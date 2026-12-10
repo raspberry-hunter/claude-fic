@@ -274,7 +274,7 @@ only thing he has wanted for twenty years, and getting it in eleven words, and n
 word more, and saying thank you for it.
 
 He thought that was cruel. He still thinks it was cruel, and he said so on the Thursday and was
-corrected, and he has taken the correction and it has not entirely moved him.
+told he was right.
 
 What he did not do was hold it against the man, and that is worth setting down, because he had
 taken to him on the pavement on Monday inside ten minutes and he does not do that often at
@@ -539,16 +539,11 @@ with which of us is the better man, and I'd not swap."
 "I thought you were being cruel to him at the table, though," Ramón said. "Eleven words and nothing
 after them. That's what I saw and I'll not pretend I saw something else."
 
-"I was giving him the only thing I had that he wanted, and I was giving it him straight and
-stopping there, because anything I put on the end of it would have been about me. He asked for a
-figure. He got the figure. If I'd have softened it he'd have had me in the answer as well and
-that's not what he asked for."
+"You were right and I was. I put it right yesterday afternoon and I'm not going to tell you
+how, and if he wants you to have it he'll give it you himself."
 
-Ramón turned that over.
-
-"All right. I'll take it. It's still a hard way to hand a man his one thing."
-
-"Aye," said Douglas. "It is that."
+Ramón looked at him for a moment and then nodded and let it go, which he's been doing in that
+house for sixteen years and is better at than anybody Douglas has ever met.
 
 ---
 
@@ -645,6 +640,9 @@ said Ramón. "And I'm not putting a man in a position where he has to answer tha
 Sixteen years. You'd have the same, I expect."
 
 "I would," said Douglas.
+
+He put the bottle down on the crate and didn't pick it up again for a while, and Ramón didn't
+remark on it, and Douglas was grateful for that and hasn't forgotten it.
 
 He did not say what else he had. What he had was the Tuesday, at half past nine, when Pascual read
 the committee chairman off in about four seconds while the man was still crossing the carpet — and

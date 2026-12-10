@@ -32,7 +32,10 @@ placement: Working notes, not fiction. Collected December 2026 while sorting thi
   - Duplicates retired: `xAUAU-SteadyState-Jul85-b` (keep `-d`), `xAUAU-VariantC-SecondObserver-Mar86-e` (keep `-g`).
   - *The Fourth Week* and *D. Nairn* are already merged into *Variant C* (§IX and §XI); the stand-alone files are retired (`x` prefix).
   - *The Airport Road*: the first version is read in sequence; the second goes in as an alternate.
-  - Still open: whether to merge *Two Years*, *The Twelve-Acre*, *No Heading* and *Second Observer* into their parent documents.
+  - *Two Years* merged into *Variant C* §VI (9 Dec 2026): its subheadings became scene breaks; its three editorial markers were replaced by the existing paragraphs they named; the stand-alone file is retired (`x` prefix). "Not to reach" line cut per C: "Not to reach. But there is a chair…"
+  - *The Twelve-Acre* and *No Heading*: separate companions, read after §IX (*The Fourth Week*). Labelled as companions in the book, not skippable extras.
+  - *Second Observer*: separate piece between §III and §IV of *The Fourth Entry*. Both of its patches applied to *The Fourth Entry* §IV, and the patch notes removed from the piece. To match patch 1, Ramón's line earlier in *The Fourth Entry* now reads "…he said so on the Thursday and was told he was right." (C, Option B).
+  - Variant B's turning point exists only in *Two variants*, so the Variant B part opens with a "Previously" that covers it.
 
 ## Fixes made
 
