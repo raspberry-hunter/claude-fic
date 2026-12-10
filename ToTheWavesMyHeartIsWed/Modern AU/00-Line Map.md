@@ -123,7 +123,7 @@ The modern bible refers to the period bibles as a source of parallels, so it sho
 
 Note the `b` suffix means two different things here: an alternate take (31-1b) and a continuation (31-0b, 31-3b). The `kind` field fixes that without renaming anything (§3.2).
 
-### 2.3 The 23 variants (16)
+### 2.3 The 23 variants (15)
 
 Alternate ways for Reggie and Frances to get together. All replace 23 (and sometimes 24). Several assume **the neck rub at the end of 22 never happened**, so they branch *inside* 22, not after it.
 
@@ -136,9 +136,9 @@ Alternate ways for Reggie and Frances to get together. All replace 23 (and somet
 | g | 23g Matching Placebo · EXTRA-23g-1 Hawthorne Effect | inside 22 (no neck rub) | Fake dating at a York methods meeting |
 | g2 | 23g2 Delayed Start · EXTRA-23g2-1 Open Session | inside 23g (that evening) | Nothing happens at York; the train home; Open Session is Iris POV |
 | h | 23h Patient Preference | inside 22 (no neck rub) | Iris wants Mummy and Daddy in the big bed |
-| i | 23i Unscheduled Visit · EXTRA-23i-1 Observer Bias · x23i-IV Dream (original) · x23i-IV Dream (physical) | alternate ending to 23h | Frances finds Reggie asleep in her bed; Observer Bias is the conference after |
+| i | 23i Unscheduled Visit · EXTRA-23i-1 Observer Bias · x23i-IV Dream (physical) | alternate ending to 23h | Frances finds Reggie asleep in her bed; Observer Bias is the conference after |
 
-The two `x23i-IV` files are alternate versions of 23i's dream section. C chose the original, which is back in 23i, so **x23i-IV Dream (original) may now duplicate 23i §IV word for word**. Check before keeping both (§4.3).
+`x23i-IV Dream (physical)` is an unused alternate version of 23i's dream section, kept as a source of physical detail. (There was also an `x23i-IV Dream (original)`; on 9 December 2026 it turned out to be word for word the opening of 23i §IV, so it was removed. It is in git history.)
 
 ### 2.4 e line: Ned (9)
 
@@ -222,7 +222,7 @@ A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hu
 |---|---|
 | Reference (moving) | 4 |
 | Main line (incl. x16 and 20 EXTRAs) | 55 |
-| 23 variants | 16 |
+| 23 variants | 16 (15 since the duplicate dream was removed, §4.3) |
 | e | 9 |
 | j | 10 |
 | k | 17 |
@@ -284,6 +284,7 @@ The whole thing sits under one top-level folder in the vault, so it doesn't mix 
 ├── tools/
 │   ├── file-manifest.csv         folder, line and kind for every Project doc
 │   ├── import_project_docs.py    copies the docs in from the claude.ai export
+│   ├── check_files.ps1           checks front matter, line files and this map (§4.2)
 │   └── (the EPUB build script, to come)
 └── .gitignore                    keeps built EPUBs out of git
 ```
@@ -384,14 +385,16 @@ Every file already has `title`, `series`, `order`, `status`, `placement` and `su
 - **Add `line:` to every file** (`main`, `b` … `i`, `e`, `j` … `q`, `ic`, `ac-trunk`, `ac-a`, `ac-b`), so a script can check that each file is in the right folder and in its line file's reading order.
 - **Add `kind:` to every EXTRA** (`side`, `continuation` or `alternate`, with `alternate_of:` or `continues_piece:` where needed), as set out in §3.2.
 - **`order` isn't sortable** (`11`, `9k`, `EXTRA-17j-1`, `16A`). Since the line file's reading order now decides the order, nothing needs to sort on it; leave it as a human label.
-- **`status` has commentary in it** in some files (e.g. `claude-draft (alternate line e, branching from 25)`). Clean it back to `claude-draft` / `my-draft` / `collaboration-draft` and move the commentary into `placement`.
+- **`status` has commentary in it** in some files (e.g. `claude-draft (alternate line e, branching from 25)`). Clean it back to `claude-draft` / `my-draft` / `collaboration-draft` and move the commentary into `placement`. (Done 9 December 2026: 41 files; the commentary now opens their `placement`, and the two x23i files that had no `placement` got one.)
 
 CC should write a validator: every file has the required fields; every EXTRA has a `kind`; every file appears in exactly one line file's reading order (or its not-in-the-book list); every `branches_from` names a real file; and every file is listed in this map.
+
+(Done 9 December 2026: `tools/check_files.ps1`, in PowerShell because Python isn't installed on this machine. Run it with `powershell -ExecutionPolicy Bypass -File "tools\check_files.ps1"`. It also checks that `status` is one of the three allowed values, that each `kind` fits its file name, and that `line` matches the folder. First run: no problems.)
 
 ### 4.3 Naming problems worth fixing
 
 - **`b` means two things in EXTRA names.** 31-1b is an alternate take of 31-1; 31-0b and 31-3b are continuations. Settled: fixed with the `kind:` field, no renames, and a clearer naming rule for new files (§3.2).
-- **`x23i-IV Dream (original)`** may duplicate 23i §IV now that the original was restored. If they're identical, drop it.
+- **`x23i-IV Dream (original)`** may duplicate 23i §IV now that the original was restored. If they're identical, drop it. (Done 9 December 2026: all 560 words were the opening of 23i §IV, word for word; removed.)
 - **Four title clashes** (§2.10). Harmless in filenames, but the EPUB contents should show the number too.
 
 ### 4.4 Markdown for EPUB
@@ -476,7 +479,7 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 
 8. **Book titles.** Each line needs one (the series codes won't do; §1). CC can propose titles in the house style (publication or trial terms) for C to choose from, and record the choice as `book_title` in the line file.
 
-9. **Retired drafts.** The `x` files (x16, the two x23i-IV dreams): left out by default, or collected in an "Outtakes" book.
+9. **Retired drafts.** The `x` files (x16, x23i-IV Dream (physical)): left out by default, or collected in an "Outtakes" book.
 
 10. **Active Comparator.** Trunk plus arm B and trunk plus arm A as two books, or one book with both arms in sequence? Arm B is short (6 files). Since the books don't repeat parent lines, the natural split is a trunk book, then one book per arm, each arm opening with a "Previously".
 

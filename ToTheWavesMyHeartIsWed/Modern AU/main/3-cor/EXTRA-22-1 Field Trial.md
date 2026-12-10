@@ -3,8 +3,8 @@ title: Field Trial
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-22-1
-status: claude-draft (side piece on the main line, between 22 V and 22 VI)
-placement: August – September 2025. Frances's flat, Cambridge (I, POV Frances); private messages and the Degrees of Freedom board (II, found documents); a field above Burnham Overy, north Norfolk, 6–8 September (III, POV Reggie; IV, POV Frances; V, POV Reggie); private messages (VI, found documents)
+status: claude-draft
+placement: Side piece on the main line, between 22 V and 22 VI. August – September 2025. Frances's flat, Cambridge (I, POV Frances); private messages and the Degrees of Freedom board (II, found documents); a field above Burnham Overy, north Norfolk, 6–8 September (III, POV Reggie; IV, POV Frances; V, POV Reggie); private messages (VI, found documents)
 summary: A field trial takes an intervention out of the clinic and tries it where people actually live, in weather nobody controls. One of the largest ever run was the 1954 polio vaccine trial, directed by a man called Francis.
 line: main
 kind: side

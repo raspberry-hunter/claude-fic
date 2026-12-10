@@ -3,8 +3,8 @@ title: Interaction Effect
 series: Correspondence (e line)
 continues: 27e Delegation Log
 order: 28e
-status: claude-draft (alternate line e)
-placement: November 2031 – January 2032. The Pobils' house in Bermondsey, Saturday 29 November 2031 (I–II, POV Pascual); the train to Cambridge and the house off Mill Road, the same night (III, POV Reggie); the telephone, Sunday morning (IV, POV Pascual); Bermondsey, January 2032 (V, POV Pascual)
+status: claude-draft
+placement: Alternate line e. November 2031 – January 2032. The Pobils' house in Bermondsey, Saturday 29 November 2031 (I–II, POV Pascual); the train to Cambridge and the house off Mill Road, the same night (III, POV Reggie); the telephone, Sunday morning (IV, POV Pascual); Bermondsey, January 2032 (V, POV Pascual)
 summary: An interaction effect is what two factors do together that neither does alone. It's the hardest effect to see in your own data, because you are one of the factors.
 line: e
 kind: installment

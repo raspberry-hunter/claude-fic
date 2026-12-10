@@ -3,8 +3,8 @@ title: Observer Bias
 series: Correspondence (side piece)
 continues: Expression of Concern
 order: EXTRA-23i-1
-status: claude-draft (side piece on the 23h/23i line)
-placement: 4–6 March 2026. The train north (I, POV Reggie); a trials methodology meeting at a big Victorian hotel above Waverley station, Edinburgh (II, POV Moira; III, POV Frances; IV, POV Hugh; V, POV Moira); the hotel bar and room 314 (VI, POV Reggie)
+status: claude-draft
+placement: Side piece on the 23h/23i line. 4–6 March 2026. The train north (I, POV Reggie); a trials methodology meeting at a big Victorian hotel above Waverley station, Edinburgh (II, POV Moira; III, POV Frances; IV, POV Hugh; V, POV Moira); the hotel bar and room 314 (VI, POV Reggie)
 summary: Observer bias is what happens when the person doing the measuring knows what they expect to find. It's why outcome assessors are blinded wherever possible. An observer who already knows the answer will find it, and an observer who's quite sure there's nothing there will find nothing at all, and both of them will be completely honest about it.
 line: i
 kind: side

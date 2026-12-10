@@ -3,8 +3,8 @@ title: Unscheduled Visit
 series: Correspondence
 continues: Expression of Concern
 order: 23i
-status: claude-draft (alternate ending to 23h, branching inside 23h §VII after the cheek-kiss contract, Sunday 14 December 2025; the near-miss, the Boots trip on the nineteenth, Christmas Eve and the Grantchester sleepover don't happen)
-placement: 16–18 December 2025. The flat in Cambridge (I–V, VIII–X); Martingale, London (VI); the unit, Cambridge (VII). I (POV Reggie); II (POV Frances); III (POV Frances); IV (POV Reggie); V (POV Frances); VI (POV Reggie); VII (POV Frances); VIII (POV Reggie); IX (POV Frances); X (POV Reggie)
+status: claude-draft
+placement: Alternate ending to 23h, branching inside 23h §VII after the cheek-kiss contract, Sunday 14 December 2025; the near-miss, the Boots trip on the nineteenth, Christmas Eve and the Grantchester sleepover don't happen. 16–18 December 2025. The flat in Cambridge (I–V, VIII–X); Martingale, London (VI); the unit, Cambridge (VII). I (POV Reggie); II (POV Frances); III (POV Frances); IV (POV Reggie); V (POV Frances); VI (POV Reggie); VII (POV Frances); VIII (POV Reggie); IX (POV Frances); X (POV Reggie)
 summary: An unscheduled visit is any contact with a participant that the protocol didn't plan for. It's allowed. It still has to be written up afterwards, with the date and what was done and a reason, and the reason is often the hardest box on the form to fill in.
 line: i
 kind: installment

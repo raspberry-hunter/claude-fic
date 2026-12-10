@@ -3,8 +3,8 @@ title: Expression of Interest
 series: Expression of Concern (l line, extra)
 continues: Reviewer 2
 order: EXTRA-25l-1
-status: claude-draft (side piece on the l line, between 25l Reviewer 2 and 26l Assent)
-placement: 23 February 2032 – 11 September 2033. Clara is nine when it starts and turns ten on 15 March 2032; Jonah turns twelve on 11 March 2032 and is in Year 7 at the secondary off Junction Road. Alec is fifty. The house in Tufnell Park; the primary school at the top of the road; Easterhay School, Hertfordshire (co-educational, 11–18, full and weekly boarding; fictional); Martingale; Degrees of Freedom. POV Reggie Tar (I, VI), Alec Spilsbury (II, V, VII), found documents (III), Clara Tar (IV).
+status: claude-draft
+placement: Side piece on the l line, between 25l Reviewer 2 and 26l Assent. 23 February 2032 – 11 September 2033. Clara is nine when it starts and turns ten on 15 March 2032; Jonah turns twelve on 11 March 2032 and is in Year 7 at the secondary off Junction Road. Alec is fifty. The house in Tufnell Park; the primary school at the top of the road; Easterhay School, Hertfordshire (co-educational, 11–18, full and weekly boarding; fictional); Martingale; Degrees of Freedom. POV Reggie Tar (I, VI), Alec Spilsbury (II, V, VII), found documents (III), Clara Tar (IV).
 summary: A short letter saying you'd like to be considered, for a post or a grant or a place, sent before anybody has asked you to apply. It commits nobody to anything. It's meant to be a page.
 line: l
 kind: side

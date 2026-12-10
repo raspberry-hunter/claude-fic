@@ -3,8 +3,8 @@ title: Dose-Finding
 series: Correspondence (e line)
 continues: 29e Adjudication
 order: 30e
-status: claude-draft (alternate line e)
-placement: May 2042 – May 2043. The house off Mill Road, Cambridge, May 2042 (I, POV Ned); the same, June (II, POV Reggie); the same night (III, POV Frances); the Degrees of Freedom board, May 2043 (IV, found documents)
+status: claude-draft
+placement: Alternate line e. May 2042 – May 2043. The house off Mill Road, Cambridge, May 2042 (I, POV Ned); the same, June (II, POV Reggie); the same night (III, POV Frances); the Degrees of Freedom board, May 2043 (IV, found documents)
 summary: A dose-finding study raises the dose step by step until it reaches the highest one people can tolerate. Every step is small and reasonable. The danger is in the sequence: nobody ever decides to go too far, they only decide, each time, to go one step further than last time.
 line: e
 kind: installment

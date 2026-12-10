@@ -3,8 +3,8 @@ title: Query Resolution
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-26-2
-status: claude-draft (side piece on the main line, after 26)
-placement: September 2029 – January 2030, with one flashback. The house off Mill Road, Cambridge (I, POV Frances); a funding panel in a hotel off Euston Road, November 2024 (II, POV Frances); the kitchen table and a seminar room at the Clinical School (III, POV Reggie); the house (IV, POV Frances); the kitchen table (V, POV Reggie)
+status: claude-draft
+placement: Side piece on the main line, after 26. September 2029 – January 2030, with one flashback. The house off Mill Road, Cambridge (I, POV Frances); a funding panel in a hotel off Euston Road, November 2024 (II, POV Frances); the kitchen table and a seminar room at the Clinical School (III, POV Reggie); the house (IV, POV Frances); the kitchen table (V, POV Reggie)
 summary: In a trial, a query is a question raised against a data point. It stays open until somebody answers it. Some people raise one query and wait. Some raise eleven, in a helpful order, until you find you've answered it yourself.
 line: main
 kind: side

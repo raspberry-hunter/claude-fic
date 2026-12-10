@@ -3,8 +3,8 @@ title: Counterfactual
 series: Correspondence (extra)
 continues: Selection Bias
 order: EXTRA-27-2
-status: claude-draft (side piece on the main line, overlapping 27)
-placement: September 2034 – March 2038, Cambridge. Hooper Street, September 2035 – June 2036 (I, POV Felix); Hooper Street and home, January 2037 (II, POV Felix); Hooper Street and home, January – March 2037 (III, POV Reggie); Iris's school, the Marshes' house off Barton Road, home and the Whitlocks' on Mawson Road, September 2034 – December 2037 (IV, POV Iris); Hooper Street, January 2038 (V, POV Felix); Iris's school, March 2038 (VI, POV Iris)
+status: claude-draft
+placement: Side piece on the main line, overlapping 27. September 2034 – March 2038, Cambridge. Hooper Street, September 2035 – June 2036 (I, POV Felix); Hooper Street and home, January 2037 (II, POV Felix); Hooper Street and home, January – March 2037 (III, POV Reggie); Iris's school, the Marshes' house off Barton Road, home and the Whitlocks' on Mawson Road, September 2034 – December 2037 (IV, POV Iris); Hooper Street, January 2038 (V, POV Felix); Iris's school, March 2038 (VI, POV Iris)
 summary: A counterfactual is what would have happened to the same people under the other treatment. It can never be observed. It can only be estimated, usually by looking at somebody else and assuming they're comparable, which they never quite are.
 line: main
 kind: side

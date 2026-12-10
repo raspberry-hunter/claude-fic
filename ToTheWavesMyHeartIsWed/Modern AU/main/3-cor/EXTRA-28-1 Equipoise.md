@@ -3,8 +3,8 @@ title: Equipoise
 series: Correspondence (extra)
 continues: Deferred Consent
 order: EXTRA-28-1
-status: claude-draft (side piece on the main line, inside 28 VI)
-placement: Late August – early September 2038, Cambridge. The house and the Whitlocks' on Mawson Road, the first week (I, POV Iris); Kit and Joan's in Grantchester, the first Saturday (II, POV Iris); a gravel pit off the Waterbeach road and Barton Road, the second Saturday (III, POV Iris); the house, the third week (IV, POV Iris); the stairs, the Thursday, seven o'clock (V, POV Iris)
+status: claude-draft
+placement: Side piece on the main line, inside 28 VI. Late August – early September 2038, Cambridge. The house and the Whitlocks' on Mawson Road, the first week (I, POV Iris); Kit and Joan's in Grantchester, the first Saturday (II, POV Iris); a gravel pit off the Waterbeach road and Barton Road, the second Saturday (III, POV Iris); the house, the third week (IV, POV Iris); the stairs, the Thursday, seven o'clock (V, POV Iris)
 summary: A trial is only ethical while there is equipoise: genuine, honest uncertainty about which arm is better. You are allowed to stay in it only as long as you really don't know. Once the evidence tips, you are obliged to act on it.
 line: main
 kind: side

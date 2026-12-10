@@ -3,8 +3,8 @@ title: Informative Censoring
 series: Correspondence
 continues: Expression of Concern
 order: 23b
-status: claude-draft (alternate take, written blind to 23)
-placement: November 2025 – April 2026. Frances's flat, Cambridge (I, POV Reggie); drafts and one public thread on the Degrees of Freedom board (II, found documents); the flat (III, POV Frances); a church hall and the flat, 14–15 February (IV, POV Reggie, then Frances); the flat, 19 April (V, POV Frances)
+status: claude-draft
+placement: Alternate take, written blind to 23. November 2025 – April 2026. Frances's flat, Cambridge (I, POV Reggie); drafts and one public thread on the Degrees of Freedom board (II, found documents); the flat (III, POV Frances); a church hall and the flat, 14–15 February (IV, POV Reggie, then Frances); the flat, 19 April (V, POV Frances)
 summary: An observation is censored when it stops before the event has been seen. Censoring is informative when the reason it stopped has something to do with the thing being measured. Then the gap is the finding, and everything depends on getting the reason right.
 line: b
 kind: installment

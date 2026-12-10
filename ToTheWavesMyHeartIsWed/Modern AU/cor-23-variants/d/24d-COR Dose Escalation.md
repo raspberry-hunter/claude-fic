@@ -3,8 +3,8 @@ title: Dose Escalation
 series: Correspondence
 continues: Expression of Concern
 order: 24d
-status: claude-draft (alternate line, following 23d)
-placement: 14–19 December 2025. The flat in Cambridge (I, POV Reggie; II, POV Frances); the flat, Tuesday (III, POV Bryony); the flat, Tuesday night (IV, POV Frances); Wednesday (V, POV Reggie); Thursday (VI, POV Reggie); Friday morning (VII, POV Bryony)
+status: claude-draft
+placement: Alternate line, following 23d. 14–19 December 2025. The flat in Cambridge (I, POV Reggie; II, POV Frances); the flat, Tuesday (III, POV Bryony); the flat, Tuesday night (IV, POV Frances); Wednesday (V, POV Reggie); Thursday (VI, POV Reggie); Friday morning (VII, POV Bryony)
 summary: In a dose-escalation study the dose goes up in small steps, and nobody moves to the next step until the last one has been watched long enough to be sure it's safe. It's slow on purpose. Most of the time the steps are the point.
 line: d
 kind: installment

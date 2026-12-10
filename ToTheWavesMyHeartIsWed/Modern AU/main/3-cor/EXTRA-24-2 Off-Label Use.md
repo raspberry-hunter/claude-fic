@@ -3,8 +3,8 @@ title: Off-Label Use
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-24-2
-status: claude-draft (side piece on the main line, between 24 and 25; overlaps the first part of 25 and contains EXTRA-24-1)
-placement: April – August 2026. The flat in Cambridge (I, POV Frances; II, POV Iris); Martingale's office in Bermondsey and the flat (III, POV Reggie); the flat (IV, POV Frances; V, POV Iris)
+status: claude-draft
+placement: Side piece on the main line, between 24 and 25; overlaps the first part of 25 and contains EXTRA-24-1. April – August 2026. The flat in Cambridge (I, POV Frances; II, POV Iris); Martingale's office in Bermondsey and the flat (III, POV Reggie); the flat (IV, POV Frances; V, POV Iris)
 summary: Off-label use is using an approved treatment for something it wasn't approved for. It's legal and common, and in the right hands perfectly sound. The difficulty comes later, in the paperwork, when somebody asks which use was which.
 line: main
 kind: side

@@ -3,8 +3,8 @@ title: Matching Placebo
 series: Correspondence
 continues: Expression of Concern
 order: 23g
-status: claude-draft (alternate line, branching inside 22 §VI: no neck rub)
-placement: 20 November – 11 December 2025. The flat in Cambridge (I, POV Frances); a methods meeting in York, at the railway hotel (II, POV Reggie); the meeting and the city walls (III, POV Frances); the Merchant Adventurers' Hall and the hotel bar (IV, POV Reggie); rooms 412 and 208 (V, POV Frances); York and the flat (VI, POV Reggie)
+status: claude-draft
+placement: Alternate line, branching inside 22 §VI: no neck rub. 20 November – 11 December 2025. The flat in Cambridge (I, POV Frances); a methods meeting in York, at the railway hotel (II, POV Reggie); the meeting and the city walls (III, POV Frances); the Merchant Adventurers' Hall and the hotel bar (IV, POV Reggie); rooms 412 and 208 (V, POV Frances); York and the flat (VI, POV Reggie)
 summary: A matching placebo is made to be indistinguishable from the real thing. It has the same size, the same colour and the same taste, so that nobody can tell which arm they're in. If it's done well, nobody can. And if the outcomes come out the same as well, it's worth checking what went into the placebo.
 line: g
 kind: installment

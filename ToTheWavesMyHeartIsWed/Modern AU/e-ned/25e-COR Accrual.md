@@ -3,8 +3,8 @@ title: Accrual
 series: Correspondence (e line)
 continues: Expression of Concern
 order: 25e
-status: claude-draft (alternate line e, branching from 25)
-placement: May 2027 – April 2028. Branches from 25 at "And there he was." 25 I–II, and III up to that line, stand as written. The Rosie maternity hospital, May 2027 (I, POV Frances); the Degrees of Freedom board (II, found documents); the house off Mill Road, June – August (III, POV Reggie); the same, November – February (IV, POV Bryony); the board (V, found documents); the house, April (VI, POV Frances)
+status: claude-draft
+placement: Alternate line e, branching from 25. May 2027 – April 2028. Branches from 25 at "And there he was." 25 I–II, and III up to that line, stand as written. The Rosie maternity hospital, May 2027 (I, POV Frances); the Degrees of Freedom board (II, found documents); the house off Mill Road, June – August (III, POV Reggie); the same, November – February (IV, POV Bryony); the board (V, found documents); the house, April (VI, POV Frances)
 summary: Accrual is the rate at which a trial enrols. A trial that recruits faster than anybody planned for looks like good news, and it is, right up until somebody asks whether the sites were ready.
 line: e
 kind: installment

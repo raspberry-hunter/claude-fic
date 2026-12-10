@@ -3,8 +3,8 @@ title: Open Session
 series: Correspondence (side piece)
 continues: Expression of Concern
 order: EXTRA-23g2-1
-status: claude-draft (side piece on the 23g2 line)
-placement: Thursday 11 – Friday 12 December 2025: the evening of 23g2 (I, II) and the morning after (III–V). The flat in Cambridge. POV Iris, aged two and two-thirds.
+status: claude-draft
+placement: Side piece on the 23g2 line. Thursday 11 – Friday 12 December 2025: the evening of 23g2 (I, II) and the morning after (III–V). The flat in Cambridge. POV Iris, aged two and two-thirds.
 summary: A data monitoring committee meets in two parts. In the closed session only the committee sees the results. In the open session everybody comes, the sponsor and the investigators and anyone with a stake in it, and is told what was decided. Nobody in the open session gets to see how it was decided. They only get the minutes.
 line: g2
 kind: side

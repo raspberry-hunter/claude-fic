@@ -93,7 +93,6 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 Not in the reading sequence:
 
-- x23i-IV Dream (original): *retired draft*, kept for comparison (Line Map §5.9)
 - x23i-IV Dream (physical): *retired draft*, kept for comparison (Line Map §5.9)
 
 ## Branches off this line

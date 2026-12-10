@@ -3,8 +3,8 @@ title: Data Access Request
 series: Correspondence (e line)
 continues: 30e Dose-Finding
 order: 31e
-status: claude-draft (alternate line e)
-placement: February – March 2044. A house in Greenwich, February (I, POV Alec); Cambridge, the same week (II, POV Ned); a learned society's rooms in Portland Place, 10 March (III, POV Ned; IV, POV Alec; V, POV Ned); the train home and the house off Mill Road, that night (VI, POV Reggie); Greenwich and Cambridge, the week after (VII, found documents)
+status: claude-draft
+placement: Alternate line e. February – March 2044. A house in Greenwich, February (I, POV Alec); Cambridge, the same week (II, POV Ned); a learned society's rooms in Portland Place, 10 March (III, POV Ned; IV, POV Alec; V, POV Ned); the train home and the house off Mill Road, that night (VI, POV Reggie); Greenwich and Cambridge, the week after (VII, found documents)
 summary: A data access request asks the custodian of a dataset for permission to use it. A good custodian's first question isn't whether the science is good. It's whose data it is, and whether they've been asked.
 line: e
 kind: installment

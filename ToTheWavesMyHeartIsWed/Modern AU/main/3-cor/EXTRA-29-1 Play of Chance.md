@@ -3,8 +3,8 @@ title: Play of Chance
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-29-1
-status: claude-draft (side piece on the main line, during 29)
-placement: August 2030 – April 2032. The house off Mill Road, Cambridge, August 2030 (I, POV Frances); the same, spring 2031 (II, POV Frances); Cath's house in Norwich, Easter 2032 (III–IV, POV Frances); the A11, Easter Monday (V, POV Frances); the house, the week after (VI, POV Frances)
+status: claude-draft
+placement: Side piece on the main line, during 29. August 2030 – April 2032. The house off Mill Road, Cambridge, August 2030 (I, POV Frances); the same, spring 2031 (II, POV Frances); Cath's house in Norwich, Easter 2032 (III–IV, POV Frances); the A11, Easter Monday (V, POV Frances); the house, the week after (VI, POV Frances)
 summary: When a result might be an accident, a trial statistician writes that it may reflect the play of chance. It's a mild-sounding sentence. It's the hardest one in the report to write about your own data.
 line: main
 kind: side

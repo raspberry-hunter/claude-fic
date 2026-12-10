@@ -3,8 +3,8 @@ title: Patient Preference
 series: Correspondence
 continues: Expression of Concern
 order: 23h
-status: claude-draft (alternate line, branching inside 22 §VI on the Tuesday of the bad week; the Thursday neck rub never happens)
-placement: November 2025 – January 2026. The flat in Cambridge, except II (Christ's Pieces). I (POV Frances); II (POV Bryony); III (POV Reggie); IV (POV Frances); V (POV Reggie), with the Degrees of Freedom board; VI (POV Frances); VII (POV Reggie); VIII (POV Frances); IX (POV Reggie)
+status: claude-draft
+placement: Alternate line, branching inside 22 §VI on the Tuesday of the bad week; the Thursday neck rub never happens. November 2025 – January 2026. The flat in Cambridge, except II (Christ's Pieces). I (POV Frances); II (POV Bryony); III (POV Reggie); IV (POV Frances); V (POV Reggie), with the Degrees of Freedom board; VI (POV Frances); VII (POV Reggie); VIII (POV Frances); IX (POV Reggie)
 summary: In a patient preference trial, people who don't mind which arm they're in are randomised, and people with strong views get the arm they want. It's done because people who are refused what they want tend to drop out, or find some other way of getting it.
 line: h
 kind: installment

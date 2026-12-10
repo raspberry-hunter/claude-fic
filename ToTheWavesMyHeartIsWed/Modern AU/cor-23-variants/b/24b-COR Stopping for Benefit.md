@@ -3,8 +3,8 @@ title: Stopping for Benefit
 series: Correspondence
 continues: Expression of Concern
 order: 24b
-status: claude-draft (alternate take, written blind to 24)
-placement: May – June 2026. Kit and Joan's house in the village, 16 May (I, POV Frances); the flat, the following three weeks (II, POV Frances); the Cambridge University Botanic Garden and the flat, 5 June (III, POV Reggie); Martingale's office in Bermondsey, 8 June (IV, POV Jean Leslie); the Degrees of Freedom board, public thread and private messages (V, found documents)
+status: claude-draft
+placement: Alternate take, written blind to 24. May – June 2026. Kit and Joan's house in the village, 16 May (I, POV Frances); the flat, the following three weeks (II, POV Frances); the Cambridge University Botanic Garden and the flat, 5 June (III, POV Reggie); Martingale's office in Bermondsey, 8 June (IV, POV Jean Leslie); the Degrees of Freedom board, public thread and private messages (V, found documents)
 summary: A trial may be stopped early for benefit, when the interim evidence is so strong that it would be wrong to go on withholding the treatment. The investigators are kept blind, so it is usually the committee that sees it first. The committee's difficulty is how to tell them.
 line: b
 kind: installment

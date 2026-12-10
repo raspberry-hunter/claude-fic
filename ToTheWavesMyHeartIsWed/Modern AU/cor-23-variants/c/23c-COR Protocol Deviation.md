@@ -3,8 +3,8 @@ title: Protocol Deviation
 series: Correspondence
 continues: Expression of Concern
 order: 23c
-status: claude-draft (alternate line, branching from the end of 22)
-placement: 21–25 November 2025. The flat in Cambridge (I, POV Reggie; II, POV Frances; III, POV Frances, then Reggie; IV, POV Reggie; V, POV Frances); text messages, Tuesday 25 November (VI, found documents); the flat (VII, POV Reggie)
+status: claude-draft
+placement: Alternate line, branching from the end of 22. 21–25 November 2025. The flat in Cambridge (I, POV Reggie; II, POV Frances; III, POV Frances, then Reggie; IV, POV Reggie; V, POV Frances); text messages, Tuesday 25 November (VI, found documents); the flat (VII, POV Reggie)
 summary: A protocol deviation is any departure from what the protocol says will happen. They're expected. They're recorded, not hidden, and they're graded. Most are minor. A major deviation is one that might change the result.
 line: c
 kind: installment

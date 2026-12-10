@@ -3,8 +3,8 @@ title: Extension Phase
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-26-1
-status: claude-draft (side piece on the main line, after 26)
-placement: April – June 2029. The Degrees of Freedom board (I, found documents); the field above Burnham Overy, north Norfolk, 29–31 May 2029 (II, POV Reggie; III, POV Frances; IV, POV Reggie; V, POV Frances); the board (VI, found documents)
+status: claude-draft
+placement: Side piece on the main line, after 26. April – June 2029. The Degrees of Freedom board (I, found documents); the field above Burnham Overy, north Norfolk, 29–31 May 2029 (II, POV Reggie; III, POV Frances; IV, POV Reggie; V, POV Frances); the board (VI, found documents)
 summary: In an extension phase, participants who finished the trial are invited to go on with the intervention for longer, often with a few changes to the protocol and more people enrolled. The question is no longer whether it works. It's whether it goes on working, and what it's like to live with.
 line: main
 kind: side

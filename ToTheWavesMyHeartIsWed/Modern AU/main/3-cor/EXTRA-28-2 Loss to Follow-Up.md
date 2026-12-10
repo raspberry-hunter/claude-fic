@@ -3,8 +3,8 @@ title: Loss to Follow-Up
 series: Correspondence (extra)
 continues: Equipoise
 order: EXTRA-28-2
-status: claude-draft (side piece on the main line, overlapping EXTRA-27-2, EXTRA-27-3 and EXTRA-28-1)
-placement: 2033 – November 2040, Cambridge and London. All POV Hattie. Barton Road, 2033–2035 (I); the house off Mill Road, 2036 (II); Barton Road, school and Pimlico, October 2037 – February 2038 (III); the house off Mill Road and Barton Road, December 2037 – March 2038 (IV); Barton Road, the house off Mill Road and a gravel pit off the Waterbeach road, July – September 2038 (V); the pit, the car and the path, the second Saturday (VI); Barton Road, that night (VII); school, Mawson Road and the house off Mill Road, September – October 2038 (VIII); Chesterton and the house off Mill Road, November 2040 (IX)
+status: claude-draft
+placement: Side piece on the main line, overlapping EXTRA-27-2, EXTRA-27-3 and EXTRA-28-1. 2033 – November 2040, Cambridge and London. All POV Hattie. Barton Road, 2033–2035 (I); the house off Mill Road, 2036 (II); Barton Road, school and Pimlico, October 2037 – February 2038 (III); the house off Mill Road and Barton Road, December 2037 – March 2038 (IV); Barton Road, the house off Mill Road and a gravel pit off the Waterbeach road, July – September 2038 (V); the pit, the car and the path, the second Saturday (VI); Barton Road, that night (VII); school, Mawson Road and the house off Mill Road, September – October 2038 (VIII); Chesterton and the house off Mill Road, November 2040 (IX)
 summary: A participant is lost to follow-up when the trial no longer knows where she is. It is rarely one dramatic exit. Usually two sites each assume the other one has her, and nobody rings to check.
 line: main
 kind: side

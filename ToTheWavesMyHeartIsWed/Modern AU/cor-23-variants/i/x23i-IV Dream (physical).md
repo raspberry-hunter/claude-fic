@@ -2,7 +2,8 @@
 title: Unscheduled Visit — §IV dream, physical version
 series: Correspondence
 order: x23i-IV-physical
-status: claude-draft; not used in 23i (C preferred the original), kept as a source of physical detail for other scenes
+status: claude-draft
+placement: Not used in 23i (C preferred the original), kept as a source of physical detail for other scenes.
 summary: Reggie's dream in 23i §IV rebuilt from the original with added physical sensation, up to the point where Frances says his name.
 line: i
 kind: retired

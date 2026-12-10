@@ -3,8 +3,8 @@ title: Open Label
 series: Expression of Concern (l line, extra)
 continues: Unblinding
 order: EXTRA-24l-1
-status: claude-draft (side piece on the l line, between 24l Unblinding and 25l Reviewer 2)
-placement: 15 June 2021 – 15 March 2022. Spilsbury's flat off Lamb's Conduit Street, then the house in Tufnell Park from October 2021; the scanning clinic on Harley Street; the Whittington; Degrees of Freedom. Jonah is fifteen months old at the start. POV Alec Spilsbury (I, V), Reggie Tar (III), found documents (II, IV, VI).
+status: claude-draft
+placement: Side piece on the l line, between 24l Unblinding and 25l Reviewer 2. 15 June 2021 – 15 March 2022. Spilsbury's flat off Lamb's Conduit Street, then the house in Tufnell Park from October 2021; the scanning clinic on Harley Street; the Whittington; Degrees of Freedom. Jonah is fifteen months old at the start. POV Alec Spilsbury (I, V), Reggie Tar (III), found documents (II, IV, VI).
 summary: A trial in which everybody knows what everybody is getting. No blinding, no sealed envelopes, no allocation concealment. It's easier to bias, and harder to publish, and every textbook warns against it. Occasionally it's the only honest design.
 line: l
 kind: side

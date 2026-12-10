@@ -3,8 +3,8 @@ title: Hawthorne Effect
 series: Correspondence (side piece)
 continues: Expression of Concern
 order: EXTRA-23g-1
-status: claude-draft (side piece on the 23g line)
-placement: 9–11 December 2025. The railway hotel in York and the city, then the train to London. Alternating POV: Moira Devlin (I, III, V, VII) and Hugh Ashdown (II, IV, VI)
+status: claude-draft
+placement: Side piece on the 23g line. 9–11 December 2025. The railway hotel in York and the city, then the train to London. Alternating POV: Moira Devlin (I, III, V, VII) and Hugh Ashdown (II, IV, VI)
 summary: In the 1920s a factory near Chicago turned the lights up, and the workers did better. Then it turned them down, and the workers did better again. The workers weren't responding to the light. They were responding to being watched. Ever since, anybody who studies people has had to ask how much of what they're seeing is there all along and how much is put on for the observer. From outside, the two can be very hard to tell apart. Sometimes, from inside, they can too.
 line: g
 kind: side

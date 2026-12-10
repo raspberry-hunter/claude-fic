@@ -3,8 +3,8 @@ title: Replication
 series: Expression of Concern (l line, extra)
 continues: Open Label
 order: EXTRA-24l-2
-status: claude-draft (side piece on the l line, following EXTRA-24l-1 Open Label)
-placement: 17 March – 30 June 2022. The house in Tufnell Park; Camden register office; Degrees of Freedom. The last Covid restrictions in England were lifted in February. Clara is born on 15 March; Jonah turns two on the 11th. POV Reggie Tar (I, IV), Alec Spilsbury (II, V), found documents (III).
+status: claude-draft
+placement: Side piece on the l line, following EXTRA-24l-1 Open Label. 17 March – 30 June 2022. The house in Tufnell Park; Camden register office; Degrees of Freedom. The last Covid restrictions in England were lifted in February. Clara is born on 15 March; Jonah turns two on the 11th. POV Reggie Tar (I, IV), Alec Spilsbury (II, V), found documents (III).
 summary: The same study done again, by the same people or by others, to see whether the result holds. It's the least glamorous work in science and nobody gets famous for it. It's how you find out whether the first time was true.
 line: l
 kind: side

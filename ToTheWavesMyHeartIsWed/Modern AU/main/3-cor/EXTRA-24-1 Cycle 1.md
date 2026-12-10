@@ -3,8 +3,8 @@ title: Cycle 1
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-24-1
-status: claude-draft (side piece on the main line, between 24 and 25)
-placement: May 2026. Private messages (I, found documents); the field above Burnham Overy, north Norfolk, 15–17 May (II, POV Reggie; III, POV Frances; IV, POV Reggie); the house in Cambridge, 17 May (V, POV Frances); private messages (VI, found documents)
+status: claude-draft
+placement: Side piece on the main line, between 24 and 25. May 2026. Private messages (I, found documents); the field above Burnham Overy, north Norfolk, 15–17 May (II, POV Reggie; III, POV Frances; IV, POV Reggie); the house in Cambridge, 17 May (V, POV Frances); private messages (VI, found documents)
 summary: Many trials give their treatment in cycles of fixed length, and the first day of the first is written C1D1. Nobody expects a result from Cycle 1. It's where everybody learns the schedule.
 line: main
 kind: side

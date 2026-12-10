@@ -3,8 +3,8 @@ title: Delegation Log
 series: Correspondence (e line)
 continues: 26e Stopping Rule
 order: 27e
-status: claude-draft (alternate line e)
-placement: May 2027 – October 2032, all POV Iris. 27 I (the box room, the houses) stands as written. The Rosie and the house off Mill Road, May 2027 – March 2028 (I); the house, 2030 (II); the house and the garden, June 2031 (III); Mill Road, October 2032 (IV)
+status: claude-draft
+placement: Alternate line e. May 2027 – October 2032, all POV Iris. 27 I (the box room, the houses) stands as written. The Rosie and the house off Mill Road, May 2027 – March 2028 (I); the house, 2030 (II); the house and the garden, June 2031 (III); Mill Road, October 2032 (IV)
 summary: The delegation log records which duties of a trial have been handed to which member of staff. Every duty on it must be one that person is trained and authorised to do. The principal investigator signs it, and stays responsible for everything on it anyway.
 line: e
 kind: installment

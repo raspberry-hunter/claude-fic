@@ -3,8 +3,8 @@ title: Learning Curve
 series: Correspondence (extra)
 continues: Counterfactual
 order: EXTRA-27-3
-status: claude-draft (side piece on the main line, overlapping 27, EXTRA-27-1 and EXTRA-27-2)
-placement: February 2033 – March 2038, Cambridge. Reggie's session log and Hooper Street, February – March 2033 (I, POV Reggie, with found documents); Hooper Street and the Degrees of Freedom board, April – May 2033 (II, POV Reggie; found documents); Hooper Street, October 2033 – February 2034 (III, POV Reggie, with found documents); home and the gate on Mondays, 2035 – 2036 (IV, POV Reggie); the garden, May 2037 (V, POV Reggie); the kitchen, October – November 2037 (VI, POV Reggie); the stairs, the garden and the hall, December 2037 – March 2038 (VII, POV Reggie); the session log, March 2038 (VIII, found document)
+status: claude-draft
+placement: Side piece on the main line, overlapping 27, EXTRA-27-1 and EXTRA-27-2. February 2033 – March 2038, Cambridge. Reggie's session log and Hooper Street, February – March 2033 (I, POV Reggie, with found documents); Hooper Street and the Degrees of Freedom board, April – May 2033 (II, POV Reggie; found documents); Hooper Street, October 2033 – February 2034 (III, POV Reggie, with found documents); home and the gate on Mondays, 2035 – 2036 (IV, POV Reggie); the garden, May 2037 (V, POV Reggie); the kitchen, October – November 2037 (VI, POV Reggie); the stairs, the garden and the hall, December 2037 – March 2038 (VII, POV Reggie); the session log, March 2038 (VIII, found document)
 summary: In surgical trials, the learning curve is the period in which a surgeon is still getting better at an operation. It has to be measured, because the first patients get a different operation from the last, even when the name on the form is the same.
 line: main
 kind: side

@@ -3,8 +3,8 @@ title: Cross-Fostering
 series: Correspondence (e line)
 continues: 31e Data Access Request
 order: 32e
-status: claude-draft (alternate line e)
-placement: October 2046 – July 2048. The house off Mill Road, Cambridge, October 2046 (I, POV Ned); a flat in Camberwell, the same month (II, POV Ned); the Degrees of Freedom board, January 2047 (III, found documents); the Pobils' house in Bermondsey, April 2047 (IV, POV Pascual); the house off Mill Road, June 2047 (V, POV Reggie); a lab behind the hospital in Bristol, February 2048 (VI, POV Ned); the board, June 2048 (VII, found documents); the garden, July 2048 (VIII, POV Frances)
+status: claude-draft
+placement: Alternate line e. October 2046 – July 2048. The house off Mill Road, Cambridge, October 2046 (I, POV Ned); a flat in Camberwell, the same month (II, POV Ned); the Degrees of Freedom board, January 2047 (III, found documents); the Pobils' house in Bermondsey, April 2047 (IV, POV Pascual); the house off Mill Road, June 2047 (V, POV Reggie); a lab behind the hospital in Bristol, February 2048 (VI, POV Ned); the board, June 2048 (VII, found documents); the garden, July 2048 (VIII, POV Frances)
 summary: In animal studies, cross-fostering moves newborns to be raised by unrelated mothers, so that what's inherited can be told apart from what's learned. You can't do it to people. You can only find the families where life has done it already, and ask them, very carefully, whether they'd mind.
 line: e
 kind: installment

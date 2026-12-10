@@ -3,8 +3,8 @@ title: Historical Control
 series: Correspondence (e line)
 continues: 28e Interaction Effect
 order: EXTRA-28e-1
-status: claude-draft (side piece on the e line, after 28e; between 27e III and IV)
-placement: September 2031 – Easter 2032. The house off Mill Road, Cambridge, September 2031 (I, POV Frances); Cath's house in Norwich, Easter Saturday 2032 (II, POV Frances; III, POV Owen); Cath's kitchen, the same night (IV, POV Frances); the A11, Easter Monday (V, POV Frances)
+status: claude-draft
+placement: Side piece on the e line, after 28e; between 27e III and IV. September 2031 – Easter 2032. The house off Mill Road, Cambridge, September 2031 (I, POV Frances); Cath's house in Norwich, Easter Saturday 2032 (II, POV Frances; III, POV Owen); Cath's kitchen, the same night (IV, POV Frances); the A11, Easter Monday (V, POV Frances)
 summary: A historical control is a comparison group taken from another time or another place, not randomised alongside the patients being treated. Regulators distrust it, rightly. It is often the only comparison anybody has.
 line: e
 kind: side

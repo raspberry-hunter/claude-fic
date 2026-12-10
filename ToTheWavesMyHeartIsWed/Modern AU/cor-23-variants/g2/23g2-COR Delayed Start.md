@@ -3,8 +3,8 @@ title: Delayed Start
 series: Correspondence
 continues: Expression of Concern
 order: 23g2
-status: claude-draft (variant of 23g, branching inside 23g §IV, at Frances's door: he stops)
-placement: 10–11 December 2025. The railway hotel, York (I, POV Reggie; II, POV Frances); the 14:06 from York (III, POV Reggie); Peterborough to Cambridge (IV, POV Frances); the flat in Cambridge (V, POV Reggie; VI, POV Frances)
+status: claude-draft
+placement: Variant of 23g, branching inside 23g §IV, at Frances's door: he stops. 10–11 December 2025. The railway hotel, York (I, POV Reggie; II, POV Frances); the 14:06 from York (III, POV Reggie); Peterborough to Cambridge (IV, POV Frances); the flat in Cambridge (V, POV Reggie; VI, POV Frances)
 summary: In a delayed-start design, one arm gets the treatment at once and the other waits. Then everybody gets it. The question is whether the late starters ever catch up, or whether the waiting has cost them something they can't get back. Sometimes they catch up very fast indeed.
 line: g2
 kind: installment

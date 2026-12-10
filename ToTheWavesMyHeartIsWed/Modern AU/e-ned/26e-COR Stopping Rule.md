@@ -3,8 +3,8 @@ title: Stopping Rule
 series: Correspondence (e line)
 continues: 25e Accrual
 order: 26e
-status: claude-draft (alternate line e)
-placement: July 2028 – June 2029. The house off Mill Road, Cambridge, 9 July 2028 (I, POV Reggie); the day sheet on the fridge, August (II, found documents); the garden bench, September (III, POV Frances); the house, October (IV, POV Reggie); the Degrees of Freedom board, October (V, found documents); the register office, Cambridge, Saturday 16 June 2029 (VI, POV Cath)
+status: claude-draft
+placement: Alternate line e. July 2028 – June 2029. The house off Mill Road, Cambridge, 9 July 2028 (I, POV Reggie); the day sheet on the fridge, August (II, found documents); the garden bench, September (III, POV Frances); the house, October (IV, POV Reggie); the Degrees of Freedom board, October (V, found documents); the register office, Cambridge, Saturday 16 June 2029 (VI, POV Cath)
 summary: A stopping rule is written into the protocol before the trial starts. It says when the trial must halt, and it's written in advance because by the time it's needed, nobody involved will want to stop.
 line: e
 kind: installment

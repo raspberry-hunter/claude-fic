@@ -3,8 +3,8 @@ title: Table 1
 series: Inception Cohort
 continues: Expression of Interest (EXTRA-25l-1, l line)
 order: 01-IC
-status: claude-draft (first installment of a new series: Clara at boarding school)
-placement: Sunday 4 – Friday 9 September 2033, Clara's first week at Easterhay School, Hertfordshire. Clara is eleven, a weekly boarder in Fenn (the junior girls' house), room Lea, form Shell C. POV Clara Tar (I–IV, VI, VIII), Mrs Abernethy (V), found document (VII).
+status: claude-draft
+placement: First installment of a new series: Clara at boarding school. Sunday 4 – Friday 9 September 2033, Clara's first week at Easterhay School, Hertfordshire. Clara is eleven, a weekly boarder in Fenn (the junior girls' house), room Lea, form Shell C. POV Clara Tar (I–IV, VI, VIII), Mrs Abernethy (V), found document (VII).
 summary: The first table in nearly every trial paper, describing everybody enrolled before anything has been done to them: age, sex, where they came from. Hardly anybody reads it. Everything after it depends on it.
 line: ic
 kind: installment

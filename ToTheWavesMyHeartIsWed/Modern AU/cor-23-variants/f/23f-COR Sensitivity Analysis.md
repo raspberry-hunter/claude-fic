@@ -3,8 +3,8 @@ title: Sensitivity Analysis
 series: Correspondence
 continues: Expression of Concern
 order: 23f
-status: claude-draft (alternate line, branching inside 22 §VI: no neck rub)
-placement: 18 November – 14 December 2025. The flat in Cambridge, Kit and Joan's, and the road north (I, POV Frances); a wedding at a farm in the Peak District (II, POV Reggie; III, POV Frances; IV, POV Reggie; V, POV Frances); the farm and Kit and Joan's (VI, POV Reggie)
+status: claude-draft
+placement: Alternate line, branching inside 22 §VI: no neck rub. 18 November – 14 December 2025. The flat in Cambridge, Kit and Joan's, and the road north (I, POV Frances); a wedding at a farm in the Peak District (II, POV Reggie; III, POV Frances; IV, POV Reggie; V, POV Frances); the farm and Kit and Joan's (VI, POV Reggie)
 summary: A sensitivity analysis asks whether a result survives a change in the assumptions. You take out a data point, or swap the model, or drop the one night everything seemed to turn on. If the effect is real, it's still there afterwards. Sometimes it's bigger.
 line: f
 kind: installment

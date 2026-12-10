@@ -3,8 +3,8 @@ title: Re-Consent
 series: Correspondence (extra)
 continues: Loss to Follow-Up
 order: EXTRA-28-3
-status: claude-draft (side piece on the main line, after EXTRA-28-2)
-placement: October 2041 – May 2054. All POV Hattie. Manchester, October 2041 – February 2043 (I); a student house in Fallowfield, the small hours, February 2043 (II); the university counselling service and Fallowfield, February – April 2043 (III); Edinburgh, May 2043 (IV); the Hope Valley line and Manchester, October 2043 – November 2044 (V); Cambridge, Christmas Eve 2044 (VI); Sheffield, May 2054 (VII)
+status: claude-draft
+placement: Side piece on the main line, after EXTRA-28-2. October 2041 – May 2054. All POV Hattie. Manchester, October 2041 – February 2043 (I); a student house in Fallowfield, the small hours, February 2043 (II); the university counselling service and Fallowfield, February – April 2043 (III); Edinburgh, May 2043 (IV); the Hope Valley line and Manchester, October 2043 – November 2044 (V); Cambridge, Christmas Eve 2044 (VI); Sheffield, May 2054 (VII)
 summary: When a child who was enrolled in a trial turns eighteen, she is asked again, in her own name, whether she wants to stay in. Her parents' signature stops counting. Some participants withdraw. Some say yes to everything they were already doing, and it means something different, because now it's theirs.
 line: main
 kind: side

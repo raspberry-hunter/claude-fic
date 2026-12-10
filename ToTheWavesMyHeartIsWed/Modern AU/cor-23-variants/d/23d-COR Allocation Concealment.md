@@ -3,8 +3,8 @@ title: Allocation Concealment
 series: Correspondence
 continues: Expression of Concern
 order: 23d
-status: claude-draft (alternate line, branching from the end of 22)
-placement: 20 November – 14 December 2025. The flat in Cambridge (I, POV Reggie); Kit and Joan's, and the road north (II, POV Frances); a wedding at a farm in the Peak District (III, POV Reggie; IV, POV Frances; V, POV Reggie; VI, POV Frances); Kit and Joan's (VII, POV Reggie)
+status: claude-draft
+placement: Alternate line, branching from the end of 22. 20 November – 14 December 2025. The flat in Cambridge (I, POV Reggie); Kit and Joan's, and the road north (II, POV Frances); a wedding at a farm in the Peak District (III, POV Reggie; IV, POV Frances; V, POV Reggie; VI, POV Frances); Kit and Joan's (VII, POV Reggie)
 summary: Allocation concealment means that nobody enrolling a participant can see in advance which arm they'll be put in. It isn't the same as blinding. It protects only the moment of assignment. Afterwards, everybody may know perfectly well.
 line: d
 kind: installment

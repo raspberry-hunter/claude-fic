@@ -3,8 +3,8 @@ title: Selection Bias
 series: Correspondence (extra)
 continues: Participant-Reported Outcome
 order: EXTRA-27-1
-status: claude-draft (side piece on the main line, overlapping 27)
-placement: September 2032 – March 2034, Cambridge. Hooper Street Primary and the house off Mill Road, September 2032 – January 2033 (I, POV Iris); Hooper Street, January – February 2033 (II, POV Ruth Haslam); the Degrees of Freedom board, February 2033 (III, found documents); the school, home, the Whitlocks' and a secondary school across town, February 2033 – March 2034 (IV, POV Iris)
+status: claude-draft
+placement: Side piece on the main line, overlapping 27. September 2032 – March 2034, Cambridge. Hooper Street Primary and the house off Mill Road, September 2032 – January 2033 (I, POV Iris); Hooper Street, January – February 2033 (II, POV Ruth Haslam); the Degrees of Freedom board, February 2033 (III, found documents); the school, home, the Whitlocks' and a secondary school across town, February 2033 – March 2034 (IV, POV Iris)
 summary: Selection bias is what happens when the way people are chosen shapes the result, so that what you see says more about the choosing than about the thing you meant to measure. The usual cure is to take the choosing away from anybody with a stake in it.
 line: main
 kind: side

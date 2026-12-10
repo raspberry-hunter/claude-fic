@@ -3,8 +3,8 @@ title: Adjudication
 series: Correspondence (e line)
 continues: 28e Interaction Effect
 order: 29e
-status: claude-draft (alternate line e)
-placement: September 2035 – March 2037, Cambridge. Hooper Street Primary, September 2035 – January 2037 (I, POV Ruth Haslam); Hooper Street, the following week (II, POV Ned); Hooper Street and the house off Mill Road, the same week (III, POV Reggie); Hooper Street, the Monday after (IV, POV Ruth); Hooper Street and home, the same day (V, POV Ned); Hooper Street and home, February – March 2037 (VI, POV Reggie)
+status: claude-draft
+placement: Alternate line e. September 2035 – March 2037, Cambridge. Hooper Street Primary, September 2035 – January 2037 (I, POV Ruth Haslam); Hooper Street, the following week (II, POV Ned); Hooper Street and the house off Mill Road, the same week (III, POV Reggie); Hooper Street, the Monday after (IV, POV Ruth); Hooper Street and home, the same day (V, POV Ned); Hooper Street and home, February – March 2037 (VI, POV Reggie)
 summary: An adjudication committee decides, blind to who got which treatment, whether each disputed event counts. Its members are chosen for having no stake in the answer. Nobody ever much likes its decisions, which is roughly how you can tell it's working.
 line: e
 kind: installment

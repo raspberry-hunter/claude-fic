@@ -3,8 +3,8 @@ title: Source Data
 series: Correspondence
 continues: Expression of Concern
 order: EXTRA-23c-1
-status: claude-draft (side piece on the 23c line; after 23c it follows the main line)
-placement: January 2024 – July 2031. Frances's flat, Cambridge (I–VI, POV Bryony); the house off Mill Road, Sean's flat, the register office and Grantchester (VII–VIII, POV Bryony)
+status: claude-draft
+placement: Side piece on the 23c line; after 23c it follows the main line. January 2024 – July 2031. Frances's flat, Cambridge (I–VI, POV Bryony); the house off Mill Road, Sean's flat, the register office and Grantchester (VII–VIII, POV Bryony)
 summary: Source data are the original records of what happened, made at the site by the people who were there. Everything the sponsor sees is copied from them. When the two disagree, it's the source that counts.
 line: c
 kind: side
