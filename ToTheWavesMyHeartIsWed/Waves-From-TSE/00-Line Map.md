@@ -119,6 +119,8 @@ Folders are relative to `Waves-From-TSE/`. **ARV** is `TheCommonInterestDuology/
 
 ## 3. Line files: the conventions the build reads
 
+The build script is `../tools/build_epubs.py`, shared with `../Modern AU/`. From `ToTheWavesMyHeartIsWed/`, run `py -3 tools/build_epubs.py` (all books whose text has changed), `--list` (books and word counts, no building), `--check` (line files only), `--line acr-j` (one line) or `--force` (rebuild everything). Books go in `ToTheWavesMyHeartIsWed/`, kept out of git by `.gitignore`. It warns when a book is over 135,000 words, the Kindle limit Modern AU settled on.
+
 The same format as `../Modern AU/`'s line files, with three additions (marked **new**). The build script reads both folders.
 
 - **Front matter:** `title`, `line`, `book_title`, `branches_from`, `branch_point`, `status`.

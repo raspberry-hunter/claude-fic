@@ -16,4 +16,10 @@ To re-import (for example, after more work is done in the Project): download a f
 
 ## Building EPUBs
 
-Not written yet. See Line Map §5 for what the build has to do, and the decisions to make first.
+The build script is shared with `../Waves-From-TSE/` and lives one level up, in `../tools/build_epubs.py`. From `ToTheWavesMyHeartIsWed/`:
+
+```
+py -3 tools/build_epubs.py
+```
+
+It reads every line file's reading order, checks that each file is listed exactly once, and builds one EPUB per book (several for a line split into `### Book N:` sections) into `ToTheWavesMyHeartIsWed/`, where `.gitignore` keeps them out of git. Only books whose text has changed are rebuilt; `--force` rebuilds all, `--list` shows the books and word counts, `--line e` builds one line. The conventions it reads are in `../Waves-From-TSE/00-Line Map.md` §3.

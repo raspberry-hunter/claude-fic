@@ -1,2 +1,3 @@
-# Built EPUBs (rebuild with the build script; not tracked)
+# Built EPUBs (rebuild with tools/build_epubs.py; not tracked)
 *.epub
+.epub-build-state.json
