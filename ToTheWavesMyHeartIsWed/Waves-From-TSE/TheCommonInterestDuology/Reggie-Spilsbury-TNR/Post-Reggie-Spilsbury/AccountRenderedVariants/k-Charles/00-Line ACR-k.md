@@ -35,12 +35,32 @@ On 19 May 1954 Charles Cholmondeley took Monty to sea with Reggie's chart of the
 8. 08k-ACR_Open_Population
 9. 09k-ACR_Imperfect_Detection
 
-**Endings** (each opens with its own short "Previously" in the book)
+**Endings** (each is its own section of the book and opens with its own short "Previously")
 
-- **k**: 10k-ACR_Survivorship. Reggie dies first, in 1999. *Fellow Feeling* continues from here.
-- **k2**: 10k2-ACR_Competing_Risks, then 11k2-ACR_Conditional_Survival, then 12k2-ACR_Absorbing_State. Frances dies first, in March 1999.
-- **k3**: 12k3-ACR_Shared_Frailty, then **either** 12k3b-ACR_Stopping_Boundary **or** 12k3c-ACR_Proxy_Respondent (alternate outcomes). Reggie's dementia, with Frances alive.
-- **k4**: 12k4-ACR_Crossover_Design. Reversed: Frances declining.
+### k: Reggie dies first, in 1999
+
+*What changes:* Nothing; this is the ending the main sequence assumes. *Fellow Feeling* continues from here.
+
+1. 10k-ACR_Survivorship
+
+### k2: Frances dies first, in March 1999
+
+1. 10k2-ACR_Competing_Risks
+2. 11k2-ACR_Conditional_Survival
+3. 12k2-ACR_Absorbing_State
+
+### k3: Reggie's dementia, with Frances alive
+
+1. 12k3-ACR_Shared_Frailty
+2. 12k3b-ACR_Stopping_Boundary
+
+Not in the reading sequence (read at the end of this section):
+
+- 12k3c-ACR_Proxy_Respondent: *alternate*, of 12k3b: the other outcome
+
+### k4: reversed: Frances declining
+
+1. 12k4-ACR_Crossover_Design
 
 **Open question for C:** where k2, k3 and k4 branch from. They change events from 1999 on, but 07k–09k (1994–2014) assume Reggie died in 1999. Either they branch after 06k, or 07k–09k hold in them with changes.
 

@@ -37,7 +37,9 @@ Pascual married Dr Marguerite Sealy in 1962. In the spring of 1970 Alec wrote a 
 14. 18ic-ACR_Two_Degrees *(Alec and Callum)*
 15. 18id-ACR_Address_Unchanged *(Alec's death)*
 
-**Not in the sequence (alternate):** 18ib-ACR_Account_Stated_variant, a different final scene for 18i ("I'm warm": Callum). It goes in an "Alternates" section at the end of the book.
+**Not in the reading sequence:**
+
+- 18ib-ACR_Account_Stated_variant: *alternate*, of 18i's final scene ("I'm warm": Callum). Goes in an "Alternates" section at the end of the book.
 
 ## Branches off this line
 

@@ -28,9 +28,10 @@ In February 1957, at the licence inspection, Reggie gave the evidence against Al
 5. 07e-ACR_Quittance *(London, September 1966)*
 6. 08e-ACR_Cleared
 
-04e–08e are only in a past chat so far. Take exact filenames from the downloaded files.
+**Not in the reading sequence:**
 
-**Not in the book (retired):** x04e-ACR_Material_Facts and x05e-ACR_By_Return. An earlier attempt at 04e and 05e (1967–70), superseded by the run above (C, 8 December 2026).
+- x04e-ACR_Material_Facts: *retired draft*, an earlier attempt at 04e (1967–68), superseded by the run above (C, 8 December 2026)
+- x05e-ACR_By_Return: *retired draft*, an earlier attempt at 05e (1970), superseded by the run above (C, 8 December 2026)
 
 ## Branches off this line
 

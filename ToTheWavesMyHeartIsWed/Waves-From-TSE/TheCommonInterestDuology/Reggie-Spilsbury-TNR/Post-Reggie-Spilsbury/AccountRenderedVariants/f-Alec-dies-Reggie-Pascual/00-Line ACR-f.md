@@ -23,43 +23,44 @@ In 1957 Reggie sent Alec away, after giving the evidence against him at the lice
 
 ## Reading order
 
-**f: *Windfall***
+### f: *Windfall*
 
 1. 09f-ACR_Windfall
-2. 10f-ACR_Remarks *(side piece: the students' view)*
+2. 10f-ACR_Remarks *(extra · side piece: the students' view)*
 
-**f2: the kiss isn't interrupted**
+### f2: the kiss isn't interrupted
 
 1. 09f2-ACR_On_Demand
-2. 09f2x-ACR_Remarks *(side piece: Baptiste's view of the same night)*
-3. 09f2y-ACR_Countersigned *(continuation: Pascual at dawn the next morning)*
+2. 09f2x-ACR_Remarks *(extra · side piece: Baptiste's view of the same night)*
+3. 09f2y-ACR_Countersigned *(extra · continuation: Pascual at dawn the next morning)*
 
-**f3: the shoulder rub and falling asleep**
+### f3: the shoulder rub and falling asleep
 
 1. 09f3-ACR_Night_Safe
 
-Alternates, at the end of the section: 09f3b-ACR_Sound (comic denial over four nights, an alternate take on 09f3) and 09f4-ACR_At_Sight (an alternate ending to 09f3: the Saturday morning, they kiss instead).
+Not in the reading sequence (alternates, read at the end of this section):
 
-**f5: all the way, then panic**
+- 09f3b-ACR Sound: *alternate*, of 09f3: comic denial over four nights
+- 09f4-ACR_At_Sight: *alternate*, an ending to 09f3: the Saturday morning, they kiss instead
+
+### f5: all the way, then panic
 
 1. 09f5-ACR_After_Date
 
-**f6: Pascual steals the first kiss**
+### f6: Pascual steals the first kiss
 
 1. 09f6-ACR_In_Counterparts
 
-**f7: the cold trip**
+### f7: the cold trip
 
 1. 09f7-ACR_Frozen_Assets
 
-**f8: roles reversed**
+### f8: roles reversed
 
 1. 09f8-ACR_Reversing_Entry
 2. 10f8-ACR_Normal_Range
-3. 10f8x-ACR_None_of_Ours *(side piece: the students' view)*
+3. 10f8x-ACR_None_of_Ours *(extra · side piece: the students' view)*
 4. 11f8-ACR_Steady_State *(the year after)*
-
-In the past chats so far, and not yet in the Project: 10f, 09f2x, 09f2y, 09f3b, 09f5, 09f6, 09f7, 11f8. Take exact filenames from the downloaded files.
 
 ## Branches off this line
 

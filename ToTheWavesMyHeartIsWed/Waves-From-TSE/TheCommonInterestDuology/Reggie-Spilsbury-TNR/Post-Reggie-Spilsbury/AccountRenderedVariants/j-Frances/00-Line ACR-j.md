@@ -49,40 +49,40 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 **Cambridge interludes** (side pieces, 1978–82, comic, set in and around the College Combination Room; suggested here as a section rather than at 19j, Line Map §5.7)
 
-- 19jx-ACR_Structural_Zero
-- 19jx2-ACR_Attributable_Risk
-- 19jx3-ACR_Unblinding
-- 19jy-ACR_Proceptivity
-- 19jz-ACR_Misclassification
-- 19jz2-ACR_Consortship
-- 19jz3-ACR_Hawthorne_Effect
+15. 19jx-ACR_Structural_Zero *(extra · side piece)*
+16. 19jx2-ACR_Attributable_Risk *(extra · side piece)*
+17. 19jx3-ACR_Unblinding *(extra · side piece)*
+18. 19jy-ACR_Proceptivity *(extra · side piece)*
+19. 19jz-ACR_Misclassification *(extra · side piece)*
+20. 19jz2-ACR_Consortship *(extra · side piece)*
+21. 19jz3-ACR_Hawthorne_Effect *(extra · side piece; may be a continuation of 19jz2: check)*
 
 **Alec, and the symposia**
 
-15. 22j-ACR_Inter-Observer_Agreement *(Penhale's symposium, 1983)*
-16. 23j-ACR_Time_Series
-17. 24j-ACR_Meta-Analysis *(Frances's symposium, 1985)*
-18. 25j-ACR_Type_II_Error *(Reggie's symposium, 1986)*
-19. 26j-ACR_Lost_to_Follow-Up
+22. 22j-ACR_Inter-Observer_Agreement *(Penhale's symposium, 1983)*
+23. 23j-ACR_Time_Series
+24. 24j-ACR_Meta-Analysis *(Frances's symposium, 1985)*
+25. 25j-ACR_Type_II_Error *(Reggie's symposium, 1986)*
+26. 26j-ACR_Lost_to_Follow-Up
 
 **The wedding**
 
-20. 27j-ACR_Interim_Analysis
-21. 28j-ACR_Pair_Bond
+27. 27j-ACR_Interim_Analysis
+28. 28j-ACR_Pair_Bond
 
 **Other eyes** (side pieces)
 
-- 28jw-ACR_Prior_Elicitation (the College betting book)
-- 28jx-ACR_Unobtrusive_Measures (Bostock)
-- 28jx2-ACR_Nearest-Neighbour_Distance (Bostock and Irene)
-- 28jx3-ACR_Record_Linkage (Bostock and Irene)
-- 28jx4-ACR_Snowball_Sampling (Bostock and Irene)
-- 28jy-ACR_Latent_Variable (Bertram)
-- 28jz-ACR_Focal_Sampling (Janet Hepworth)
+29. 28jw-ACR_Prior_Elicitation *(extra · side piece: the College betting book)*
+30. 28jx-ACR_Unobtrusive_Measures *(extra · side piece: Bostock)*
+31. 28jx2-ACR_Nearest-Neighbour_Distance *(extra · side piece: Bostock and Irene)*
+32. 28jx3-ACR_Record_Linkage *(extra · side piece: Bostock and Irene; may be a continuation of 28jx2: check)*
+33. 28jx4-ACR_Snowball_Sampling *(extra · side piece: Bostock and Irene; may be a continuation of 28jx2: check)*
+34. 28jy-ACR_Latent_Variable *(extra · side piece: Bertram)*
+35. 28jz-ACR_Focal_Sampling *(extra · side piece: Janet Hepworth)*
 
 **Coda**
 
-22. 29j-ACR_Resighting *(Reggie dies in 1999; Charles is found in 2003)*
+36. 29j-ACR_Resighting *(Reggie dies in 1999; Charles is found in 2003)*
 
 ## Branches off this line
 

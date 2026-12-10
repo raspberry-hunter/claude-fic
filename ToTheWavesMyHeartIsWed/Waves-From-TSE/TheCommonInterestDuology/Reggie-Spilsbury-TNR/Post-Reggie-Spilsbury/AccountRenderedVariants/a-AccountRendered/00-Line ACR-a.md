@@ -29,6 +29,10 @@ In February 1957 Dewar & Lecky's solicitors write. They want 197's material, and
 6. 06-ACR_By_Permission
 7. 07-ACR_Received_with_Thanks
 
+**Not in the reading sequence:**
+
+- Contents: *reference*, C's older contents page for all the ACR lines (in `AccountRenderedVariants/`). Superseded by the line files and `00-Line Map.md`; kept for its notes.
+
 ## Branches off this line
 
 - b line, the bleak line: from the last line of 01. Alec doesn't ask Frank. Every other lettered line descends from b.

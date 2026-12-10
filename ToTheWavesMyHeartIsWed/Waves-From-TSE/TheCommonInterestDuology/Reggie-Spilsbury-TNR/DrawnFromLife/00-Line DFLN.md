@@ -21,17 +21,22 @@ John Weald's family arranged a match for him with Nora Benfield in the summer of
 
 ## Reading order
 
-0. (DFL 01 and 02, in `dfl/`, come first. Line Map §5.4 suggests including them in this book.)
-1. 03-DFLN_Noted_as_Such
-2. 04-DFLN_Near_Work
-3. 05-DFLN_In_Duplicate
-4. 06-DFLN_Joint_Reading
-5. 07-DFLN_Revised_Estimate
-6. 08-DFLN_Not_Struck_Out *(Alec's POV)*
-7. 09b-DFLN_Paragraph_Nine *(the wedding; consistent with TNR 15)*
-8. 10-DFLN_Uncontrolled *(Alec's POV, the wedding week; companion to TNR 15)*
+DFL 01 and 02 open this book, borrowed from the DFL line (Line Map §5.4 lean: include them, since DFLN can't stand without them). If C would rather summarise them, drop the first two entries and let the "Previously" carry them.
 
-**Not in the book (alternate):** 09-DFLN_Cohabitation. The first version of the wedding, superseded by 09b, and kept as "one of the speeches Reggie discarded."
+1. 01-DFL_The_Standard *(from the DFL line)*
+2. 02-DFL_On_Approval *(from the DFL line)*
+3. 03-DFLN_Noted_as_Such
+4. 04-DFLN_Near_Work
+5. 05-DFLN_In_Duplicate
+6. 06-DFLN_Joint_Reading
+7. 07-DFLN_Revised_Estimate
+8. 08-DFLN_Not_Struck_Out *(Alec's POV)*
+9. 09b-DFLN_Paragraph_Nine *(the wedding; consistent with TNR 15)*
+10. 10-DFLN_Uncontrolled *(Alec's POV, the wedding week; companion to TNR 15)*
+
+**Not in the reading sequence:**
+
+- 09-DFLN_Cohabitation: *alternate*, of 09b: the first version of the wedding, kept as "one of the speeches Reggie discarded"
 
 ## Branches off this line
 
