@@ -34,7 +34,7 @@ $statuses = 'claude-draft', 'my-draft', 'collaboration-draft'
 # --- Fiction files ---------------------------------------------------------
 $fiction = Get-ChildItem -Path $root -Recurse -Filter *.md |
     Where-Object { $_.Name -notlike '00-*' -and $_.Name -ne 'README.md' -and $_.Name -ne 'CLAUDE.md' -and
-                   (Get-Rel $_.FullName) -notlike 'reference/*' -and (Get-Rel $_.FullName) -notlike 'tools/*' }
+                   (Get-Rel $_.FullName) -notlike 'reference/*' -and (Get-Rel $_.FullName) -notlike 'tools/*' -and (Get-Rel $_.FullName) -notlike 'dist/*' }
 
 $stems = @{}
 foreach ($f in $fiction) {

@@ -19,9 +19,7 @@ A separate AU with its own premise, not a branch of the main line: **Frances mee
 
 None for the trunk: it opens in early 2015, with Frances on Alec's trial data monitoring committee, saying no.
 
-*AC - Arm A* opens with this summary of the trunk, since it doesn't include the trunk itself:
-
-*Previously, for arm A:* In 2015 Frances Pennock, a statistician at the trials unit in Cambridge, sat on the data monitoring committee for a trial run by Alec Spilsbury, a neurologist at Queen Square who also works for Limen, a company in King's Cross. She told him no. They fell for each other, and he arranged her replacement on the committee before she could declare it herself. She minded, and said so, and they have gone on like that: with a great deal of work, they brake each other. They bought a house in Chesterton and married in October 2018. When she asked in January 2019 to start a family, he took a month to think, at her suggestion, and came back with his reasons in order, the third against himself, before he said yes. Their son Hal was born at the Rosie on 17 April 2020, in lockdown, while Alec was on the Covid wards in London and living away from them. On 29 May 2020, six days after he came home for good, Alec found out that Hal is sensitive, and only to him: what Alec feels goes into his son through the skin. He has told nobody. For nearly two years he has made himself calm whenever there is skin, and reached for a muslin when he can't, and Frances, who noticed, has argued herself out of it. All she sees is that her husband, who never used to be calm, has become calm. On the statistics board, where she is setter, her friend thirdline (Reggie Tar) has been her sounding board since 2017. On the first Sunday in February 2022, with Hal asleep upstairs, Frances asks Alec to start thinking about a second child.
+*AC - Arm A* opens with its own summary of the trunk, since it doesn't include the trunk itself: see Book 2 below.
 
 ## Reading order
 
@@ -53,7 +51,7 @@ Two books (C, 9 December 2026; Line Map §5.10).
 
 **Arm A: Frances leaves**
 
-*Previously:* the summary of the trunk, above.
+*Previously:* In 2015 Frances Pennock, a statistician at the trials unit in Cambridge, sat on the data monitoring committee for a trial run by Alec Spilsbury, a neurologist at Queen Square who also works for Limen, a company in King's Cross. She told him no. They fell for each other, and he arranged her replacement on the committee before she could declare it herself. She minded, and said so, and they have gone on like that: with a great deal of work, they brake each other. They bought a house in Chesterton and married in October 2018. When she asked in January 2019 to start a family, he took a month to think, at her suggestion, and came back with his reasons in order, the third against himself, before he said yes. Their son Hal was born at the Rosie on 17 April 2020, in lockdown, while Alec was on the Covid wards in London and living away from them. On 29 May 2020, six days after he came home for good, Alec found out that Hal is sensitive, and only to him: what Alec feels goes into his son through the skin. He has told nobody. For nearly two years he has made himself calm whenever there is skin, and reached for a muslin when he can't, and Frances, who noticed, has argued herself out of it. All she sees is that her husband, who never used to be calm, has become calm. On the statistics board, where she is setter, her friend thirdline (Reggie Tar) has been her sounding board since 2017. On the first Sunday in February 2022, with Hal asleep upstairs, Frances asks Alec to start thinking about a second child.
 
 1. 09A-AC Protocol Violation
 2. 10A-AC Withdrawal of Consent

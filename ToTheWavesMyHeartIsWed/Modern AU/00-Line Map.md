@@ -285,7 +285,8 @@ The whole thing sits under one top-level folder in the vault, so it doesn't mix 
 │   ├── file-manifest.csv         folder, line and kind for every Project doc
 │   ├── import_project_docs.py    copies the docs in from the claude.ai export
 │   ├── check_files.ps1           checks front matter, line files and this map (§4.2)
-│   └── (the EPUB build script, to come)
+│   ├── build_epubs.ps1           builds the EPUBs into dist/ (§5, §6a)
+│   └── epub.css                  their stylesheet
 └── .gitignore                    keeps built EPUBs out of git
 ```
 
@@ -510,4 +511,4 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 - **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
 - **e line:** the book opens with 25 up to "And there he was." (see the e line file).
 
-**Still to do:** write the build script; check the extra labels, skip links and nested contents on C's Kindle with the first book.
+**Still to do:** check the extra labels, skip links and nested contents on C's Kindle. (The build script, `tools/build_epubs.ps1`, was written on 9 December 2026; first run built all 17 books, each under 130k words.)
