@@ -17,9 +17,11 @@ Branches inside 25, at the birth of Reggie and Frances's second child. In this l
 
 ## Previously
 
-Reggie and Frances got together on 24 April 2026, on the bench in the Botanic Garden where they had first met five years to the day before, and started trying for a second child straight away. They are bringing up Iris (born April 2023, and now four; Reggie is her legal father) in a house off Mill Road in Cambridge. In May 2027 Frances is in labour at the Rosie, with Reggie in the room this time. Everything in 25 happens as written up to the moment the baby arrives: "And there he was."
+Reggie and Frances got together on 24 April 2026, on the bench in the Botanic Garden where they had first met five years to the day before, and started trying for a second child straight away. They are bringing up Iris (born April 2023; Reggie is her legal father) in Frances's flat in Cambridge. The book then opens with 25, *Replication*, as written, from the beginning to the moment the baby arrives (§I, §II and §III up to "And there he was."). From there, the e line takes over.
 
 ## Reading order
+
+Prologue (C, 9 December 2026): 25-COR Replication, from the start up to and including "And there he was." (§III). It belongs to the main line; the e book reprints that stretch, marked as the opening of 25.
 
 1. 25e-COR Accrual
 2. 26e-COR Stopping Rule

@@ -459,7 +459,7 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 1. **One book per line, built from the line file.** The line file's reading order is the manifest. Where a line is too long for one book, the line file can mark split points.
 
 2. **The "Previously" notes need writing.** They're the one piece of new prose the move needs (§3.1). They should be short, in the house style, and say both what happened before the branch and what's different. A few need care:
-   - The e line branches mid-section in 25, so its note has to cover the first part of 25.
+   - The e line branches mid-section in 25, so its note has to cover the first part of 25. (Decided 9 December 2026: the e book opens with 25 itself, from the start up to "And there he was.", as a prologue; the note now covers only what comes before 25. See the e line file and rulings.)
    - The f, g and h variants assume 22 without the neck rub, which no file shows. Their notes should say so plainly.
    - The k and l lines change who someone *is* (Regina; Alec as a woman), so their notes should say so up front, before the reader meets a familiar name with the wrong pronoun.
 
