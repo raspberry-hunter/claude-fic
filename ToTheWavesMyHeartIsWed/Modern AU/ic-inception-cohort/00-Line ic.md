@@ -1,7 +1,7 @@
 ---
 title: Inception Cohort: Clara at boarding school
 line: ic
-book_title: (to be decided; Line Map §5.8)
+book_title: Inception Cohort
 branches_from: EXTRA-25l-1 Expression of Interest
 branch_point: after EXTRA-25l-1
 status: open (last written: 01-IC)

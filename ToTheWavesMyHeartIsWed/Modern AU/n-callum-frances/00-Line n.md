@@ -1,7 +1,7 @@
 ---
 title: n line: Reggie and Callum, Alec and Frances
 line: n
-book_title: (to be decided; Line Map §5.8)
+book_title: line n: Reggie and Callum, Alec and Frances
 branches_from: 29m-EOC Exclusion Criteria
 branch_point: after 29m
 status: open (last written: 34n)

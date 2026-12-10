@@ -1,7 +1,7 @@
 ---
 title: q line: parallel parenting kept
 line: q
-book_title: (to be decided; Line Map §5.8)
+book_title: line q: parallel, kept
 branches_from: 19p-EOC Corrigendum
 branch_point: after 19p
 status: finished (ends on the graduation photo, 24q)

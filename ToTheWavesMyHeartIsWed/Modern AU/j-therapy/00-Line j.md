@@ -1,7 +1,7 @@
 ---
 title: j line: therapy
 line: j
-book_title: (to be decided; Line Map §5.8)
+book_title: line j: therapy
 branches_from: 09-EOC Project Administration
 branch_point: after §IV (the night Reggie comes home from Manchester)
 status: finished (C: "17j is basically the end")

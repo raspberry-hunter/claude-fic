@@ -1,7 +1,7 @@
 ---
 title: k line: Regina
 line: k
-book_title: (to be decided; Line Map §5.8)
+book_title: line k: Regina
 branches_from: 09-EOC Project Administration
 branch_point: after §III (the hotel bar in Manchester)
 status: open (last written: 23k)

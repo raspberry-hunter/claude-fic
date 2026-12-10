@@ -1,7 +1,7 @@
 ---
 title: m line: they separate for good
 line: m
-book_title: (to be decided; Line Map §5.8)
+book_title: line m: separate for good
 branches_from: 23l-EOC Washout Period
 branch_point: after 23l (the end of the washout)
 status: open (last written: 43m)

@@ -1,7 +1,7 @@
 ---
 title: The 23 variants
 line: 23-variants
-book_title: (to be decided; Line Map §5.8)
+book_title: Correspondence: the 23 variants
 branches_from: 22-COR Follow-Up (and 23g, 23h)
 branch_point: see each variant below
 status: b–i written; each is a short alternate
@@ -91,9 +91,9 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 1. 23i-COR Unscheduled Visit
 2. EXTRA-23i-1 Observer Bias *(extra · side piece)*
 
-Not in the reading sequence:
+Outtakes, at the end of the book (Line Map §5.9):
 
-- x23i-IV Dream (physical): *retired draft*, kept for comparison (Line Map §5.9)
+- x23i-IV Dream (physical): *retired draft*, the unused version of 23i §IV, kept for its physical detail
 
 ## Branches off this line
 

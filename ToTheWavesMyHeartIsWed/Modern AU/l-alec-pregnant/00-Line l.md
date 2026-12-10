@@ -1,7 +1,7 @@
 ---
 title: l line: Alec pregnant
 line: l
-book_title: (to be decided; Line Map §5.8)
+book_title: line l: Alec pregnant
 branches_from: 09-EOC Project Administration
 branch_point: after §III (the hotel bar in Manchester)
 status: open (last written: 28l)

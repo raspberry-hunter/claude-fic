@@ -1,7 +1,7 @@
 ---
 title: p line: parallel parenting, no pandemic
 line: p
-book_title: (to be decided; Line Map §5.8)
+book_title: line p: parallel, no pandemic
 branches_from: 15l-EOC Ahead of Print
 branch_point: replaces 16l onward (in this AU there is no pandemic)
 status: open (last written: 23p)

@@ -496,4 +496,18 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 - **EPUBs:** for C's own use; branch books don't include the parent line, but open with a "Previously" note.
 - **EXTRAs:** each lives in its own line's folder (the main line's in `3-cor/`, no separate `extras/` folder). Each gets a `kind:` (side, continuation, alternate) in front matter; no renames; new files follow the naming rule in §3.2. In the EPUB, C must always be able to tell she's reading an extra, and be able to skip it.
 
-**Still to decide** (CC proposes, C approves): how the main line splits into books (§5.3); how extras are marked and skipped (§5.4); where the Alec pieces go (§5.5); where the alternate goes (§5.6); book titles (§5.8); retired drafts (§5.9); how AC splits (§5.10).
+**Still to decide** (as of 8 December): how the main line splits into books (§5.3); how extras are marked and skipped (§5.4); where the Alec pieces go (§5.5); where the alternate goes (§5.6); book titles (§5.8); retired drafts (§5.9); how AC splits (§5.10). All decided on 9 December: see §6a.
+
+## 6a. Decided (9 December 2026)
+
+- **Reader:** C reads on a Kindle, which gets unstable with very long books. Keep each book under about 135k words (roughly a 490-page paperback), and put each installment in its own file inside the EPUB.
+- **Main line (§5.3):** four books. *No Competing Interests / Expression of Concern* (01–13, 77k); *Correspondence, Part 1* (14–25, 77k); *Correspondence, Part 2* (26–29, 104k); *Correspondence, Part 3* (30–34 and the Alec section, 98k). The main line file lists each book's contents.
+- **Extras (§5.4):** a missing scene goes after the installment it belongs to, or between the two it falls between, as numbered; strict date order doesn't work, because the COR installments overlap. One set inside an installment (EXTRA-22-1, EXTRA-28-1) goes after it rather than splitting it. A run of extras that tells its own story is collected into one section. Each extra is labelled, has a skip link, and is indented in the contents (to be checked on C's Kindle with the first book).
+- **Alec pieces (§5.5):** collected, in order, as a section after 34 in *Correspondence, Part 3*. C, on such collections: "I'd put all of those together."
+- **Alternate (§5.6):** EXTRA-31-1b *Late Responder* in an Alternates section at the end of *Correspondence, Part 3*.
+- **Titles (§5.8):** the series title, with *Part N* where a series is split. Lines: the line letter and a few words (`line k: Regina`), recorded as `book_title` in each line file; the words are Claude's, from the line names, for C to change if she likes. *Correspondence: the 23 variants*; *Inception Cohort*.
+- **Outtakes (§5.9):** only the two `retired` files. Each goes in an Outtakes section at the end of its own book: x16 in *Correspondence, Part 1*, x23i-IV Dream (physical) in the 23 variants book.
+- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
+- **e line:** the book opens with 25 up to "And there he was." (see the e line file).
+
+**Still to do:** write the build script; check the extra labels, skip links and nested contents on C's Kindle with the first book.

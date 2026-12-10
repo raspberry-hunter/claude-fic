@@ -1,7 +1,7 @@
 ---
 title: o line: mixed, cooling
 line: o
-book_title: (to be decided; Line Map §5.8)
+book_title: line o: mixed, cooling
 branches_from: 24m-EOC Outcome Switching
 branch_point: after 24m
 status: open (last written: 35o)

@@ -1,7 +1,7 @@
 ---
 title: e line: Ned
 line: e
-book_title: (to be decided; Line Map §5.8)
+book_title: line e: Ned
 branches_from: 25-COR Replication
 branch_point: inside 25, at "And there he was." (25 §I–II and §III up to that line stand)
 status: finished (C: 31e "a great cap"; 32e closes it)
