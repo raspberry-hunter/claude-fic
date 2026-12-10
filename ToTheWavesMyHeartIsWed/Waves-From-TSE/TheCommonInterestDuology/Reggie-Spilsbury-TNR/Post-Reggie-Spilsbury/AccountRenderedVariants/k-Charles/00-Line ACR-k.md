@@ -23,6 +23,12 @@ On 19 May 1954 Charles Cholmondeley took Monty to sea with Reggie's chart of the
 
 ## Reading order
 
+Two books (C, 10 December 2026): the main sequence with the ending it assumes, then the other endings as a book of their own, with its own title.
+
+### Book 1: *ACR k line, Part 1* (01k–09k, then the k ending)
+
+*Previously:* the line's "Previously", above.
+
 **Main sequence** (folder `main/`)
 
 1. 01k-ACR_Search_Effort *(1954 – March 1957)*
@@ -35,13 +41,15 @@ On 19 May 1954 Charles Cholmondeley took Monty to sea with Reggie's chart of the
 8. 08k-ACR_Open_Population
 9. 09k-ACR_Imperfect_Detection
 
-**Endings** (each is its own section of the book and opens with its own short "Previously")
-
 ### k: Reggie dies first, in 1999
 
 *What changes:* Nothing; this is the ending the main sequence assumes. *Fellow Feeling* continues from here.
 
 1. 10k-ACR_Survivorship
+
+### Book 2: *ACR k line: the other endings* (title to choose: it should say what's in it)
+
+*Previously:* *(To write: the k line up to 09k; these endings change events from 1999 on.)*
 
 ### k2: Frances dies first, in March 1999
 

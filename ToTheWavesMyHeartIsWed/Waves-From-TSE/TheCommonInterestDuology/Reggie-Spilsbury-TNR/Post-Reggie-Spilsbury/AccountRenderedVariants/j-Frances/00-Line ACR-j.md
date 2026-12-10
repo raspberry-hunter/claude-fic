@@ -21,6 +21,12 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 ## Reading order
 
+Two books (C, 10 December 2026): the first ends with 21j, the second has everything after.
+
+### Book 1: *ACR j line, Part 1* (08j–21j: courtship, the move, the trial year, Charles)
+
+*Previously:* the line's "Previously", above.
+
 **Correspondence and courtship (1974–75)**
 
 1. 08j-ACR_Missing_Values
@@ -46,6 +52,10 @@ In February 1957 Reggie gave the evidence against Alec at the licence inspection
 
 13. 20j-ACR_Omitted_Variable *(1977)*
 14. 21j-ACR_Sensitivity_Analysis
+
+### Book 2: *ACR j line, Part 2* (the Cambridge interludes, the symposia, the wedding and after)
+
+*Previously:* *(To write: the j line up to 21j.)*
 
 **Cambridge interludes** (side pieces, 1978–82, comic, set in and around the College Combination Room; suggested here as a section rather than at 19j, Line Map §5.7)
 

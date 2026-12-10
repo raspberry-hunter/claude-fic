@@ -39,7 +39,7 @@ C's original: To the Waves My Heart Is Wed, chapters 1–9 (not in this folder)
 │   │               │   └── m (after 07i)
 │   │               └── d (inside 07b)
 │   │                   ├── f, seven takes (no Marguerite)
-│   │                   ├── g (g1 and g2 endings)
+│   │                   ├── g (Pearl's g2 ending; g1 retired)
 │   │                   └── h
 │   └── Trilogy TSE 08–10 → ASA 01–12 → NFT 01–13
 │       └── divergence AUs (the 1946 corridor; and after NFT 13)
@@ -78,11 +78,11 @@ Folders are relative to `Waves-From-TSE/`. **ARV** is `TheCommonInterestDuology/
 | acr-d | (to decide) | `ARV/d-Alec-death-Reggie-healing/` | 2 | 12,301 | |
 | acr-e | (to decide) | `ARV/e-Alec-lives-Reggie-Pascual/` | 6 | 35,836 | |
 | acr-f | (to decide) | `ARV/f-Alec-dies-Reggie-Pascual/` | 13 | 83,148 | seven takes |
-| acr-g | (to decide) | `ARV/g-Win-Tillerman/` | 17 | 157,637 | g1 and g2 endings |
+| acr-g | (to decide) | `ARV/g-Win-Tillerman/` | 16 | 152,223 | two books: to Reggie's death (19g2), then 24g and Marcia's 21g–23g; g1 (18g) retired |
 | acr-h | (to decide) | `ARV/h-Clement/` | 6 | 70,254 | |
 | acr-i | (to decide) | `ARV/i-Alec-lives-Reggie-healing/` | 15 | 138,651 | |
-| acr-j | (to decide) | `ARV/j-Frances/` | 36 | 286,669 | 22 installments, 14 side pieces |
-| acr-k | (to decide) | `ARV/k-Charles/` | 16 | 165,904 | four endings |
+| acr-j | (to decide) | `ARV/j-Frances/` | 36 | 286,669 | two books: 08j–21j, then the rest; 22 installments, 14 side pieces |
+| acr-k | (to decide) | `ARV/k-Charles/` | 16 | 165,904 | two books: 01k–09k and the k ending, then the other endings (own title) |
 | acr-m | (to decide) | `ARV/m-Marilyn/` | 8 | 84,051 | |
 | ff | *Fellow Feeling* | `RST/Post-Reggie-Spilsbury/FF-FellowFeeling/` | 16 | 139,517 | |
 
@@ -172,6 +172,13 @@ The same format as `../Modern AU/`'s line files, with three additions (marked **
 
 - Author: C.C. No covers. For a Kindle. Built EPUBs go at the top level of `ToTheWavesMyHeartIsWed/`, and its `.gitignore` keeps them out of git.
 
+**Splits (C, 10 December 2026)**
+
+- The 135,000-word limit is a guide, not a hard rule: Kindle copes because each installment is its own file inside the EPUB.
+- **j:** two books. Part 1 is 08j–21j (125k); Part 2 is the Cambridge interludes, 22j–26j, the wedding, *Other eyes* and the coda (162k).
+- **k:** two books. Part 1 is 01k–09k and the k ending, 10k (117k). The other endings (k2, k3, k4; 53k) are a book of their own, which needs its own title, one that says what's in it.
+- **g:** two books. Part 1 runs to Reggie's death: 09g–17g, 18g2, 20g2, 19g2 (109k). Part 2 has the other installments: 24g, then Marcia's 21g–23g (43k). The g1 ending, 18g *In Credit* (Samuel Grant), is retired as `x18g-ACR_In_Credit`: kept, but not in a book.
+
 ## 5. Still open
 
 **For C to decide**
@@ -183,7 +190,7 @@ The same format as `../Modern AU/`'s line files, with three additions (marked **
 5. **DFLN:** include DFL 01–02 at the front (as now), or summarise them in the "Previously"?
 6. **NH:** *The Check* (May 1987) is placed after NH-07 (March 1988), because its own note says NH-07 is the ending. Right?
 7. **The Spilsbury AU** borrows SS 01 up to the paragraph its *Baseline* variant replaces. Right? And should it borrow *Case Series* up to the January 1947 costing too, rather than summarise it?
-8. **Long lines and splits:** j (287,000 words), k (166,000), g (158,000), FF (140,000) and i (139,000) are long for one book. The Waves map's leanings: split j at 19j (and 27j if needed), with the 19j side pieces as a "Cambridge interludes" section after 21j (as the line file now has it); g at 18 (shared 09g–17g, then g1 and g2); FF 14–16 (the far future) as a final section or a short book of its own; Marcia's 21g–23g as a section after 24g.
+8. **Long lines:** i (142k) and FF (138k) are each one book, a little over the guide. Split them (i after 14i; FF 14–16 as a short book), or leave them whole? And the k book of other endings needs its title.
 
 **For Claude to do**
 

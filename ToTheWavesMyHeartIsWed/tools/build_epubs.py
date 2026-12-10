@@ -252,7 +252,11 @@ class Line:
                 group.changes = p[len('*What changes:*'):].strip()
                 continue
             if p.startswith('*Previously:*'):
-                group.previously = p[len('*Previously:*'):].strip()
+                text = p[len('*Previously:*'):].strip()
+                if group.title is None:          # straight under "### Book N": the book's own
+                    book.previously = text
+                else:
+                    group.previously = text
                 continue
 
             bm = re.match(r'^\*\*([^*]+)\*\*(.*)$', first)
@@ -305,11 +309,13 @@ class Line:
 
             lead_in = p
 
-        # The line's own "Previously" opens a one-book line; in a multi-book line it is
-        # used only where a section says so ("the summary of the trunk, above").
+        # The line's own "Previously" opens a one-book line. In a multi-book line it is
+        # used only where a book or section says so ("the line's 'Previously', above").
         prev = self.previously()
         for b in self.books:
             if not multi:
+                b.previously = prev
+            elif 'above' in b.previously and len(b.previously) < 80:
                 b.previously = prev
             for g in b.groups:
                 if 'above' in g.previously and len(g.previously) < 80:
@@ -779,6 +785,15 @@ def main():
             except RuntimeError as err:
                 failed += 1
                 print(f'          FAILED: {err}')
+    if not args.list and not args.line and not args.folders:
+        # A full run: remove books this script built before that no longer exist
+        # (a line was split, or a book renamed).
+        for old in sorted(set(state) - set(names_used)):
+            path = os.path.join(args.out, old)
+            if os.path.exists(path):
+                os.remove(path)
+                print(f'Removed {old} (no longer a book)')
+            del state[old]
     if not args.list:
         with open(state_path, 'w', encoding='utf-8') as fh:
             json.dump(state, fh, indent=1, sort_keys=True)
