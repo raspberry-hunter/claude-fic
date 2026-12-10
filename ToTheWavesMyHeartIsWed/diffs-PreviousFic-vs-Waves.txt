@@ -1,0 +1,184 @@
+################ 01-TCI_Well_Kept.md
+@@ -54 +54 @@ There is a brass ring worked into the webbing opposite the buckle, and on the ri
+Pascual crouches on a beach at half past six in the morning with four feet of line in his fist and finds that he has nowhere to put any of it. He has been in this trade [-twenty-one-]{+nineteen+} years and his temper is a reliable instrument and it has always had somewhere to go: a man who left an animal on concrete, a man who did not fetch him at two in the morning, a man running an experiment on the only pair of hands on the station. There is no such man on this beach. There is only Juan's brother holding his hat, and the sea going about its business, and this.
+################ 02-TCI_Two_Questions.md
+@@ -59 +59,5 @@ She has drawn it. Badly, but to scale, with the stitch lines marked and the buck
+"It's a firm, and it's a firm that [-does this sort of thing more than once, because they have lined-]{+has done+} it [-for the animal's comfort and nobody thinks of that the first time."-]{+before."+}
+
+{+"How do you get that?"+}
+
+{+"They lined it."+} She turns the drawing round. {+"Nobody lines the first one. You line the second one, because the first one took the hair off." She squares the sheet.+} "I shall write to four people in the trade [-and I shall be-]{+as+} a woman furnishing a private zoological collection, which I have done before."
+@@ -67 +71,5 @@ Reggie waits.
+"You are going to find out who has been doing this," Hester says. [-"It may be six-]{+"Six+} weeks [-and it may be-]{+or+} a [-year, but you-]{+year. You+} will find out, because you do not [-stop. I want you to-]{+stop."+}
+
+{+"Possibly."+}
+
+{+"Certainly. So+} tell me now, in a chair, with tea in front of you, what you will do on the day you know."
+@@ -101 +109,9 @@ At that John does look up.
+"The main sequence. In the book, in order, with everything else."
+
+{+"That's the opposite of two years ago."+}
+
+{+"It is."+} Reggie puts his hands behind his back. "Two years ago I had two of your plates taken out of that book and sent to[-a clerk in-] London to [-lose,-]{+be lost,+} and [-I would-]{+I'd+} do it again on that [-day. This is the other thing. Whatever happens after this,-]{+day."+}
+
+{+"And now?"+}
+
+{+"Now+} I want a numbered run in your hand[-that runs-] from the twenty-sixth of April [-without a-]{+with no+} gap in it, and[-I want-] four hundred pages[-on-] either side of [-it-]{+it,+} so that {+nobody can ever say+} it [-cannot be made to look like a thing somebody-]{+was+} assembled."
+@@ -113 +129 @@ John thinks about that for a moment.
+The Colonel sees him at [-eleven,-]{+half past ten,+} at his desk, with the door shut, and Reggie tells him all of it.
+@@ -159 +175,9 @@ Reggie finds he is standing up and has no memory of having done it.
+"Because it came to nothing," the Colonel says, "and because a dealer writes to [-everybody, and because in-]{+everybody."+}
+
+{+"That is not the whole of it."+}
+
+{+"No." He looks up. "In+} October 1954 you had been in [-my-]{+this+} office three times in five weeks [-explaining to-]{+telling+} me at[-considerable-] length why we should not take another [-animal, and-]{+animal.+} I[-had-] formed the view that a letter offering to sell you one would not improve your temper."
+
+[-He looks up.-]{+"Ah."+}
+
+"That was the reason at the time and it was a reasonable one. It is not a good one now and I [-am not going to-]{+shan't+} pretend it is. There."
+@@ -181 +205,5 @@ That is the whole of the apology and it is more than Reggie expected and he does
+"Find out whether it's service," Reggie says. "Ours or [-theirs. Because-]{+theirs."+}
+
+{+"And+} if [-it's a service programme then-]{+it is?"+}
+
+{+"Then+} it has a number and an estimate and a man who signs for it, and [-there is-]{+there's+} nothing whatever we can do about any of [-it. And-]{+it." He shrugs. "And+} if it's commercial, then it's money, and money leaves a track."
+@@ -185 +213 @@ The Colonel turns his pen over on the blotter.
+"I have four men I could ask," he says. "Two [-of them I would trust and two of them I would not, and-]{+I'd trust. And+} the two [-I would-]{+I'd+} trust are the two who would understand the question." He sets the pen down. [-"I will-]{+"I'll+} ask one. One, Tar, and I[-will-] choose [-which-]{+which,+} and I[-will-] choose the week."
+@@ -189 +217,5 @@ The Colonel turns his pen over on the blotter.
+"Don't thank me [-yet, because you have not understood what you have asked for."-]{+yet."+} He leans back. "An enquiry is an answer. [-Whoever-]{+You have grasped that."+}
+
+{+"I have."+}
+
+{+"Whoever+} I write to will know [-within-]{+inside+} a day that Bevan at the Martin has begun to wonder who [-is keeping merfolk, and he-]{+keeps merfolk. He+} will mention [-it to somebody, and inside-]{+it. In+} a month there [-will be-]{+are+} men in two capitals who know[-that-] this station is interested."
+@@ -193 +225 @@ The Colonel turns his pen over on the blotter.
+"Get further." The Colonel puts his hand flat on the file. "The licence comes up in November. [-It is four lines and it is-]{+Four lines,+} signed by the Colonial Secretary's office on my [-recommendation.-]{+recommendation, and+} I am sixty-three. [-The-]{+This+} Institute holds the only two[-specimens-] of [-this-]{+the+} animal anybody has[-ever-] kept alive [-for longer than-]{+past+} a season, and it holds them because a clerk renews a[-piece of-] paper for a man he has been told is sound."
+@@ -197 +229,9 @@ The fan is off. Out beyond the window somebody is scrubbing something.
+"I am going to make the enquiry," the Colonel says, "because I think you are [-right-]{+right,+} and because I am not prepared to sit here and be [-handled. But-]{+handled."+}
+
+{+"Sir."+}
+
+{+"But+} you will[-kindly-] hold {+it+} in your [-head,-]{+head+} from [-today,-]{+today+} that everything you do about this happens with Gamma and Chumley in a concrete box forty yards from where you are [-sitting, and that they-]{+sitting."+}
+
+{+"I know that."+}
+
+{+"You do not, or you would have said it before I did." He closes the file. "They+} are not mine and they are not yours. They are the Colonial Secretary's, and he has never seen them."
+@@ -245 +285,5 @@ Reggie stops.
+"You've been trying to write a man a question." Pascual says it the way he says a diagnosis, flat, as though it were the temperature of something. "Don't. Tell him you've got a thing and that you're not going to write to him about [-it. If-]{+it."+}
+
+{+"And?"+}
+
+{+"If+} he's in it, he learns you have a body and nothing else, which he'd have inside a month anyway. And if he isn't in it,[-then-] he'll come."
+@@ -331 +375 @@ Afterwards Pascual lies with one arm over his eyes and his chest going like a ma
+He gets up at half past two and goes out to the office in his shirtsleeves and writes it in one go, without a draft, in [-eleven-]{+nine+} minutes, and does not change a word of it in the morning.
+@@ -354 +398,5 @@ He reads it once and seals it and does not read it again, and goes back to bed,
+"No." Pascual has the residue net over his shoulder and is watching the water. "You said it in the room on Friday before you wrote [-it, and I heard you say it, and we-]{+it. We+} both looked at it and neither of us had anything [-better. That's-]{+better."+}
+
+{+"That's all?"+}
+
+{+"That's+} the whole of the conversation and it hasn't changed in two days." He shifts the net. "Now come and look at his [-flank, because that-]{+flank. That+} raw place from the tank has gone entirely and [-you've never once-]{+you haven't+} looked at [-it."-]{+it since August."+}
+################ 04-TCI_Accession.md
+@@ -136 +136 @@ Pascual gets about four feet.
+Reggie does not remember deciding to move and is, in the event, not quick enough by any standard that matters; what saves it is that Pascual is a man who has spent [-twenty-one-]{+nineteen+} years putting his hands on things that can be damaged, and Reggie gets a fistful of his shirt at the shoulder and says his name once, and it is enough.
+################ 07-TCI_Consideration.md
+@@ -102 +102 @@ The second time is whether the wedge on the left humerus is one focus or two, an
+He has worked with nine pathologists in [-twenty-one-]{+nineteen+} years. Two of them were better than he is. Neither of them could do that.
+@@ -224 +224 @@ Pascual stands there.
+"There it is," Spilsbury says. "That is the whole of the answer and you may have it.[-The bill was his.-] I [-could read-]{+did not withhold+} it[-perfectly well-] from {+him. Withholding requires+} the [-next room, and it was not addressed-]{+thing to have occurred+} to [-me."-]{+you."+}
+@@ -226 +226 @@ Pascual stands there.
+[-"You knew."-]{+"And it didn't."+}
+@@ -228 +228 @@ Pascual stands there.
+"I [-knew to within-]{+had no more idea that+} a [-very little." He does not look round. "One does not stop a man doing a thing when he pays for it and one collects. It would be a species-]{+cost was accruing than I have+} of [-foolishness."-]{+what the weather is doing in Reykjavik."+}
+@@ -232 +232 @@ Pascual stands there.
+"That is not remorse, Pobil." He moves the sand with the side of his shoe, once. "I should be obliged if you did not hear it as remorse, because you will be waiting a long time. It is {+a defect in+} an [-account,-]{+instrument+} and I am [-giving it to you."-]{+reporting it."+}
+################ 09-TCI_Cold_Storage.md
+@@ -304 +304 @@ Jean stands there.
+She writes it that afternoon. Two lines, dated the twenty-seventh of July, in her own hand, and she takes it to Hester and Hester reads it and puts it in the box file at the back where the standing instructions go and does not say anything about it for [-eighteen-]{+twelve+} days.
+@@ -306 +306 @@ She writes it that afternoon. Two lines, dated the twenty-seventh of July, in he
+What Hester says, [-eighteen-]{+twelve+} days later, when it matters, is another thing.
+################ 10-TCI_Disposal.md
+@@ -126 +126 @@ Spilsbury is not in the room. He is at the pens, where he goes at four, and has
+The letter comes on the Tuesday, the fourteenth,[-by the government launch, which calls when the Secretariat pleases and not-] on [-any day a person could plan for,-]{+the mail boat,+} from the office of the Colonial Secretary.
+@@ -128 +128 @@ The letter comes on the Tuesday, the fourteenth, by the government launch, which
+It is not long. Hester reads it standing at the end of the verandah table with the [-launch-]{+bag+} still {+open+} at [-the jetty,-]{+her feet,+} and then reads it again sitting down, which she has not done with a document since 1946.
+################ 11-TCI_Professional_Opinion.md
+@@ -12 +12 @@ summary: Reggie wants the real programme drafted on paper so that he can see wha
+He has not touched him in [-forty-seven-]{+nineteen+} days.
+@@ -14 +14 @@ He has not touched him in forty-seven days.
+Pascual knows the figure because he knows every figure in this building; it is what he is; he could tell you Chumley's tail root for every month since May 1954 and the hours of the generator and the date of the last time he put his hands on Reginald Tar, which was the [-fourth-]{+twenty-fourth+} of July, on the floor, in the dark, with a man turning his head away from him.
+@@ -32 +32 @@ Then Reggie turns over and sleeps with his back against him, because he is cold
+[-Forty-seven-]{+Nineteen+} days.
+@@ -203 +203 @@ A veterinary opinion on a file attaches to the animal and not to the address. It
+He goes through it looking for the hole in it, because he has spent [-twenty-one-]{+nineteen+} years going through things looking for the hole in them, and the hole he finds is the one he can live with: that it tells the office there is somebody at the Martin who is contemplating the thing. He turns that over for about half an hour on the step in the dark and decides that the office has been told worse by Mr Lecky already, and that a warning from a vet is not a scandal, and that the animals are worth it.
+@@ -305 +305 @@ At about one o'clock Reggie turns over and puts his forehead against the back of
+They stay like that for a long time. It is the most either of them has touched the other since the [-fourth-]{+twenty-fourth+} of July and neither of them says one word about that either.
+@@ -307 +307 @@ They stay like that for a long time. It is the most either of them has touched t
+[-"Sixty-nine-]{+"Twenty-two+} days," says Reggie, into his shoulder blade, very quietly, after about ten minutes.
+################ 12-TCI_Overleaf.md
+@@ -36 +36 @@ He does not show it to anybody. He has been meaning to since the twentieth and t
+The reply comes on the fourth of October, [-a Thursday, by-]{+on+} the [-government launch,-]{+mail boat,+} and Jean brings it up, and Hester opens it at the verandah table at twenty past ten in the morning with all seven of them there.
+################ 14-TCI_The_Fourth_Line.md
+@@ -72 +72 @@ Pascual's chest does something he would not be able to describe to a colleague.
+"On the [-fourth-]{+twenty-fourth+} of July. You put your hands up and I turned my head and I have thought about it every day since and I have not been able to say it."
+@@ -100 +100 @@ He counts them.
+He stands in a red room with his hands flat on a bench and counts to twenty, out loud, in Spanish, because that is what his mother counted in, and gets to *veinte* and finds that his face is wet and that this is an entirely new development at [-forty-three-]{+forty-five+} years of age.
+@@ -120 +120 @@ On the second of November they have a short, ugly, entirely ordinary argument ab
+Hester [-has been at-]{+starts on+} him [-since-]{+on+} the [-twenty-fifth.-]{+fifth.+}
+@@ -318 +318 @@ They lie down.
+It is a hot night and neither of them sleeps for a long time, and Pascual lies there with a considerable quantity of Reginald Tar arranged along him and does the arithmetic he cannot help doing, which comes out at a hundred and [-thirty-one-]{+twelve+} days, and does not say it, because the man will be counting too and there is a boat in the morning.
+@@ -346 +346 @@ There is a long pause.
+They go on the thirteenth, he and the Colonel, on the[-government launch, which Hester has got them passage on because the-] mail [-boat is not until Wednesday and the Colonel will not travel to anything at the last minute,-]{+boat,+} with the four box files in a locked trunk and the forty photographs in a separate case because Hester will not have them in the same piece of luggage.
+################ 16-TCI_Fifty-One_Days.md
+@@ -14 +14 @@ Kingston in November is hotter than the cay and has no sea in it, which Pascual
+They are [-a week early,-]{+four days early+} because the Colonel will not travel to anything at the last [-minute, and for the first three days he will not let Pascual open the trunk.-]{+minute.+} They have two rooms at the Blue Mountain, which is a temperance hotel with brown walls and a fan that goes round at about the speed of a man thinking, and the trunk is under Pascual's bed because the Colonel said so and because neither of them has any intention of arguing about it.
+@@ -24 +24 @@ On the nineteenth the Colonel takes him out and makes him eat a large lunch and
+The package comes down on the [-Monday on Mr Alleyne's boat, which runs to Kingston for ice-]{+mail boat+} on [-Mondays and Thursdays and which Hester has evidently talked into carrying something else,-]{+the Monday+} and[-it-] is at the desk when they get back at four.
+@@ -32 +32 @@ He reads it standing at the desk and then sits down in a chair in the lobby of a
+Accession number one hundred and ninety-seven. Male, four years, six feet two. Removed by Dr A. Spilsbury from the applicant's holding pen at four o'clock on the morning of the eleventh of February 1956 and kept by him for fifty-one days in a stone fish pound at a place he declines to name. Daily record: feed offered, feed taken, weights, activity. Refused cut fish from the first day. Nineteen days of adequate intake on live fish. Then nothing, for thirty-one days, on the bottom at the seaward end with his face against the stone. Dead the [-second-]{+sixth+} of [-April.-]{+May.+} Post-mortem by Spilsbury over three days: nothing whatever.
+@@ -36,5 +36 @@ One of a pair.
+*He knew [-the animal was one of a pair,* writes Hester. *He knew what solitude does to them; he tells me he was told it at our own rail in May 1954, by you. He kept the animal alone regardless, in the belief that decline was a matter of feeding and that he was a better feeder than the men in Nassau, and the record is the record-]{+none+} of [-a man trying to prove that and failing. He did not have the bond-]{+this+} until the fourth of [-July, when-]{+July,* writes Hester, *when+} Reginald said it on the [-verandah.-]{+verandah, and+} I am satisfied that this is [-true,-]{+true+} and I have satisfied myself in the way you would expect.*[-*By you.*-]
+
+[-Pascual sits in a lobby chair and remembers a rail, and a calf butting an old female in the shoulder, and his own voice, louder than he meant it: *It is not pneumonia. It is solitude.* He said it to that man's face to get rid of him, and every word of it was true, and the man wrote it down and went and took an animal anyway.-]
+@@ -90 +86 @@ It comes out at nine lines and the ninth is the only one that matters.
+[-*Every line of it was written by a man who expected-]{+*The last entry is before+} the [-animal to live.*-]{+hypothesis.*+}
+@@ -92 +88 @@ It comes out at nine lines and the ninth is the only one that matters.
+Then, because he is [-forty-three-]{+forty-five+} years old and alone in a brown room in Kingston at twenty to four in the morning, he writes one more line underneath, which has nothing whatever to do with the hearing.
+@@ -216 +212 @@ He does not raise his voice. He observes that the Institute has handed in a docu
+"The paper is fifty-one lines in a man's own hand, dated daily, {+written+} by somebody who [-thought he knew-]{+had no idea at the time+} what he was recording." Pascual puts his palm flat on the table, which he had promised Hester he would not do. "He [-took that animal to prove it could be kept on its own, if-]{+did not find out until+} the [-feeding was right."-]{+fourth of July."+}
+@@ -218 +214 @@ He does not raise his voice. He observes that the Institute has handed in a docu
+"That is [-an admission."-]{+convenient."+}
+@@ -220 +216 @@ He does not raise his voice. He observes that the Institute has handed in a docu
+[-"It is. It's also-]{+"That is+} the only reason [-the book's-]{+it's+} worth anything. He wasn't [-keeping it for us.-]{+proving a case.+} He was keeping [-it to prove himself right, and he kept it straight,-]{+a book,+} because he keeps books, and the book [-says-]{+turned out to say a thing+} he [-was wrong."-]{+didn't want it to say."+}
+@@ -224 +220 @@ He does not raise his voice. He observes that the Institute has handed in a docu
+"No. It's an argument about[-what he was expecting-] when [-he wrote it."-]{+the entries were made."+} He takes his hand off the table. "The [-feed's taken for nineteen days. The weights hold. The husbandry doesn't fail once, and on the twentieth day-]{+last entry is+} the [-animal stops anyway."-]{+sixth of May."+}
+@@ -228 +224 @@ He does not raise his voice. He observes that the Institute has handed in a docu
+"And the hypothesis it supports wasn't stated by anybody in the world until the fourth of July.[-The last entry is the second of April.-] He couldn't have written it to [-fit ours, and-]{+fit. On the sixth of May there was nothing for+} it [-doesn't fit his."-]{+to fit."+}
+@@ -311 +307 @@ Then he folds it along the crease and puts it in his breast pocket, where it sta
+[-Alleyne's-]{+The mail+} boat [-goes back-]{+leaves+} on the [-Thursday, the twenty-second,-]{+twenty-second+} and it is ten hours to the cay.
+################ 22-TCI_Paragraph_Five.md
+@@ -94 +94 @@ Hester brings it out to him at the pens, which she never does, and he knows befo
+"The Zoological Society circulates[-the-] titles [-promised for its summer meeting. Reginald sent yours-]{+of papers received. Yours went+} in on the second." She has it in her hand. "*Mortality in captive Nereopithecus following removal of a paired conspecific: four cases.* There is not a word in that title that anybody could object to, and if you are Mr Lecky it is the only thing you have thought about since Friday."
+################ 09f6-ACR_In_Counterparts.md
+@@ -134 +134 @@ His hands have found Reggie's back. Reggie's still in his shirt, and it's crease
+"I wasn't planning on being in bed. I was planning on sitting up with [-your shoulder."-]{+you."+}
+@@ -398 +398 @@ Pascual stops.
+Reggie opens his mouth. He thinks about {+it honestly: about+} what Pascual felt like, about ten minutes ago, in some detail. He shuts it again.
+@@ -406 +406 @@ Reggie opens his mouth. He thinks about what Pascual felt like, about ten minute
+"*Reggie*. You're being [-ridiculous. "-]{+ridiculous."+}
+@@ -408 +408 @@ Reggie opens his mouth. He thinks about what Pascual felt like, about ten minute
+"*I'm* being ridiculous?" Reggie's up on his elbow, and his voice has come right up to meet Pascual's. [-"*You're* the one who's ridiculous! Trying to make out as if you took advantage of me! I-]{+"I+} kissed you *back*! I asked after your *shoulder*! I said *otra vez*, and *please*, and *more*, and I turned over the second you told me to! How on earth can *you* possibly have taken advantage of *me*?"
+################ 09f7-ACR_Frozen_Assets.md
+@@ -350 +350 @@ Reggie finds the hand on his breastbone and squeezes it. He puts everything he's
+Twice. Harder.[-Shaking.-]
+@@ -754 +754 @@ Reggie laughs, breathless. The laugh goes through him and through Pascual both.
+{+It's slow. It can't be anything else; there isn't room in the box bed to be anything else.+} Pascual stays low, on his forearms, with his feet braced on the end board, and moves, and Reggie lifts to meet him. The bed creaks on its frame. The wind goes over the roof. The fire ticks through the crack. And Pascual can kiss him now, face to face, and does, slowly, in time, and Reggie makes a sound into his mouth he's going to hear for a long while.
+@@ -774 +774 @@ Pascual shifts his knees on the mattress, and changes the angle, very slightly,
+"*Better*. It's better. The[-— the-] geometry's better. Don't you *dare* look pleased."
+@@ -800 +800 @@ Reggie doesn't get to it.
+Pascual [-moves, slowly, deeper.-]{+changes the angle again.+}
+@@ -856 +856 @@ The hand goes on moving. After a while Reggie turns his head on the pillow and k
+"Livid," he says again,[-tenderly,-] into it.
+################ 18g-ACR_In_Credit.md
+@@ -236 +236 @@ Ike likes Samuel. He decided to in January, the first Tuesday Samuel came to sup
+He comes back, Samuel. Every Tuesday. Pearl said it to Ike in March, in the church hall, and then she wrote it in the blue book and showed him: *Samuel. Every Friday for a year, and every one since.* She'd put it right under [-*Mummy*.-]{+the line for Mummy and Daddy and Grandad Hinds.+}
+@@ -332 +332 @@ She turns back to the front of the first blue book, which she's brought from the
+She reads down it. It's longer now. It's gone over onto the next page. There's the tide, and the column, and the calf, and the back wall. There's Reggie, and Grandpa Des only in the music, and Daddy, and Ike, and Grandma, and *Me*. There's Julian only in the music, that's all right. There's [-Mummy,-]{+Mummy and Daddy and Grandad Hinds,+} every single time, underlined twice, where [-she-]{+they+} should have been first. And there's Samuel, every Friday for a year, and every one since, written in March.

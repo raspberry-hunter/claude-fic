@@ -1,0 +1,6 @@
+# Built books
+dist/
+*.epub
+
+# Python
+__pycache__/

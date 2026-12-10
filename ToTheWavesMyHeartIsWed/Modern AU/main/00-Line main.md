@@ -1,0 +1,98 @@
+---
+title: Main line: No Competing Interests, Expression of Concern, Correspondence
+line: main
+book_title: (to be decided; Line Map §5.8)
+branches_from: (none: this is the root)
+branch_point: (none)
+status: open
+---
+
+# Main line: No Competing Interests, Expression of Concern, Correspondence
+
+> Draft written when the folder was set up (8 December 2026). The "Previously" note in particular is Claude's first attempt, from the rulings and the bible rather than a fresh read of the text: check it against the installments before it goes into a book.
+
+## Where it comes from
+
+The root of the modern AU. Reggie Tar and Alec Spilsbury meet in 2015, do harm together, marry, and break apart in March 2020 (NCI 01–06, EOC 07–13). Reggie rebuilds his life through the message board, Frances Pennock, Iris and Felix, and the children grow up (COR 14–34, to 2046).
+
+## Previously
+
+None: this is where everything starts.
+
+## Reading order
+
+**No Competing Interests (01–06)**
+
+1. 01-NCI Conceptualization
+2. 02-NCI Resources
+3. 03-NCI Methodology
+4. 04-NCI Investigation
+5. 05-NCI Funding Acquisition
+6. 06-NCI Writing Review and Editing
+
+**Expression of Concern (07–13)**
+
+7. 07-EOC Supervision
+8. 08-EOC Software
+9. 09-EOC Project Administration
+10. 10-EOC Validation
+11. 11-EOC Data Curation
+12. 12-EOC Formal Analysis
+13. 13-EOC Writing Original Draft
+
+**Correspondence (14–34) with its extras**
+
+14. 14-COR Double-Blind
+15. 15-COR Washout
+16. 16-COR Baseline
+17. 17-COR Informed Consent
+18. 18-COR Substantial Amendment
+19. 19-COR Primary Endpoint
+20. 20-COR First Patient In
+21. 21-COR Time to Event
+22. 22-COR Follow-Up
+23. EXTRA-22-1 Field Trial *(extra · side piece)*
+24. 23-COR Confounding
+25. 24-COR Unblinding
+26. EXTRA-24-1 Cycle 1 *(extra · side piece)*
+27. EXTRA-24-2 Off-Label Use *(extra · side piece)*
+28. 25-COR Replication
+29. 26-COR Database Lock
+30. EXTRA-26-1 Extension Phase *(extra · side piece)*
+31. EXTRA-26-2 Query Resolution *(extra · side piece)*
+32. 27-COR Participant-Reported Outcome
+33. EXTRA-27-1 Selection Bias *(extra · side piece)*
+34. EXTRA-27-2 Counterfactual *(extra · side piece)*
+35. EXTRA-27-3 Learning Curve *(extra · side piece)*
+36. 28-COR Deferred Consent
+37. EXTRA-28-1 Equipoise *(extra · side piece)*
+38. EXTRA-28-2 Loss to Follow-Up *(extra · side piece)*
+39. EXTRA-28-3 Re-Consent *(extra · side piece)*
+40. 29-COR Open-Label Extension
+41. EXTRA-29-1 Play of Chance *(extra · side piece)*
+42. 30-COR N-of-1
+43. 31-COR Contamination
+44. EXTRA-31-0 Screen Failure *(extra · side piece)*
+45. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
+46. EXTRA-31-1 Run-In *(extra · side piece)*
+47. EXTRA-31-2 Assent *(extra · side piece)*
+48. EXTRA-31-3 Maintenance *(extra · side piece)*
+49. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
+50. EXTRA-31-4 Debriefing *(extra · side piece)*
+51. 32-COR Crossover
+52. 33-COR Carryover
+53. 34-COR Matched Pair
+
+The Alec pieces (EXTRA-31-0 to EXTRA-31-4) are listed in place after 31 for now; where they finally go is Line Map §5.5.
+
+**Not in the reading sequence:**
+
+- EXTRA-31-1b Late Responder: *alternate*, a second take on EXTRA-31-1 Run-In (placement to decide; Line Map §5.6)
+- x16-COR Unblinding: *retired draft*, kept for comparison (Line Map §5.9)
+
+## Branches off this line
+
+- **23 variants** (`cor-23-variants/`): b, c and d branch at the end of 22; f, g and h inside 22 (no neck rub); g2 off 23g; i off 23h.
+- **e line** (`e-ned/`): branches inside 25, at "And there he was."
+- **j line** (`j-therapy/`): branches from 09 after §IV.
+- **k line** (`k-regina/`) and **l line** (`l-alec-pregnant/`): branch from 09 after §III.

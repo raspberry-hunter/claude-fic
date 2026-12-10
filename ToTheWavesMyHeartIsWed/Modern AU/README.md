@@ -1,0 +1,19 @@
+# Modern AU
+
+C's modern AU fiction, moved out of the Martin-modern-AU Project on claude.ai in December 2026.
+
+- **`00-Line Map.md`**: every line and every file, where each line branches, and what's still to decide.
+- **One folder per line.** Each has a `00-Line` file (where the line comes from, a "Previously" note, the reading order) and a `00-Rulings` file (C's rulings for that line).
+- **`reference/`**: the Series Bible, the Writing Rules, the NCI Series Plan and the EOC Handoff.
+- **`tools/`**: `file-manifest.csv` (which folder, line and kind every Project doc belongs to) and `import_project_docs.py` (copies the docs in from a claude.ai data export). The EPUB build script will go here too.
+- **`CLAUDE.md`**: instructions for Claude Code.
+
+## Where the text came from
+
+On 8 December 2026 all 215 Project docs were downloaded from the Project's own docs list on claude.ai (in the built-in browser, signed in as C) as `martin-modern-au-docs.json`, with a SHA-256 checksum for each doc. Every checksum was verified, and `tools/import_project_docs.py` placed the 211 modern-AU files here. Each file is byte for byte what was in the Project, except that `line:` and `kind:` were added to its front matter. The three period docs in the Project were left out.
+
+To re-import (for example, after more work is done in the Project): download a fresh copy the same way, then run `python3 tools/import_project_docs.py <file> --dry-run`, check the report, and run it again with `--force` to overwrite.
+
+## Building EPUBs
+
+Not written yet. See Line Map §5 for what the build has to do, and the decisions to make first.
