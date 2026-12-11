@@ -152,11 +152,11 @@ Branches from 09 after §IV (the night Reggie comes home from Manchester). Reggi
 
 09j Visualization · 10j Embargo · 11j Single-Blind Review · 12j Major Revision · 13j Response to Reviewers · 14j Corrigendum · 15j Open Review · 16j Rapid Communication · 17j Acknowledgements · EXTRA-17j-1 Post-Publication Peer Review (the j line's board) (all `-EOC`)
 
-### 2.6 k line: Regina (17)
+### 2.6 k line: Regina (18)
 
 Branches from 09 after §III (the hotel bar in Manchester). Reggie is a woman, Regina; Limen events about six months earlier; she's pregnant when she leaves; Ruth b. March 2020; they reconcile in 17k; second child Anna.
 
-09k Equal Contribution · 10k Preprint · 11k Competing Interests · 12k Figure Legend · 13k Corresponding Author · 14k Data Availability · 15k Desk Rejection · EXTRA-15k-1 Supplementary Material · 16k Impact Factor · 17k Resubmission · EXTRA-17k-1 Accepted Manuscript · 18k Proof Corrections · 19k Second Edition · 20k Version of Record · 21k Inclusion Criteria · 22k Limitations · 23k Retraction Watch (all `-EOC`)
+09k Equal Contribution · 10k Preprint · 11k Competing Interests · 12k Figure Legend · 13k Corresponding Author · 14k Data Availability · 15k Desk Rejection · EXTRA-15k-1 Supplementary Material · 16k Impact Factor · EXTRA-17k-0 Maximum Tolerated Dose · 17k Resubmission · EXTRA-17k-1 Accepted Manuscript · 18k Proof Corrections · 19k Second Edition · 20k Version of Record · 21k Inclusion Criteria · 22k Limitations · 23k Retraction Watch (all `-EOC`)
 
 ### 2.7 l line: Alec pregnant (23)
 
@@ -338,15 +338,15 @@ The main line's file says it's the root, and its "Previously" is empty. The 23-v
 
 ### 3.2 EXTRAs: what kind each one is
 
-"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 32 EXTRAs are:
+"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 33 EXTRAs are (32 at the move, plus EXTRA-17k-0, added 10 December 2026):
 
 | kind | Meaning | Files |
 |---|---|---|
-| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 29 files: every EXTRA not listed below |
+| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 30 files: every EXTRA not listed below |
 | `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3) |
 | `alternate` | A second take on something that already exists. Not read in sequence. | EXTRA-31-1b Late Responder (of EXTRA-31-1 Run-In) |
 
-The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
+The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-0, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
 
 The other real alternates already have their own markers: the `x` files (retired or kept for comparison) and the 23 variants (their own folder).
 
