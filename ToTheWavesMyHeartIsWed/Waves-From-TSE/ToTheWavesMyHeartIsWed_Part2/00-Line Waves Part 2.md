@@ -32,6 +32,8 @@ Jean and Hester Bevan worked out that a merfolk hand to the face is a vow. John 
 7. 16-TheWall-c
 8. 17-TheMouths-c
 9. 18-TheSerpentsMouth-c
+10. EXTRA-18-NoObservations *(extra · side piece: Reggie at the school, 1954–60; runs alongside 18)*
+11. EXTRA-18b-ConditionOfObserver *(extra · continuation of No Observations: Reggie and the school, 1960–84)*
 
 These files have no `title` in their front matter; the book takes chapter titles from the file names (*The First Island*, *The Dominica Channel* …) unless C wants them added.
 

@@ -99,7 +99,7 @@ Folders are relative to `Waves-From-TSE/`. **ARV** is `TheCommonInterestDuology/
 
 | Line | Book title | Folder | Files | Words | Notes |
 |---|---|---|---|---|---|
-| waves-2 | (to decide) | `ToTheWavesMyHeartIsWed_Part2/` | 9 | 37,003 | chapters 10–18 |
+| waves-2 | (to decide) | `ToTheWavesMyHeartIsWed_Part2/` | 11 | 54,554 | chapters 10–18, plus two side pieces about Reggie at the school, *No Observations* and *Condition of Observer* |
 | ss | *Serial Sampling* | `SSNH/SerialSamplingRevC/` | 17 | 65,367 | RevC, plus four side pieces from `SerialSamplingMissingScenes/` |
 | ss-prequel | (to decide) | `SSNH/C-Prequel-Salisbury/` | 4 | 18,303 | |
 | ss-spilsbury | (to decide) | `SSNH/A-AU-Spilsbury-SS/` | 5 | 17,334 | borrows the opening of SS 01 |
