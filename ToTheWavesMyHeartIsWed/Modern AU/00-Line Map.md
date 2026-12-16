@@ -86,7 +86,7 @@ Branch points are as recorded in each file's `placement` field and in C's ruling
 
 The modern bible refers to the period bibles as a source of parallels, so it should say where they now live.
 
-### 2.2 Main line (55)
+### 2.2 Main line (56)
 
 **No Competing Interests, arc 1 (6):** 01 Conceptualization · 02 Resources · 03 Methodology · 04 Investigation · 05 Funding Acquisition · 06 Writing Review and Editing (all `-NCI`). Nov 2015 – Jan 2018.
 
@@ -96,11 +96,12 @@ The modern bible refers to the period bibles as a source of parallels, so it sho
 
 **Retired draft (1):** `x16-COR Unblinding`, the first 16, replaced by 16 *Baseline* as too romantic too soon.
 
-**Side pieces (20).** `kind` is the front-matter value each will get (§3.2).
+**Side pieces (21).** `kind` is the front-matter value each will get (§3.2).
 
 | File | Sits after | When | What | kind |
 |---|---|---|---|---|
 | EXTRA-22-1 Field Trial | 22 | Sep 2025 | First camping trip | side |
+| EXTRA-23-1 Best Supportive Care | inside 23 (between IV and V) | Feb 2026 | Flu, one after the other; Iris doesn't catch it | side |
 | EXTRA-24-1 Cycle 1 | 24 | May 2026 | Camping, first month trying | side |
 | EXTRA-24-2 Off-Label Use | 24 | 2026 | Head-over-heels months, Iris POV | side |
 | EXTRA-26-1 Extension Phase | 26 | May 2029 | Camping with Felix at two | side |
@@ -221,7 +222,7 @@ A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hu
 | Group | Files |
 |---|---|
 | Reference (moving) | 4 |
-| Main line (incl. x16 and 20 EXTRAs) | 55 |
+| Main line (incl. x16 and 21 EXTRAs) | 56 |
 | 23 variants | 16 (15 since the duplicate dream was removed, §4.3) |
 | e | 9 |
 | j | 10 |
@@ -234,7 +235,7 @@ A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hu
 | q | 5 |
 | IC | 1 |
 | AC | 27 |
-| **Moving** | **211** |
+| **Moving** | **211** (the 8 December import; EXTRA-23-1 was written here afterwards) |
 | Period docs (staying behind) | 3 |
 | **Project total** | **214** |
 
@@ -337,15 +338,15 @@ The main line's file says it's the root, and its "Previously" is empty. The 23-v
 
 ### 3.2 EXTRAs: what kind each one is
 
-"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 32 EXTRAs are:
+"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 33 EXTRAs are:
 
 | kind | Meaning | Files |
 |---|---|---|
-| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 29 files: every EXTRA not listed below |
+| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 30 files: every EXTRA not listed below |
 | `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3) |
 | `alternate` | A second take on something that already exists. Not read in sequence. | EXTRA-31-1b Late Responder (of EXTRA-31-1 Run-In) |
 
-The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
+The side pieces by line: main (18, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
 
 The other real alternates already have their own markers: the `x` files (retired or kept for comparison) and the 23 variants (their own folder).
 

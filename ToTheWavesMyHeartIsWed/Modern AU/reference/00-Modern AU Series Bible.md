@@ -353,6 +353,7 @@ Ages are as on the page; §11 lists the dates settled while compiling.
 | File | When | What |
 |---|---|---|
 | EXTRA-22-1 Field Trial | Sep 2025 | First camping trip ("Iris needs to go camping"); Reggie gains competence and likes it |
+| EXTRA-23-1 Best Supportive Care | Feb 2026 | Inside 23: flu, Frances then Reggie; Pascual's soup and shop soup; the night in the box room, which Reggie takes for a dream; Iris, vaccinated, stays well |
 | EXTRA-24-1 Cycle 1 | May 2026 | Camping, first month trying; presents (a stove, not a book) |
 | EXTRA-24-2 Off-Label Use | 2026 | The head-over-heels months; Iris POV: "always DOING KISSING" |
 | EXTRA-26-1 Extension Phase | May 2029 | Camping with Felix at two; the new four-person tent with a porch |

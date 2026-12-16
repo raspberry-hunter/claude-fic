@@ -149,6 +149,12 @@ Rulings on the 23 variants (b, c, d, f, g, g2, h, i), including some that were m
 - Asked for the head-over-heels months after they get together (EXTRA-24-2 Off-Label Use): Frances can't tell trying for a kid from being really into him. An Iris-POV section (one bed means one place to tell dreams, but they're always DOING KISSING and it's OBNOXIOUS; she tells Bryony).
 - **EXTRA-24-2 Off-Label Use.** They're having sex from the bench on, not waiting for May. Reggie wouldn't worry about or remark on sex outside her fertile days. Include his "we'll have to try again" / her "that's a protocol" exchange (from 25), with a paragraph or two of emotion, not mechanics.
 
+### Flu (EXTRA-23-1)
+
+- (16 Dec 2026) Asked for a modern-AU piece set before Reggie and Frances get together: they both get flu, one after the other, with a lot of whump. Reggie makes chicken soup for Frances and brings her ibuprofen and fluids when she can't get out of bed. When he goes down she's less domestic ("she just buys some soup from the store"). On the worst night he's shivering, she asks if he wants anything, and he wants her to lie down next to him and be warm (he "might not be very coherent"). She does, and wakes in the night to find him wrapped all over her. Nothing more happens: she extricates herself, he doesn't wake, and she goes back to her own bed. They both wake later feeling less warm than before; Reggie thinks it was probably a dream; some pining. They trade off being pretty much solely responsible for Iris, and Iris "somehow" doesn't get sick.
+- (16 Dec 2026) It could be set in one of the AUs where the neck rub doesn't happen, if needed. Claude placed it on the main line instead, inside 23 between IV and V (late February 2026), so that both are already pining with the wrong explanation (Frances thinks he's met somebody).
+- Iris not catching it is given a cause: she had the children's nasal-spray flu vaccine at the GP in October; neither adult was vaccinated.
+
 ### Hugh and Moira (EXTRA-26-2)
 
 See §9.

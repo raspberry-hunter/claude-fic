@@ -5,6 +5,7 @@ book_title: (to be decided; Line Map §5.8)
 branches_from: (none: this is the root)
 branch_point: (none)
 status: open
+last_written: EXTRA-23-1 Best Supportive Care (16 December 2026)
 ---
 
 # Main line: No Competing Interests, Expression of Concern, Correspondence
@@ -53,35 +54,36 @@ None: this is where everything starts.
 22. 22-COR Follow-Up
 23. EXTRA-22-1 Field Trial *(extra · side piece)*
 24. 23-COR Confounding
-25. 24-COR Unblinding
-26. EXTRA-24-1 Cycle 1 *(extra · side piece)*
-27. EXTRA-24-2 Off-Label Use *(extra · side piece)*
-28. 25-COR Replication
-29. 26-COR Database Lock
-30. EXTRA-26-1 Extension Phase *(extra · side piece)*
-31. EXTRA-26-2 Query Resolution *(extra · side piece)*
-32. 27-COR Participant-Reported Outcome
-33. EXTRA-27-1 Selection Bias *(extra · side piece)*
-34. EXTRA-27-2 Counterfactual *(extra · side piece)*
-35. EXTRA-27-3 Learning Curve *(extra · side piece)*
-36. 28-COR Deferred Consent
-37. EXTRA-28-1 Equipoise *(extra · side piece)*
-38. EXTRA-28-2 Loss to Follow-Up *(extra · side piece)*
-39. EXTRA-28-3 Re-Consent *(extra · side piece)*
-40. 29-COR Open-Label Extension
-41. EXTRA-29-1 Play of Chance *(extra · side piece)*
-42. 30-COR N-of-1
-43. 31-COR Contamination
-44. EXTRA-31-0 Screen Failure *(extra · side piece)*
-45. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
-46. EXTRA-31-1 Run-In *(extra · side piece)*
-47. EXTRA-31-2 Assent *(extra · side piece)*
-48. EXTRA-31-3 Maintenance *(extra · side piece)*
-49. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
-50. EXTRA-31-4 Debriefing *(extra · side piece)*
-51. 32-COR Crossover
-52. 33-COR Carryover
-53. 34-COR Matched Pair
+25. EXTRA-23-1 Best Supportive Care *(extra · side piece; set inside 23, between IV and V)*
+26. 24-COR Unblinding
+27. EXTRA-24-1 Cycle 1 *(extra · side piece)*
+28. EXTRA-24-2 Off-Label Use *(extra · side piece)*
+29. 25-COR Replication
+30. 26-COR Database Lock
+31. EXTRA-26-1 Extension Phase *(extra · side piece)*
+32. EXTRA-26-2 Query Resolution *(extra · side piece)*
+33. 27-COR Participant-Reported Outcome
+34. EXTRA-27-1 Selection Bias *(extra · side piece)*
+35. EXTRA-27-2 Counterfactual *(extra · side piece)*
+36. EXTRA-27-3 Learning Curve *(extra · side piece)*
+37. 28-COR Deferred Consent
+38. EXTRA-28-1 Equipoise *(extra · side piece)*
+39. EXTRA-28-2 Loss to Follow-Up *(extra · side piece)*
+40. EXTRA-28-3 Re-Consent *(extra · side piece)*
+41. 29-COR Open-Label Extension
+42. EXTRA-29-1 Play of Chance *(extra · side piece)*
+43. 30-COR N-of-1
+44. 31-COR Contamination
+45. EXTRA-31-0 Screen Failure *(extra · side piece)*
+46. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
+47. EXTRA-31-1 Run-In *(extra · side piece)*
+48. EXTRA-31-2 Assent *(extra · side piece)*
+49. EXTRA-31-3 Maintenance *(extra · side piece)*
+50. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
+51. EXTRA-31-4 Debriefing *(extra · side piece)*
+52. 32-COR Crossover
+53. 33-COR Carryover
+54. 34-COR Matched Pair
 
 The Alec pieces (EXTRA-31-0 to EXTRA-31-4) are listed in place after 31 for now; where they finally go is Line Map §5.5.
 
