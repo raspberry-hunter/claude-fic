@@ -153,11 +153,7 @@ Bone in. Always bone in.
 
 **setter** · 17 Feb 2026, 14:20
 
-prior_convictions has told us to look it up, so I have.
-
-Rennard and colleagues, *Chest*, 2000. They made a chicken soup to a family recipe belonging to one of the authors, and found that it slowed the movement of neutrophils in a dish. Neutrophils are the white cells that pile into your airways when you've a cold, and some of what makes you feel dreadful is them. In a dish. Not in a person. They tested a number of shop-bought soups at the same time, and several did about as well.
-
-So there's no evidence that it does anything for a person in a bed that fluid and salt and something warm wouldn't do. But it is fluid, and salt, and something warm, and the person in the bed will often eat it when they won't eat anything else.
+Rennard, *Chest*, 2000. Slowed white cells in a dish. Not in a person. Shop-bought did about as well.
 
 Make the soup.
 
@@ -269,7 +265,7 @@ The kitchen smelt of it by two. It was a smell he hadn't smelt in six years, and
 
 He'd been wrong about it so thoroughly that he was now making soup for a woman upstairs, standing at the stove in the state he'd been in for three months, which he could describe, and had, in detail, to nobody.
 
-He read setter's post at twenty past two with Iris asleep on the sofa under a blanket. He read it twice. *The person in the bed will often eat it when they won't eat anything else.* She'd written *they*. She was very careful. He was the only person in the world who knew what that *they* was standing in for, and that she was lying thirty feet above him with her phone, being careful, and telling him to make the soup.
+He read setter's post at twenty past two with Iris asleep on the sofa under a blanket. He read it twice. It was four lines. Setter didn't write four lines. Setter wrote forty, with the working shown, and a correction to your working, and a second paragraph on what you ought to have asked instead. He was the only person in the world who knew why this one was four lines: that she was lying thirty feet above him at thirty-nine degrees with her phone held over her face, and had found the citation anyway, from memory, and stopped there, and told him to make the soup.
 
 *Making it*, he wrote. Then he went and skimmed it, although it didn't need skimming.
 
@@ -445,7 +441,7 @@ He went. He went slowly. At the kitchen door he stopped, and turned, and she tho
 
 ## VI.
 
-She bought the soup on Friday morning, from the little supermarket at the end of the road. She bought two cartons of chicken and one of carrot and coriander, because Iris, in the buggy, had pointed at it and said *orange one* in a voice that admitted no appeal. She stood in the aisle with the chilled air coming off the shelves and read the backs of the cartons, from habit. *Several did about as well.* She had written that herself on Tuesday, to him, in bed, with her phone held over her face. She thought that at the time she'd been explaining the evidence. Standing in the aisle, she thought she'd been giving herself permission.
+She bought the soup on Friday morning, from the little supermarket at the end of the road. She bought two cartons of chicken and one of carrot and coriander, because Iris, in the buggy, had pointed at it and said *orange one* in a voice that admitted no appeal. She stood in the aisle with the chilled air coming off the shelves and read the backs of the cartons, from habit. *Shop-bought did about as well.* She had written that herself on Tuesday, to him, in bed, with her phone held over her face. She thought that at the time she'd been explaining the evidence. Standing in the aisle, she thought she'd been giving herself permission.
 
 He'd have made it. He'd have made it from a bird, with a bay leaf. She knew that perfectly well. She also knew that she was still too weak to stand at a stove for two hours, and that the soup was fluid and salt and something warm, and that she'd have hated every minute of the bird. All of those were true. She put three cartons in the basket and didn't feel guilty about any of them, which was a sort of discipline. She'd been practising it for years.
 
@@ -757,7 +753,7 @@ Then her feet on the stairs. She came in with the dinosaur and a mug of tea, and
 
 "How do you know it was about five?"
 
-"I looked in," said Frances.
+"I checked then," said Frances.
 
 She put the tea down on the books beside his glasses. She didn't hand it to him. She stood up, and he looked at her face, because he couldn't help it. It was perfectly ordinary, and a little grey still, and very tired. There was something at the corner of her mouth he hadn't got a name for, and wasn't going to let himself code.
 
