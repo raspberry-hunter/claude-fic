@@ -574,13 +574,15 @@ She found she couldn't lie there. If she lay there another minute, she'd do some
 
 So she did the only other thing there was. She woke up.
 
-She did it rather badly. She made a noise that she hoped sounded like waking and sat up, and his hand fell away from her wrist. It fell, she noticed, a good deal more gracefully than a bag of flour. She stood up. She stood in the freezing room, looking down at him with his eyes shut and his glasses on and his face doing a very good impression of nothing at all. She reached for the throw to put it over him, as you did, as the rule said.
+She did it rather badly. She made a noise that she hoped sounded like waking and sat up, and his hand fell away from her wrist. It fell, she noticed, a good deal more gracefully than a bag of flour. She stood up. She stood in the freezing room, looking down at him with his eyes shut and his glasses on and his face doing a very good impression of nothing at all. She put the throw over him. It was about fourteen degrees, and he was in his shirtsleeves, and you'd put a throw over anybody lying on a sofa in that, asleep or not. She'd have done it for Kit. She pulled it up to his shoulders and tucked it in at the side, where it always came loose.
 
-Then she stopped, with her hand on it.
+Then she stood there, holding the edge of it.
 
-She couldn't put the throw over a man who was awake. It would be pretending she thought he was asleep. It would be a lie, told with a blanket.
+She had something to say. She didn't quite know what. *I know*, perhaps, or *How long*, or just his name, which would have done for all of it. It was right there behind her teeth, the way a sneeze is. His eyelids didn't move. His hand, on top of the throw now, had gone very still, in the careful way of a thing that has been told to keep still.
 
-She left it where it was, half over him, and picked the appendix up off the floor, all hundred and forty pages of it, and went up the stairs rather fast. She didn't miss the fourth step. She heard it creak under her, very loud, and didn't care.
+She didn't say it.
+
+She picked the appendix up off the floor, all hundred and forty pages of it, and went up the stairs rather fast. She didn't miss the fourth step. She heard it creak under her, very loud, and didn't care.
 
 ---
 
@@ -714,7 +716,7 @@ He had. He'd assumed it at Christmas, on the rug, for eleven minutes, while he t
 
 He thought about what her face had been doing when he looked back from the doorway, with his jumper in her fist. He'd thought then that she was dreaming. He'd thought she was dreaming something funny, and been glad.
 
-He thought about the thermostat, which he'd noticed on Wednesday. He read every box, and somebody had changed the schedule. He'd thought she was economising, and he'd been pleased about it, in a way he hadn't looked at. He thought about Wednesday night, when she'd woken at five to midnight and got up and gone to bed rather fast, he'd thought, without putting the throw over him. He thought about the train last Thursday. She'd asked on the Monday which day he'd be in London, and he'd said Thursday, though he never went in on Thursdays, because she'd mentioned on the Sunday that her meeting was Thursday. He'd thought he'd been very clever about that, and very discreet.
+He thought about the thermostat, which he'd noticed on Wednesday. He read every box, and somebody had changed the schedule. He'd thought she was economising, and he'd been pleased about it, in a way he hadn't looked at. He thought about Wednesday night, when she'd woken at five to midnight and got up and gone to bed rather fast, he'd thought, though first she'd stood over him with the edge of the throw in her hand for a long moment, as if she were going to say something. He thought about the train last Thursday. She'd asked on the Monday which day he'd be in London, and he'd said Thursday, though he never went in on Thursdays, because she'd mentioned on the Sunday that her meeting was Thursday. He'd thought he'd been very clever about that, and very discreet.
 
 She'd been awake. At Christmas, at least, she'd been awake, and lain still, and let him take his jumper off rather than say so. And he'd been awake on the fourth, and lain still, and let her move his hair off his forehead rather than say so. And now she'd gone and said so, on the board, in public, under rule 4, in a methods reply, because she'd known he'd read it and nobody else would quite be able to.
 
