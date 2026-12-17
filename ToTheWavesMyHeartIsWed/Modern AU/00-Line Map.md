@@ -35,7 +35,7 @@ graph LR
   L -- "replaces 16l on;<br/>no pandemic" --> P["p line: 16p–23p"]
   P -- "after 19p" --> Q["q line: 20q–24q"]
   L -- "after EXTRA-25l-1" --> IC["Inception Cohort<br/>01-IC"]
-  COR -- "end of / inside 22" --> V["23 variants:<br/>b c d f g g2 h i"]
+  COR -- "end of / inside 22" --> V["23 variants:<br/>b c d f g g2 h i r"]
   COR -- "inside 25" --> E["e line: 25e–32e<br/>Ned"]
   AC["Active Comparator<br/>01–08 (trunk)"] -- "at 09" --> ACA["arm A: 09A–21A"]
   AC -- "at 09" --> ACB["arm B: 09B–13B"]
@@ -46,7 +46,7 @@ Plain-text version, for anywhere the diagram doesn't render:
 ```
 Modern AU
 ├── Main line: NCI 01–06 → EOC 07–13 → COR 14–34 (+ 20 EXTRAs)
-│   ├── 23 variants (branch at end of 22 / inside 22): b, c, d, f, g, g2, h, i
+│   ├── 23 variants (branch at end of 22 / inside 22): b, c, d, f, g, g2, h, i, r
 │   └── e line (branches inside 25): 25e–32e
 ├── Off EOC 09:
 │   ├── j line (after §IV): 09j–17j
@@ -123,7 +123,7 @@ The modern bible refers to the period bibles as a source of parallels, so it sho
 
 Note the `b` suffix means two different things here: an alternate take (31-1b) and a continuation (31-0b, 31-3b). The `kind` field fixes that without renaming anything (§3.2).
 
-### 2.3 The 23 variants (15)
+### 2.3 The 23 variants (16)
 
 Alternate ways for Reggie and Frances to get together. All replace 23 (and sometimes 24). Several assume **the neck rub at the end of 22 never happened**, so they branch *inside* 22, not after it.
 
@@ -137,6 +137,7 @@ Alternate ways for Reggie and Frances to get together. All replace 23 (and somet
 | g2 | 23g2 Delayed Start · EXTRA-23g2-1 Open Session | inside 23g (that evening) | Nothing happens at York; the train home; Open Session is Iris POV |
 | h | 23h Patient Preference | inside 22 (no neck rub) | Iris wants Mummy and Daddy in the big bed |
 | i | 23i Unscheduled Visit · EXTRA-23i-1 Observer Bias · x23i-IV Dream (physical) | alternate ending to 23h | Frances finds Reggie asleep in her bed; Observer Bias is the conference after |
+| r | 23r Positive Rechallenge | inside 22 (no neck rub) | They keep falling asleep on each other, then start arranging it |
 
 `x23i-IV Dream (physical)` is an unused alternate version of 23i's dream section, kept as a source of physical detail. (There was also an `x23i-IV Dream (original)`; on 9 December 2026 it turned out to be word for word the opening of 23i §IV, so it was removed. It is in git history.)
 
@@ -265,7 +266,7 @@ The whole thing sits under one top-level folder in the vault, so it doesn't mix 
 ├── cor-23-variants/
 │   ├── 00-Line 23 variants.md    covers all eight; one section each
 │   ├── 00-Rulings 23 variants.md
-│   └── b/  c/  d/  f/  g/  g2/  h/  i/
+│   └── b/  c/  d/  f/  g/  g2/  h/  i/  r/
 ├── e-ned/
 ├── j-therapy/
 ├── k-regina/

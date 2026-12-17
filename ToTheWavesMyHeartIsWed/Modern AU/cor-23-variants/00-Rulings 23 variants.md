@@ -1,5 +1,5 @@
 ---
-title: Rulings — the 23 variants (b, c, d, f, g, g2, h, i)
+title: Rulings — the 23 variants (b, c, d, f, g, g2, h, i, r)
 line: 23-variants
 status: claude-draft
 placement: Reference document, not fiction. Compiled 8 December 2026 from Claude's notes in the Martin-modern-AU Project (the main-line notes, the 23f, 23g, 23h and 23i notes, and the Hugh and Moira notes).
@@ -79,3 +79,8 @@ There are no separate notes on the b, c and d variants; their rulings were made 
 - Reggie needn't be sorry about coming fast the first night (she's the one doing it), but he can certainly be embarrassed.
 - **EXTRA-23i-1 (planning, 4 Dec 2026).** After 23i they'd have a really good time at a conference rather than a wedding: they'd actually bring condoms; they'd be an interesting example for Hugh and Moira; who knows how much attention they'd pay to the conference.
 - **EXTRA-23i-1 Observer Bias rulings.** Any time Jan–Mar 2026. Hugh and Moira not yet together (funnier). Everyone has thought R and F were together for years, but it's their first attempt at acting normal in public (before, they were professional because they weren't a couple). Reggie booked a room months ahead; Frances left it to the last minute and stays with him; both worry it looks unprofessional (it doesn't, they have a child). Hugh stays clueless. Moira is totally taking notes. Frances chairs adequately-to-well (six weeks in) but gets really horny afterwards. Hugh keeps trying to set Frances up with Malcolm and she's too gone on Reggie to notice, while Malcolm bonds with Reggie and takes a shine to the Glasgow statistician. The Iris handover is much the same as 23g, so elide it.
+
+## r: 23r Positive Rechallenge
+
+- (17 Dec 2026) Asked for a "ridiculously tropey" story, before they get together, in which Reggie and Frances keep falling asleep on each other and getting tangled up. Whoever wakes first (or second, if the first is pretending to still be asleep) has to disentangle. At first it's because they're exhausted, so it's warm and comforting and about really liking the person, not primarily sexual. After a couple of incidents they start manufacturing situations because they like it so much. Eventually they talk about it or kiss or both ("I imagine both, knowing these people"). Either mainline-with-neck-rub or the no-neck-rub AU; she leaned to the latter as less angsty: "silly and sweet pining rather than angsty pining." They get kind of obsessed with each other.
+- Written as a new variant branching inside 22 §VI with no neck rub (Claude's choice of letter: r, the next free one).
