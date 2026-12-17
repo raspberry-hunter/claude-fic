@@ -4,7 +4,7 @@ series: Correspondence
 continues: Expression of Concern
 order: EXTRA-29-2
 status: claude-draft
-placement: Side piece on the main line, spanning 21 to 32; read after 29. January 2024 – June 2040, Cambridge. Frances's flat, January 2024 (I, POV Reggie); the flat, May 2024 (II, POV Frances); a playground off Mill Road, June 2025 (III, POV Reggie); Kit and Joan's in Grantchester, Christmas Day 2025 (IV, POV Reggie); the flat, March 2026 (V, POV Frances); the flat, July 2026 (VI, POV Frances); the house off Mill Road, February 2028 (VII, POV Reggie); the Degrees of Freedom board, February 2028 (VIII, found documents); the house, August 2029 (IX, POV Reggie); the house, November 2030 (X, POV Frances); the garden, June 2033 (XI, POV Reggie); the house, September 2034 (XII, POV Frances); the house, March 2036 (XIII, POV Reggie); the house, June 2040 (XIV, POV Frances)
+placement: Side piece on the main line, spanning 21 to 32; read after 29. January 2024 – June 2040, Cambridge, except XIV. Frances's flat, January 2024 (I, POV Reggie); the flat, May 2024 (II, POV Frances); a playground off Mill Road, June 2025 (III, POV Reggie); Kit and Joan's in Grantchester, Christmas Day 2025 (IV, POV Reggie); the flat, March 2026 (V, POV Frances); the flat, July 2026 (VI, POV Frances); the house off Mill Road, February 2028 (VII, POV Reggie); the Degrees of Freedom board, February 2028 (VIII, found documents); the house, August 2029 (IX, POV Reggie); the house, November 2030 (X, POV Frances); the garden, June 2033 (XI, POV Reggie); the house, September 2034 (XII, POV Frances); the house, March 2036 (XIII, POV Reggie); a hospital corridor, and the car park after, November 2036 (XIV, POV Reggie); the house, June 2040 (XV, POV Frances)
 summary: Cumulative incidence is the proportion of a group in whom something has happened by a given time. Drawn as a curve, it climbs, or stays level for a while, and then climbs again. It never comes down. Nobody can stop having had it.
 line: main
 kind: side
@@ -785,6 +785,116 @@ Frances came out to the bench forty minutes later, with a coat for him.
 ---
 
 ## XIV.
+
+His mother fell down the church steps on a Saturday in November, in her good hat, and broke her hip.
+
+His father rang at ten past eleven. He said it twice, the whole thing, in the same order both times, the way he said things when he'd been frightened and was trying not to have been. They were operating that afternoon. She was quite all right. She was asking for the hat.
+
+Frances was in Amsterdam until Monday, chairing. Iris was at Kit and Joan's for the weekend, by long arrangement, learning to make chutney from Joan, who was very old now and did it sitting down. Reggie stood in the hall with his phone in his hand and his car keys in the other. He didn't know when he'd picked them up.
+
+Felix was on the stairs. He was nine. He'd heard the whole of it, from the landing, and come down.
+
+"I'm coming," he said.
+
+"You don't have to. I can ring Marguerite, or the Whitlocks —"
+
+"I'm coming," said Felix, and went to get his shoes.
+
+---
+
+He talked all the way there. Felix always talked in the car; it was where he did his best work. He talked about a boy in his class who could dislocate his thumb, and about whether octopuses dreamed, and about a goal he'd nearly scored. He talked for an hour and forty minutes without stopping, while Reggie drove, and answered, and didn't hear a word of either side.
+
+At the hospital he stopped.
+
+He stopped in the car park, as soon as he saw the building. He went quiet, all at once, as if somebody had turned him off at the wall. He walked beside Reggie across the car park and through the doors and up two floors in a lift that smelt of hand gel, and didn't say anything at all.
+
+Reggie's father was in with her. They weren't allowed in yet. A nurse with a lanyard and a kind, tired face put them in a corridor outside the ward, on two plastic chairs under a noticeboard about hand hygiene. She said somebody would come and tell them when there was news.
+
+Reggie couldn't sit.
+
+He sat, and got up, and went and read the noticeboard. He read all of it, every leaflet, the one about falls in the over-seventies and the one about sepsis and the one about the hospital radio. He came back and sat down. He got up again, and went to the nurses' station, and asked whether there was any news, and was told kindly that there wasn't yet. He came back. He watched every face that came through the double doors at the end and read it, the porters and the doctors and a woman with a mop. Not one of them was about his mother, and he read them anyway, because he couldn't stop.
+
+The third time he went to the station the nurse with the lanyard looked up before he'd got there, and he saw her face do the thing he'd have done in her place. It was patience, carefully arranged.
+
+He came back and sat down. Felix was on the next chair with his Top Trumps, not playing them. He was holding them in a stack on his knee and looking at the top card, which was a tiger.
+
+Reggie sat for perhaps two minutes. Then he felt himself start to get up again. His weight went forward. His hands went to the edges of the chair.
+
+Felix put his hand flat on his father's knee.
+
+He didn't look up. He didn't say anything. He went on looking at the tiger. He just put his hand out sideways, without looking, flat on Reggie's knee, and left it there.
+
+Reggie stopped.
+
+He knew that hand. He'd had it on his knee before, on a bench at the edge of a playground off Mill Road, eleven years ago, while their daughter stood at a gap in a rail and decided. It had come down on his knee then in exactly this way, sideways, flat, without its owner taking her eyes off what she was watching. It had stayed there till the danger was over and he'd stopped wanting to run. He'd never once in his life seen anybody else do it.
+
+He'd never done it himself. He'd never stopped anybody like that. He'd never had to. He'd been the one who got stopped.
+
+"She said she'd come and tell us," said Felix, to the tiger.
+
+It wasn't a comfort. It wasn't *Granny'll be fine* or *don't worry, Dad*, which was what Reggie would have said, and had been saying to himself, uselessly, since ten past eleven. It was a fact. It was the only fact they had. Somebody would come and tell them, and going to the station a fourth time wouldn't make her come any sooner. It would only make her arrange her face again.
+
+Reggie sat back.
+
+He looked at his son. He looked properly, the way he looked at faces when he took the trouble. Felix was frightened. It was all there, if you knew where to look. It was in his mouth, and in the way he was holding the cards too tightly, so that the stack had bowed. He'd stopped talking in the car park because he was frightened, and he'd gone still because he'd decided to. He was keeping it still on purpose, so that it wouldn't get into anybody else.
+
+Reggie had seen that before too. He'd seen it on a woman who came home from a committee at a quarter past seven with her face arranged in a taxi. He'd watched her be perfectly calm in rooms where people were losing everything, because somebody in the room had to be.
+
+After a while Felix took his hand off Reggie's knee and put it in Reggie's hand instead, and held on. Neither of them said anything. They sat under the noticeboard about hand hygiene for an hour and ten minutes. Felix held his hand the whole time, and looked at the tiger, and didn't once let go.
+
+Then the double doors opened, and it was the nurse, and her face had nothing arranged on it at all. It was simply pleased.
+
+"She's out," she said. "She's fine. She's asking about a hat."
+
+---
+
+He rang Frances from the car park at eight that evening. It was nine in Amsterdam. She picked up at once, which meant she'd been holding the phone.
+
+He told her about his mother first: the hip, and the pin, and the hat, which had come through without a mark and was now on the bedside locker. Then he told her about the corridor.
+
+"He put his hand on my knee," he said. "When I was getting up to go and bother the nurse again. He didn't look up. He just put it out sideways, flat, and left it there."
+
+There was a pause on the line.
+
+"Felix did?"
+
+"Exactly the way you did. On the bench, at the playground. When Iris was on the tower. You put your hand on my knee without looking, and you left it there."
+
+"I don't remember doing that."
+
+"I do." He leaned his head back against the headrest. Felix was asleep in the back, with his mouth open and the Top Trumps on the floor. "You did it. You've done it a hundred times. At the cinema when I'm going to say something about the science. At parents' evening. At my mother's, at lunch, every single Christmas. You don't know you do it. You can't see yourself do it. I can. And today he did it to me, in a hospital corridor, and I stopped, and I knew whose it was before I'd even looked down."
+
+Frances didn't say anything.
+
+"You think he's all me," said Reggie. "The faces and the leaning and the talk. You think you got the legs in and nothing else. He reads my face like I read people, yes. He's got that from me. He's welcome to it. But it's what he does once he's read it. He doesn't talk. He doesn't fix it. He doesn't tell you it'll be all right when he doesn't know it will. He goes still, and he keeps it still on purpose, and he puts a hand on you and stops you, and waits." He found his voice had gone, a bit. "That isn't me. I've never done that in my life. That's you, Frances. He's got your brake."
+
+The line was quiet for so long that he looked at the screen to see whether it had dropped.
+
+"Oh," said Frances at last. That was all. It came out very small and not at all steady, from a hotel room in Amsterdam, and he could hear in it that she'd sat down.
+
+He waited. He didn't say anything else. He found he knew how.
+
+"I thought," she said, after a while, "I'd got the legs in."
+
+"You've got more than the legs in."
+
+"Is your mother really all right?"
+
+"She's furious. She's told the surgeon he's too young."
+
+"Good," said Frances. And then, after a moment, quite quietly, as if she were writing it on a right-hand page: "Give him a refill from me. When he wakes up."
+
+"I will."
+
+"Both arms. Till he squeaks."
+
+"I know how a refill goes," said Reggie. "I invented it."
+
+He sat in the car park in the dark for a while after she'd rung off, with the engine off and the heater going cold. In the back Felix turned over in his sleep, and said something about a tiger, and was quiet. Reggie looked at him in the mirror for a long time. Then he started the car, and drove them both home, carefully, two hours, under a sky with no moon in it at all.
+
+---
+
+## XV.
 
 The sofa was too small for four people, and always had been, and nobody had done anything about it.
 

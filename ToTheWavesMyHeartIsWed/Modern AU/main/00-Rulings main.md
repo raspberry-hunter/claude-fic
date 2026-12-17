@@ -160,6 +160,7 @@ Rulings on the 23 variants (b, c, d, f, g, g2, h, i), including some that were m
 
 - (17 Dec 2026) Asked for a story spanning Iris's birth to Iris and Felix as teenagers, in which Reggie and Frances keep seeing the other parent in the children, and see the other interact with the children in ways they can't or don't themselves, and it makes them fall more and more in love. Felix is so snuggly that neither of them thinks it's from them ("maybe from their parents?"). For the first couple of years they don't realise they're in love; then they do and pine; then it's just happy.
 - Claude's reading: neither works out the headcanon that each is closer to the child who is like the spouse (§6, 30); they note traits and love them, nothing more. Placed after 29 so the reading order doesn't run ahead.
+- **EXTRA-29-2 Cumulative Incidence.** "This is so lovely!! I love it!!" Asked for one segment where Reggie sees something in Felix that's actually from Frances: "She thinks he's all Reggie but that can't be true!" Added as XIV (November 2036, Granny's fall, the hospital corridor that 30 mentions): Felix stops Reggie with Frances's hand flat on the knee, without looking; Reggie tells Frances on the phone that the reading is his but what Felix does with it is hers ("He's got your brake"). The 2040 sofa section is now XV.
 
 ### Hugh and Moira (EXTRA-26-2)
 
