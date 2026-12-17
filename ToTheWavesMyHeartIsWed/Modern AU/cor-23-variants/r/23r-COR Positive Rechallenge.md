@@ -720,6 +720,16 @@ He thought about the thermostat, which he'd noticed on Wednesday. He read every 
 
 She'd been awake. At Christmas, at least, she'd been awake, and lain still, and let him take his jumper off rather than say so. And he'd been awake on the fourth, and lain still, and let her move his hair off his forehead rather than say so. And now she'd gone and said so, on the board, in public, under rule 4, in a methods reply, because she'd known he'd read it and nobody else would quite be able to.
 
+And for a moment something went cold in him, right down the middle.
+
+Somebody had arranged for him to be touched. Somebody who cared about him had set the conditions quietly, and turned a dial, and said nothing, and let him walk into it every evening thinking it had simply happened. He knew that shape. He'd lived inside it for years, and found out about it in a room in Holborn.
+
+He made himself look at it properly, because he owed her that, and himself.
+
+It wasn't the same. He went through why, slowly, the way he'd go through anything. She hadn't kept him from anything. There was nothing on the other side of it that he wasn't allowed to know. The dial had been on the wall in the hall, where he'd read it, and he could have turned it back up, or not sat down. Nobody had touched him to stop him feeling something. As far as he could tell he'd been touched for nothing, for its own sake, because she'd wanted to. And he'd been turning dials of his own the whole time, the canal and the Thursdays, and saying nothing either. And she'd told him. Nobody had made her. She'd done it before he found out, in public, against every habit she had, because she knew he'd rather be told, even if he hated it.
+
+He didn't hate it.
+
 *Possibly they're comfortable.*
 
 He put his face in his hands.
@@ -732,7 +742,7 @@ It came up whole, the way they always did. He saw it, with its conditions and it
 
 He sat and looked at it, in his head, and felt sick.
 
-He'd done that before. He'd designed something round a person without asking them, with the best intentions in the world and a very good stopping rule, and it had been very well designed, and it had still been done to her rather than with her. A sofa was not a custody suite. He knew that. But he also knew what it felt like when the idea came up whole like that, warm and clever and entirely his. He knew that was the feeling he'd been asked to stop trusting, by everybody who'd ever braked him, and by himself.
+He'd done that before. He'd designed something round a person without asking them, with the best intentions in the world and a very good stopping rule, and it had been very well designed, and it had still been done to him rather than with him. A sofa was not a custody suite. He knew that. But he also knew what it felt like when the idea came up whole like that, warm and clever and entirely his. He knew that was the feeling he'd been asked to stop trusting, by everybody who'd ever braked him, and by himself.
 
 You didn't build a protocol round a person. You asked them.
 
