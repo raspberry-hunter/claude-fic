@@ -5,7 +5,7 @@ book_title: (to be decided; Line Map §5.8)
 branches_from: (none: this is the root)
 branch_point: (none)
 status: open
-last_written: EXTRA-23-1 Best Supportive Care (16 December 2026)
+last_written: EXTRA-29-2 Cumulative Incidence (17 December 2026)
 ---
 
 # Main line: No Competing Interests, Expression of Concern, Correspondence
@@ -72,18 +72,19 @@ None: this is where everything starts.
 40. EXTRA-28-3 Re-Consent *(extra · side piece)*
 41. 29-COR Open-Label Extension
 42. EXTRA-29-1 Play of Chance *(extra · side piece)*
-43. 30-COR N-of-1
-44. 31-COR Contamination
-45. EXTRA-31-0 Screen Failure *(extra · side piece)*
-46. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
-47. EXTRA-31-1 Run-In *(extra · side piece)*
-48. EXTRA-31-2 Assent *(extra · side piece)*
-49. EXTRA-31-3 Maintenance *(extra · side piece)*
-50. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
-51. EXTRA-31-4 Debriefing *(extra · side piece)*
-52. 32-COR Crossover
-53. 33-COR Carryover
-54. 34-COR Matched Pair
+43. EXTRA-29-2 Cumulative Incidence *(extra · side piece; spans 2024–40, read after 29)*
+44. 30-COR N-of-1
+45. 31-COR Contamination
+46. EXTRA-31-0 Screen Failure *(extra · side piece)*
+47. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
+48. EXTRA-31-1 Run-In *(extra · side piece)*
+49. EXTRA-31-2 Assent *(extra · side piece)*
+50. EXTRA-31-3 Maintenance *(extra · side piece)*
+51. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
+52. EXTRA-31-4 Debriefing *(extra · side piece)*
+53. 32-COR Crossover
+54. 33-COR Carryover
+55. 34-COR Matched Pair
 
 The Alec pieces (EXTRA-31-0 to EXTRA-31-4) are listed in place after 31 for now; where they finally go is Line Map §5.5.
 

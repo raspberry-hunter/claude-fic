@@ -156,6 +156,11 @@ Rulings on the 23 variants (b, c, d, f, g, g2, h, i), including some that were m
 - Iris not catching it is given a cause: she had the children's nasal-spray flu vaccine at the GP in October; neither adult was vaccinated.
 - **EXTRA-23-1 Best Supportive Care.** "This is lovely and so much pining, I love it!" Loves the Botanic Garden dream. Setter wouldn't write something that long on the first day of flu: her board post cut to four lines (Reggie now notices the shortness). Frances wouldn't say she "looked in"; she'd say something like she "checked then".
 
+### Seeing each other in the children (EXTRA-29-2)
+
+- (17 Dec 2026) Asked for a story spanning Iris's birth to Iris and Felix as teenagers, in which Reggie and Frances keep seeing the other parent in the children, and see the other interact with the children in ways they can't or don't themselves, and it makes them fall more and more in love. Felix is so snuggly that neither of them thinks it's from them ("maybe from their parents?"). For the first couple of years they don't realise they're in love; then they do and pine; then it's just happy.
+- Claude's reading: neither works out the headcanon that each is closer to the child who is like the spouse (§6, 30); they note traits and love them, nothing more. Placed after 29 so the reading order doesn't run ahead.
+
 ### Hugh and Moira (EXTRA-26-2)
 
 See §9.
