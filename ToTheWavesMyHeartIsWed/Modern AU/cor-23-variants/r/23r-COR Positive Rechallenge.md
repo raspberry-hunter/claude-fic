@@ -4,7 +4,7 @@ series: Correspondence
 continues: Expression of Concern
 order: 23r
 status: claude-draft
-placement: Alternate line, branching inside 22 §VI on the Thursday of the bad week; the neck rub never happens. 20 November 2025 – 18 January 2026. The flat in Cambridge, except II (the King's Lynn train, Ely, and the A10). I (POV Frances); II (POV Reggie); III (POV Frances); IV (POV Reggie); V (Frances's notebook, found document); VI (the Degrees of Freedom board, and private messages, found documents); VII (POV Reggie); VIII (Frances's notebook)
+placement: Alternate line, branching inside 22 §VI on the Thursday of the bad week; the neck rub never happens. 20 November 2025 – 18 January 2026. The flat in Cambridge, except II (the King's Lynn train, Ely, and the A10). I (POV Frances); II (POV Reggie); III (POV Frances); IV (POV Reggie); V (Frances's notebook, found document); VI (POV Frances); VII (the Degrees of Freedom board, and private messages, found documents); VIII (POV Reggie); IX (Frances's notebook)
 summary: In drug safety, a rechallenge means giving a drug again after it has been stopped, to see whether the effect comes back. If it does, that's a positive rechallenge, and it's about the strongest evidence there is that the drug caused it. It's rarely done on purpose. Usually somebody just takes it again.
 line: r
 kind: installment
@@ -502,6 +502,120 @@ Sleeping people don't
 
 ## VI.
 
+She turned the thermostat down at twenty to seven, while he was doing the bath.
+
+She stood in the hall in front of the little screen with her finger on the arrow, and listened to him upstairs doing the voice of the bear who wouldn't get out of the bath, and went down three degrees, one press at a time. It made a small beep at each press. She'd never noticed before that it beeped. She felt like somebody tampering with a meter.
+
+She knew exactly what she was doing. That was the trouble. She was, for a living, the person who sat in a closed room and noticed when somebody had nudged the conditions of a trial towards the result they wanted. She'd written guidance on it. She'd once made a principal investigator cry, quite unintentionally, over an unblinded fridge. And here she was, in her own hall, on a Wednesday, nudging.
+
+Then she went into the living room, folded the knitted blanket Cath had made her the year Iris was born, and carried it upstairs past the bathroom door and put it in the airing cupboard. She did that very fast, so that there wouldn't be time to think about it.
+
+That left one throw on the sofa.
+
+---
+
+He came down at half past seven and stopped in the hall. She was at the kitchen table, and she saw him through the door, looking at the thermostat. She had something ready about the bills. It was perfectly true. The bills were very high.
+
+He looked at it for a while. Then he came into the kitchen and put the kettle on and didn't say anything at all, and somehow that was much worse than being asked.
+
+"Tea?" he said.
+
+"Please." She had the analysis plan out on the table in front of her, a hundred and forty pages of it, for a committee in February. "Actually, I wonder whether you'd look at the appendix with me. The missing-data section. I don't like their multiple imputation, and I can't say why, and you're better at saying why."
+
+He was. That was true too. Everything she'd arranged was made entirely of true things, which was presumably how people managed to do it.
+
+"Of course," he said. "Here?"
+
+"It's warmer on the sofa," said Frances, who'd made it so.
+
+---
+
+The plan had been to pretend.
+
+She'd thought about it on the train, coming home, with great care, as if it were somebody else's protocol. She'd sit next to him with the appendix. She'd let her head go on to his shoulder at about the second page of the imputation model, which was a reasonable place for anybody's head to go. She'd shut her eyes and breathe slowly. Then she'd see what he did. She wasn't going to do anything. She was only going to be there, warm, in a cold room, with her eyes shut, and give whatever was going to happen every opportunity to happen of its own accord. That wasn't the same as doing something. She'd examined it from several angles, and it came out, she thought, just on the right side of the line.
+
+She'd been sleeping badly. That was the part she hadn't counted on. She'd been sleeping badly since the fourth, lying in her own bed in the dark with the duvet that was quite warm enough and turning over and over in a way she'd have called, in anybody else, restless. She hadn't looked at why. Then he sat down next to her and the throw went over both their knees, and he took his half of the appendix and said, "Oh, they've used *chained equations*," in a voice of quiet disgust, and she laughed. She put her head on his shoulder, at page two of the imputation model, exactly as planned.
+
+He read her the assumptions. He read beautifully, like a man reading a will in which he'd been left nothing. Missing at random. Fifty imputed datasets. Predictive mean matching for the continuous variables. His voice went on, and the room was cold, and he was warm. His arm came round her at some point, because there wasn't anywhere else for it to go, and she thought, *I'll shut my eyes now*, and shut them.
+
+She'd meant to count her breathing.
+
+---
+
+She woke at five to midnight.
+
+She knew the time because the clock on the cable box was in her line of sight, and because the heating had gone off at eleven and the room had gone from cold to very cold. The appendix had slid off both their laps and was on the floor in a fan. She'd been asleep. She'd been properly, entirely asleep, for over an hour, with no intention whatsoever, which meant her plan had failed in the one direction she hadn't thought to guard against.
+
+She didn't move. She took stock, the way she always did now, without opening her eyes.
+
+They were side by side, sunk down into the sofa together, her head on his shoulder still. His arm was round her. Her right hand was lying on her own knee under the throw, and his hand was lying on top of it, round her wrist, loosely, the way you'd hold the wrist of somebody you were taking a pulse from and had forgotten to count.
+
+And his thumb was moving.
+
+It was moving on the inside of her wrist, just over the bone, very slowly. It went an inch one way and an inch back, and then it rested a moment, and then it went again. It was hardly anything. It was the smallest thing a hand could do. She lay with her eyes shut in the freezing room and felt it go back and forth, back and forth, and her entire body seemed to have gathered itself into that one inch of skin to pay attention to it.
+
+His hand wasn't heavy.
+
+She'd lifted his hand when he was asleep. She'd lifted it off the back of her own neck at ten to four on the twentieth of November and laid it on his chest, and it had stayed exactly where she put it, a bag of flour, with all the intention gone out of it. She knew what his hand was like asleep. She'd written it down.
+
+This hand had all the intention in the world in it.
+
+Sleeping people didn't do this. She tried, lying there, to think of a mechanism by which they might. Some kind of reflex, an automatism, a dream. She was a careful person and she gave each of them a fair hearing. None of them could account for the way the thumb paused, at the end of each stroke, as though it were listening.
+
+He was awake.
+
+He was awake, and he'd been awake for at least as long as she'd been noticing, and probably longer, sitting in a room at about fourteen degrees with a woman asleep on him and the appendix on the floor, doing *that*, very slowly, to her wrist. Because he thought nobody would ever know.
+
+And the fourth. On the fourth his hand hadn't been heavy either. She'd noticed, getting up, and put it down to the angle. She'd written *put it down to the angle* in her own notebook in her own hand, like a fool, like a principal investigator explaining away a fridge.
+
+How long had he —
+
+She found she couldn't lie there. If she lay there another minute, she'd do something. She didn't know what. She'd open her eyes, or turn her hand over under his so that it was palm to palm, or say his name. Any of those would be a question. She'd rather be told than asked, and she'd far rather be told than ask. She'd always known that about herself.
+
+So she did the only other thing there was. She woke up.
+
+She did it rather badly. She made a noise that she hoped sounded like waking and sat up, and his hand fell away from her wrist. It fell, she noticed, a good deal more gracefully than a bag of flour. She stood up. She stood in the freezing room, looking down at him with his eyes shut and his glasses on and his face doing a very good impression of nothing at all. She reached for the throw to put it over him, as you did, as the rule said.
+
+Then she stopped, with her hand on it.
+
+She couldn't put the throw over a man who was awake. It would be pretending she thought he was asleep. It would be a lie, told with a blanket.
+
+She left it where it was, half over him, and picked the appendix up off the floor, all hundred and forty pages of it, and went up the stairs rather fast. She didn't miss the fourth step. She heard it creak under her, very loud, and didn't care.
+
+---
+
+She sat up in bed with the notebook on her knees and the bedside lamp on.
+
+She did the left-hand page first, because the left-hand page was where you started. The thermostat. The throw. The onset, which she had to record as genuine, and which she noted, with some bitterness, she hadn't intended. The time she woke. The configuration. *R's hand on F's wrist.* She wrote it out in full and in order, the way she'd have wanted it from anybody, the way she'd have made a principal investigator write it.
+
+*R's thumb moving on F's wrist, slowly, back and forth. Has been for at least*
+
+She didn't know how long. That was the point. She couldn't write a number she didn't have.
+
+*Sleeping people don't*
+
+She stopped there, with the pen on the paper.
+
+After a while she looked across at the right-hand page, which was blank, and wrote, *How long has he*, and stopped there too.
+
+She turned the lamp off and lay in the dark.
+
+She could go down. He'd still be on the sofa, pretending. She could go and stand in the doorway and say, *I know you're awake*, and then he'd have to open his eyes. And then she'd have asked him something, whether she'd meant to or not, and he'd have to answer, and she'd be standing there in her nightdress waiting for the answer with her whole face. She knew what her face would be doing. She couldn't see it, but she knew.
+
+He wouldn't come up and say anything. She knew that too. He talked all the time, about everything, and he took things, beautifully, the moment they needed doing. She couldn't remember him once asking for one he wanted for himself. He'd sit on that sofa with his thumb going until he was eighty.
+
+And she'd say nothing. That was hers, the saying nothing. She'd noticed in March that she'd stopped saying thank you, and said nothing about that either, until he was on a bathroom floor.
+
+So that was two people, she thought, in a flat at fourteen degrees, each of them waiting for the other one to do the only thing that neither of them would ever do. It was a very elegant deadlock. She'd have admired it, in a trial.
+
+At a quarter past one she heard him come up. She heard him stop on the landing, outside her door, for longer than it took to stop on a landing.
+
+Then the fourth step creaked, and the box-room door closed, and she lay awake till three, with her hand round her own wrist, where his thumb had been.
+
+---
+
+## VII.
+
 ## The Error Term › Extracting a limb from under a sleeping adult
 
 **thirdline** · 15 Jan 2026, 21:52
@@ -590,7 +704,7 @@ Because I've told him. Going into the kitchen would be asking.
 
 ---
 
-## VII.
+## VIII.
 
 He read it four times. Then he sat at the kitchen table, with the laptop open in front of him and the fridge humming, and went back over everything he'd got.
 
@@ -850,7 +964,7 @@ He lay awake a while longer, on purpose, to listen. It took about ten minutes fo
 
 ---
 
-## VIII.
+## IX.
 
 **8. Sat 17 – Sun 18 Jan**
 
