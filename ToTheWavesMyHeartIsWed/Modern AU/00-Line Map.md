@@ -123,7 +123,7 @@ The modern bible refers to the period bibles as a source of parallels, so it sho
 
 Note the `b` suffix means two different things here: an alternate take (31-1b) and a continuation (31-0b, 31-3b). The `kind` field fixes that without renaming anything (§3.2).
 
-### 2.3 The 23 variants (18)
+### 2.3 The 23 variants (19)
 
 Alternate ways for Reggie and Frances to get together. All replace 23 (and sometimes 24). Several assume **the neck rub at the end of 22 never happened**, so they branch *inside* 22, not after it.
 
@@ -137,7 +137,7 @@ Alternate ways for Reggie and Frances to get together. All replace 23 (and somet
 | g2 | 23g2 Delayed Start · EXTRA-23g2-1 Open Session | inside 23g (that evening) | Nothing happens at York; the train home; Open Session is Iris POV |
 | h | 23h Patient Preference | inside 22 (no neck rub) | Iris wants Mummy and Daddy in the big bed |
 | i | 23i Unscheduled Visit · EXTRA-23i-1 Observer Bias · x23i-IV Dream (physical) | alternate ending to 23h | Frances finds Reggie asleep in her bed; Observer Bias is the conference after |
-| r | 23r Positive Rechallenge · 24r Steady State · 25r Observer-Reported Outcome | inside 22 (no neck rub) | They keep falling asleep on each other, then start arranging it; going slowly; the day after, seen by everyone else |
+| r | 23r Positive Rechallenge · 24r Steady State · 25r Observer-Reported Outcome · EXTRA-25r-1 Equivalence Margin | inside 22 (no neck rub) | They keep falling asleep on each other, then start arranging it; going slowly; the day after, seen by everyone else; Equivalence Margin is the flu, apart and then together |
 
 `x23i-IV Dream (physical)` is an unused alternate version of 23i's dream section, kept as a source of physical detail. (There was also an `x23i-IV Dream (original)`; on 9 December 2026 it turned out to be word for word the opening of 23i §IV, so it was removed. It is in git history.)
 
@@ -342,11 +342,11 @@ The main line's file says it's the root, and its "Previously" is empty. The 23-v
 
 | kind | Meaning | Files |
 |---|---|---|
-| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 29 files: every EXTRA not listed below |
+| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 30 files: every EXTRA not listed below |
 | `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3) |
 | `alternate` | A second take on something that already exists. Not read in sequence. | EXTRA-31-1b Late Responder (of EXTRA-31-1 Run-In) |
 
-The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
+The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); r (EXTRA-25r-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
 
 The other real alternates already have their own markers: the `x` files (retired or kept for comparison) and the 23 variants (their own folder).
 
