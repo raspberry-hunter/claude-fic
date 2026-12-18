@@ -16,7 +16,7 @@ kind: installment
 
 He woke at six, before the alarm, and remembered, and put his arm over his eyes.
 
-Forty seconds. He'd been right in the night and he was right now. He'd lain on his back in the dark afterwards, once she was asleep, and gone over it, the way he'd go over a result he didn't like, and there was no reading of the data in which it was meaningfully longer than forty seconds. Five years. Five years, five weeks, a sofa, a rug, a train, a taxi, a tunnel, a paper bag and three points on a bridge, and at the end of all of it, forty seconds, in the dark, with a box of condoms that he'd had to fight.
+No time at all. He'd been right in the night and he was right now. He hadn't counted; nobody could have counted. But he'd lain on his back in the dark afterwards, once she was asleep, and gone over it, the way he'd go over a result he didn't like, and however he held it, it came out short. Five years. Five years, five weeks, a sofa, a rug, a train, a taxi, a tunnel, a paper bag and three points on a bridge, and at the end of all of it, very nearly nothing, in the dark, with a box of condoms that he'd had to fight.
 
 He lay there with his arm over his eyes and was more embarrassed than he'd been in his life. He'd once had an expression of concern published about his own paper, and that hadn't been as bad.
 
@@ -30,13 +30,13 @@ Beside him, Frances turned over.
 
 "Stop what?"
 
-"You're doing the face. I can hear you doing it. It's the forty-seconds face."
+"You're doing the face. I can hear you doing it. It's the face you had last night. After."
 
 "I'm not doing a face. It's dark. You can't see whether I'm doing a face."
 
 "I don't need to see it. It's coming off you like heat." She opened her eyes. Her hair was everywhere. She looked at him across the pillow, in the grey light, and her face did something slow and entirely unguarded that he'd never once seen it do in five years, not in the garden, not at the gate, not on the rug at Christmas. It was simply glad. "Good morning," said Frances.
 
-He forgot about the forty seconds for nearly a minute.
+He forgot about it for nearly a minute.
 
 ---
 
@@ -532,7 +532,7 @@ She couldn't help it. It was how she was made. She reached for his shirt, which 
 
 "Reggie, it isn't *fair* —"
 
-"No," he agreed. "It isn't. That's the point." He was propped on one elbow over her, looking down, in the lamplight, with his glasses still on. "We split everything. We've split everything since 2022. Money, nights, the taxi from Ely. I'd split the air in this room with you if there were a fair way to do it. I love it. It's the best thing we've got." He put his hand flat on her stomach, over the scar. "But tonight isn't half each. You had nothing last night, and I had everything, in forty seconds, and I'm not going to *even it up*. I'm not going to pay you back. I'm just going to give you something, and you're going to have to have it, without doing anything about it. And I know you'll hate it."
+"No," he agreed. "It isn't. That's the point." He was propped on one elbow over her, looking down, in the lamplight, with his glasses still on. "We split everything. We've split everything since 2022. Money, nights, the taxi from Ely. I'd split the air in this room with you if there were a fair way to do it. I love it. It's the best thing we've got." He put his hand flat on her stomach, over the scar. "But tonight isn't half each. You had nothing last night, and I had everything, in no time at all, and I'm not going to *even it up*. I'm not going to pay you back. I'm just going to give you something, and you're going to have to have it, without doing anything about it. And I know you'll hate it."
 
 She lay there and looked up at him.
 

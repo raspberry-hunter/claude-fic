@@ -534,7 +534,7 @@ It was perhaps a minute before he lifted his head.
 
 "Hello."
 
-"Oh, *God*. Frances. I'm so — that was —" He put his face back down in her neck. "That was about forty seconds."
+"Oh, *God*. Frances. I'm so — that was —" He put his face back down in her neck. "That was no time at all."
 
 "It was longer than that."
 
@@ -542,7 +542,7 @@ It was perhaps a minute before he lifted his head.
 
 "I wasn't counting."
 
-"I was. I count everything. You know I count everything." He groaned, into her collarbone. "Forty seconds. Five years and forty seconds. I've been thinking about this for — I'd planned — not *planned*, I hadn't *planned*, but I'd thought about it, I'd thought about it a great deal, and in none of the — it was never forty seconds. I'm so sorry."
+"Neither was I. I didn't need to." He groaned, into her collarbone. "Five years. Five years, and *that*. I've been thinking about this for — I'd planned — not *planned*, I hadn't *planned*, but I'd thought about it, I'd thought about it a great deal, and in none of the — it was never *that*. I'm so sorry."
 
 "You're not to be sorry."
 
