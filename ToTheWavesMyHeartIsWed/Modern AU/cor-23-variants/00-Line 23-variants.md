@@ -98,6 +98,8 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 *Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. In November Frances's trial goes wrong and Iris wakes at four every morning. In this version the neck rub at the end of 22 never happens: on the Thursday of the bad week they sit down on the sofa instead, to watch a canal boat for ten minutes.
 
 1. 23r-COR Positive Rechallenge
+2. 24r-COR Steady State
+3. 25r-COR Observer-Reported Outcome
 
 Not in the reading sequence:
 
