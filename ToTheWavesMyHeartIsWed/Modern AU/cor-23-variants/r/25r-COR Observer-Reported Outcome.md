@@ -532,11 +532,21 @@ She couldn't help it. It was how she was made. She reached for his shirt, which 
 
 "Reggie, it isn't *fair* —"
 
-"No," he agreed. "It isn't. That's the point." He was propped on one elbow over her, looking down, in the lamplight, with his glasses still on. "We split everything. We've split everything since 2022. Money, nights, the taxi from Ely. I'd split the air in this room with you if there were a fair way to do it. I love it. It's the best thing we've got." He put his hand flat on her stomach, over the scar. "But tonight isn't half each. You had nothing last night, and I had everything, in no time at all, and I'm not going to *even it up*. I'm not going to pay you back. I'm just going to give you something, and you're going to have to have it, without doing anything about it. And I know you'll hate it."
+"No," he agreed. "It isn't. That's the point." He was propped on one elbow over her, looking down, in the lamplight, with his glasses still on. "We split everything. We've split everything since 2022. Money, nights, the taxi from Ely. I'd split the air in this room with you if there were a fair way to do it. I love it. It's the best thing we've got." He put his hand flat on her stomach, over the scar. "But tonight isn't half each. Last night you had nothing, and I had —"
+
+"I did not have *nothing*."
+
+"You had —"
+
+"I had a lovely time," said Frances. "I'd like that minuted. I had a lovely time, at ten past two in the morning, and I went to sleep happier than I've been in my life, and I won't have it called *nothing* by the man who was there."
+
+He looked down at her for a long moment, and his face went soft.
+
+"Minuted," he said. "All right. Not nothing. But tonight still isn't half each. I'm not going to *even it up*. I'm just going to give you something, and you're going to have to have it, without doing anything about it. And I know you'll hate it."
 
 She lay there and looked up at him.
 
-He was right. She would hate it. She'd hated it in 2023, with a new baby and a scar and him in the kitchen making her toast, bringing her tea, taking things off her before she could reach them. She'd hated being taken care of so much that she'd been unkind to him for weeks. She'd had to learn, slowly, out of sheer exhaustion, to let him. She'd never got good at it. She still paid half of every taxi.
+He was wrong about the splitting, she thought. That was him. He was the one who split things. He'd split the taxi from Ely to the penny, and the swimming bag, and the nights, and he'd put a column for why on every page of the list on the fridge. But he was right about the other thing. She'd hated it in 2023, with a new baby and a scar and him in the kitchen making her toast, bringing her tea, taking things off her before she could reach them. She'd hated being taken care of so much that she'd been unkind to him for weeks. She'd had to learn, slowly, out of sheer exhaustion, to let him. She'd never got good at it.
 
 "I'll hate it," she said.
 
@@ -551,6 +561,12 @@ He took his glasses off. He folded them, and put them on her bedside table, by t
 He went slowly. He'd said he would, and he did.
 
 He kissed her for a long time first, just kissed her, until she'd stopped thinking about anything else at all. Then he kissed her neck, and her shoulders, and the inside of her elbow, which she couldn't remember anybody ever kissing, and which turned out to matter more than she'd have thought. He went down her as if she were a document he meant to read in full, with the footnotes. Every so often he stopped and asked her something, very low. *Here? Like this? More?* At first she answered. Then she found she couldn't answer in words, and answered some other way, and he seemed to understand that just as well.
+
+The strange thing was that there was nothing for her to do.
+
+She'd never in her life been in a room with nothing for her to do. There was always something: a paper, a list, a child, the next thing and the thing after that. She'd been going to the next thing since she was about eleven. Now there wasn't a next thing. There was only his mouth, wherever it was at the moment, and the warmth of the room, and the lamp, and the slow, unhurried weight of him moving down the bed. Every time she thought she knew where he was going, he went somewhere else, or stayed where he was a long time, until she forgot she'd been waiting for anything.
+
+It built so slowly that she didn't notice it building. It was like the flat warming up: you didn't feel the degrees go, one by one, only found at some point that you'd taken your cardigan off. She found she was breathing differently. She found that her hands, which had been flat on the sheet, had closed on it. She found that every place he'd been went on feeling it after he'd left, a kind of glow, so that by the time he was at her hip she could still feel her elbow, and her neck, and the scar, all at once, all of her lit up at the same time like a building at night. She'd never felt so much of her own body at once. She hadn't known there was so much of it.
 
 She tried twice more to do something. Once she reached for him, and once she started to sit up, and both times he simply stopped what he was doing and waited, looking at her, not unkindly, until she lay back down. The second time she laughed, helplessly, at the ceiling.
 
@@ -582,9 +598,19 @@ She took her arm off her eyes and looked down at him. He was looking up at her f
 
 Afterwards, a good while afterwards, when he'd come up and lain beside her and she'd got her breath back, she reached for him again. This time he let her.
 
-It was slow, then, both ways, in the lamplight. She pulled his shirt off at last and had all of him, the whole warm length, and she could see him this time, which she found she'd wanted more than she'd known. She put her hand on his face. He went still under it, the way he always did when anybody touched his face, and then he didn't. He just looked at her, at close range, without his glasses, and let her look back.
+She undid his shirt herself. She did it as slowly as he'd done hers, a button at a time, and he lay there and let her, watching her face, and she could see him trying not to tell her that this was supposed to be her evening.
 
-He lasted. She noticed that he lasted, and she noticed that he noticed, and was trying very hard not to look triumphant, and failing. She laughed at him, under him, with her heels on the backs of his legs, and he said "*What*," and she said "Nothing. You," and he laughed too, and lost his rhythm, and found it again. It went on, and on, slowly, the two of them watching each other, until she wasn't laughing any more and neither was he. She came again, she hadn't expected to, with her hand on his face and her eyes open. That undid him. He followed her almost at once, with her name, into her hair.
+"This is for me too, you know," she said. "This part. I'd like that understood. I'm not doing you a favour. I've wanted to take this shirt off you since about Christmas."
+
+"Since *Christmas*?"
+
+"You took your jumper off," said Frances, "on the rug, very slowly, while I lay there with my eyes shut. And I could hear it. And I wanted to watch." She got the last button. "So I'm watching."
+
+She pushed the shirt off his shoulders and had all of him, at last, the whole warm length, and she could see him this time, which she found she'd wanted more than she'd known. It was slow, then, both ways, in the lamplight. She put her hand on his face. He went still under it, the way he always did when anybody touched his face, and then he didn't. He just looked at her, at close range, without his glasses, and let her look back.
+
+When he pushed into her she held her breath, and he stopped, all the way in, and stayed there, not moving, until she let it out. It was so different from the night before that it might have been a different act altogether. Last night had been a door kicked open. This was a door that somebody opened very slowly, and stood in, and let the light come through. She could feel all of him, every inch of the way, and she could feel herself, round him, in a way she'd never paid attention to before because there'd never been time. She found there was time. She found there was all the time in the world. He moved, and stopped, and moved again, and every time he stopped she felt the stillness go through her like a sound.
+
+He lasted. She noticed that he lasted, and she noticed that he noticed, and was trying very hard not to look triumphant, and failing. She laughed at him, under him, with her heels on the backs of his legs, and he said "*What*," and she said "Nothing. You," and he laughed too, and lost his rhythm, and found it again. It went on, and on, slowly, the two of them watching each other, until she wasn't laughing any more and neither was he. It was building again, she found, the same slow warmth as before but deeper down, and wider, as if it had found more room in her than there'd been the first time. She didn't chase it. She didn't need to. She lay under him and let it come up through her in its own time, the way sleep used to come on the sofa, when neither of them was trying. She came again, she hadn't expected to, with her hand on his face and her eyes open. That undid him. He followed her almost at once, with her name, into her hair.
 
 ---
 
@@ -594,20 +620,32 @@ He had his head on her shoulder and his arm across her. Her hand was in his hair
 
 "Well," said Reggie, into her collarbone. "Is it made up?"
 
-"I'd say you're in credit."
+"There was never anything to make up. I told you so. At ten past two in the morning, with great clarity."
 
-"Then we're not square."
+"I know you did."
 
-"No," said Frances.
+"And you did it anyway."
 
-She lay and thought about that. She'd never in her life not been square with anybody, if she could help it. She'd paid half of every taxi she'd ever taken. She'd written two years of data up in eight weeks so that she'd owe Hugh nothing. She'd put a clause in an agreement so that the money would be equal, under protest, minuted.
+"I'd have done it anyway." He was quiet for a bit. She felt him think about it, against her neck, honestly, the way he did when he was really asked. "I think I wanted a reason. To do all that. I thought I'd better have one."
 
-"I'm going to owe you," she said.
+"You didn't need a reason."
 
-"You hate owing people."
+"No," said Reggie, slowly. "I'm beginning to see that."
 
-"I know." She moved her fingers in his hair. "I thought I'd try it."
+She moved her fingers in his hair.
 
-He didn't say anything to that. He turned his face into her neck and lay there, and after a while she felt his breathing change and go long and uneven, the in-breath shorter than the out. His arm went heavy across her, all the intention gone out of it.
+"You keep a terrible amount of score, you know," she said. "For a man who says he doesn't."
+
+He lifted his head off her shoulder.
+
+"*I* keep score? You split the taxi from Ely. At midnight. You had your purse out before we'd left the car park."
+
+"That's different. That's money."
+
+"It's exactly the same thing."
+
+"It's completely different," said Frances, with perfect conviction. He looked at her for a moment in the lamplight, and then put his head back down on her shoulder and shook with laughter, for no reason she could see. She let him. She'd decided, some time that evening, that she was going to let him do a great many things.
+
+He didn't say anything else. He turned his face into her neck and lay there, and after a while she felt his breathing change and go long and uneven, the in-breath shorter than the out. His arm went heavy across her, all the intention gone out of it.
 
 She lay awake a little longer, on purpose, in the warm, and listened to him.

@@ -548,11 +548,7 @@ It was perhaps a minute before he lifted his head.
 
 "I *am* sorry."
 
-"Reggie." She took his face in both hands, in the dark, and lifted it, so that she could more or less see him. "Listen to me. I asked. You know what I'm like about asking, and I asked you, at ten past two in the morning, with one hand, and you said yes, and it was —" She stopped, because her voice had gone. "It was lovely. It was the loveliest thing. I'm not keeping score."
-
-"I'm keeping score."
-
-"I know you are." She was laughing again. She couldn't help it; it was coming up out of her from somewhere very deep, along with everything else. "I know you are. You'll have a spreadsheet by morning."
+"Reggie." She took his face in both hands, in the dark, and lifted it, so that she could more or less see him. "Listen to me. I asked. You know what I'm like about asking, and I asked you, at ten past two in the morning, with one hand, and you said yes, and it was —" She stopped, because her voice had gone. "It was lovely. It was the loveliest thing. There's nothing to be sorry for."
 
 He was quiet for a moment. She could feel him thinking, all along the front of her.
 
@@ -561,6 +557,24 @@ He was quiet for a moment. She could feel him thinking, all along the front of h
 "What about tomorrow?"
 
 "Tomorrow evening. After bedtime. I'm going to make it up to you." He said it with enormous seriousness, as if he were taking an oath in a court of law. "Properly. Slowly. As slowly as you like. I'm going to do it *properly*, Frances, I swear it, I'm going to —"
+
+"It isn't something that needs making up."
+
+"I know, but —"
+
+"It isn't a *debt*, Reggie. You don't owe me anything. I'm not sitting here with a column marked *owed*. You don't have to keep score."
+
+"I'm not keeping score."
+
+"You just said *make it up*."
+
+"That's a figure of speech."
+
+"You said it as if you were swearing in front of a magistrate."
+
+"It's a very *serious* figure of speech," said Reggie, and she started to laugh. She couldn't help it; it was coming up out of her from somewhere very deep, along with everything else. He lay on her and let her laugh, and didn't take a word of it back, and she could feel, all down the front of her, that he wasn't going to. He'd sworn. He'd go on swearing. She could have shown him the data and he'd still have done it.
+
+"Tomorrow," he said again, stubbornly, into her neck. "Properly."
 
 "Is there a protocol?"
 
