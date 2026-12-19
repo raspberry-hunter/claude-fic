@@ -109,7 +109,9 @@ Pascual let out a breath. "Thank you. He's all right, you know. He'll be all rig
 
 There was a long silence.
 
-Jean ran it. She ran it twice. She could think of a great many things that a man might be told after a weekend like that. She could think of nothing, nothing at all, that came with a weight limit.
+Jean ran it. She ran it twice. She could think of a great many things that a man might be told after a weekend like that. She could think of nothing in an affair, nothing at all, that came with a weight limit.
+
+She could think of one thing that did. She thought of a man who'd noticed something on the Friday, and been unaccounted for on the Saturday, and gone down her front steps four days later with his hand on the railing.
 
 "Pascual," said Jean. "What exactly has he had *out*?"
 
@@ -165,7 +167,23 @@ Pascual made a noise that he'd never made before. Jean waited until he'd finishe
 
 "I'll make it up to him," she said. "The man's had an operation."
 
-"He must never know." Pascual took his hands off his face. "Jean. Never. Not a word, not ever, not if you live to be a hundred. If Spilsbury ever finds out what you thought —"
+Pascual sat back. The worst of it had gone out of his ears, and he found, now that he could think again, that he was offended.
+
+"Jean," he said. "I don't even *like* him."
+
+"You went to see him on a Saturday."
+
+"He'd had his *appendix out*."
+
+"You looked at a server for eight hours."
+
+"I was *worried*. That's not the same thing at all. Have you *met* him? It's like sitting a viva with a man who's read your thesis more carefully than you have, and doesn't blink. I'd not go for that if I were single. I'd not go for that if I were *shipwrecked*."
+
+"That's what I thought," said Jean. "I thought, of all the people in London."
+
+Pascual opened his mouth, and found that he couldn't tell whether she'd agreed with him, and shut it again.
+
+"He must never know. Pascual took his hands off his face. "Jean. Never. Not a word, not ever, not if you live to be a hundred. If Spilsbury ever finds out what you thought —"
 
 "What would he do?"
 
@@ -197,7 +215,7 @@ He'd tell her before, obviously. He couldn't do it and then tell her afterwards;
 
 And she'd look at him. And she'd put the toast down.
 
-By the time the bus reached Camberwell Green, Pascual was feeling extremely guilty about a conversation he'd never had with his wife, about a woman who didn't exist. It was only then that it occurred to him that he didn't actually want to have an affair. It was a relief. He'd always assumed he didn't, but it was good to have it confirmed. He'd never actually checked.
+By the time the bus reached Camberwell Green, Pascual was feeling extremely guilty about a conversation he'd never had with his wife, about a woman, or possibly a man, who didn't exist. It was only then that it occurred to him that he didn't actually want to have an affair. It was a relief. He'd always assumed he didn't, but it was good to have it confirmed. He'd never actually checked.
 
 ---
 
@@ -225,7 +243,7 @@ Marguerite looked at him for a long moment.
 
 "First. Yes. I thought about it on the bus. I couldn't get it to work. I got as far as you asking who, and there wasn't anybody."
 
-"No," said Marguerite. "There wouldn't be." She considered him. "You'd tell me before you'd met her."
+"No," said Marguerite. "There wouldn't be." She considered him. "You'd tell me before you'd met him. Or her."
 
 "Yes."
 
