@@ -4,7 +4,7 @@ line: k
 book_title: line k: Regina
 branches_from: 09-EOC Project Administration
 branch_point: after §III (the hotel bar in Manchester)
-status: open (last written: 23k; latest file added: EXTRA-17k-0, 10 December 2026)
+status: open (last written: 23k; latest file added: EXTRA-15k-1-2, 18 December 2026)
 ---
 
 # k line: Regina
@@ -29,16 +29,17 @@ Branches from 09 after §III. **In this line Reggie is a woman, Regina Tar.** Al
 6. 14k-EOC Data Availability
 7. 15k-EOC Desk Rejection
 8. EXTRA-15k-1 Supplementary Material *(extra · side piece)*
-9. 16k-EOC Impact Factor
-10. EXTRA-17k-0 Maximum Tolerated Dose *(extra · side piece)*
-11. 17k-EOC Resubmission
-12. EXTRA-17k-1 Accepted Manuscript *(extra · side piece)*
-13. 18k-EOC Proof Corrections
-14. 19k-EOC Second Edition
-15. 20k-EOC Version of Record
-16. 21k-EOC Inclusion Criteria
-17. 22k-EOC Limitations
-18. 23k-EOC Retraction Watch
+9. EXTRA-15k-1-2 Overfitting *(extra · continuation of EXTRA-15k-1)*
+10. 16k-EOC Impact Factor
+11. EXTRA-17k-0 Maximum Tolerated Dose *(extra · side piece)*
+12. 17k-EOC Resubmission
+13. EXTRA-17k-1 Accepted Manuscript *(extra · side piece)*
+14. 18k-EOC Proof Corrections
+15. 19k-EOC Second Edition
+16. 20k-EOC Version of Record
+17. 21k-EOC Inclusion Criteria
+18. 22k-EOC Limitations
+19. 23k-EOC Retraction Watch
 
 ## Branches off this line
 
