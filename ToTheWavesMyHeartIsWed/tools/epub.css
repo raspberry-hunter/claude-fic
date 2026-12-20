@@ -1,0 +1,67 @@
+/* Stylesheet for the books built by build_epubs.py. Kept simple: Kindle overrides a lot. */
+
+body {
+  font-family: serif;
+  line-height: 1.45;
+  margin: 0 4%;
+  text-align: left;
+  widows: 2;
+  orphans: 2;
+}
+
+h1, h2, h3 {
+  font-weight: normal;
+  line-height: 1.25;
+  text-align: left;
+  page-break-after: avoid;
+}
+h1 { font-size: 1.6em; margin: 1.5em 0 1em 0; }
+h2 { font-size: 1.4em; margin: 1.5em 0 1em 0; }
+h3 { font-size: 1.3em; margin: 1.5em 0 1em 0; }
+
+/* Extras, alternates and outtakes: a quieter, italic title. */
+h1.extra, h2.extra, h3.extra,
+h1.alternate, h2.alternate, h3.alternate,
+h1.outtake, h2.outtake, h3.outtake { font-style: italic; }
+
+/* The small label under an extra's title, with its skip link. */
+div.label p {
+  font-size: 0.85em;
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+  margin: -0.5em 0 1.5em 0;
+  text-indent: 0;
+}
+div.label a { font-variant: normal; }
+
+p {
+  margin: 0 0 0.6em 0;
+  text-indent: 0;
+}
+
+/* Section numbers and other headings inside an installment (## I, ## II …). */
+div.sec p {
+  text-align: center;
+  font-weight: bold;
+  margin: 1.5em 0 1em 0;
+  text-indent: 0;
+  page-break-after: avoid;
+}
+
+/* Scene breaks (--- in the source). */
+div.break p {
+  text-align: center;
+  margin: 1em 0;
+  text-indent: 0;
+}
+
+/* Section and part title pages, and the "Previously" page. */
+div.intro p { font-style: italic; }
+div.intro p em { font-style: normal; }
+
+blockquote { margin: 0.8em 1.5em; }
+
+table { border-collapse: collapse; margin: 1em 0; }
+td, th { border: 1px solid #888; padding: 0.2em 0.4em; vertical-align: top; }
+
+img { max-width: 100%; height: auto; }

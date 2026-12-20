@@ -1,7 +1,7 @@
 ---
 title: Active Comparator
 line: ac
-book_title: (to be decided; Line Map §5.8)
+book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
 status: open (last written: 21A, 13B)
@@ -9,7 +9,7 @@ status: open (last written: 21A, 13B)
 
 # Active Comparator
 
-> Draft written when the folder was set up (8 December 2026). The "Previously" note in particular is Claude's first attempt, from the rulings and the bible rather than a fresh read of the text: check it against the installments before it goes into a book.
+> Draft written when the folder was set up (8 December 2026). The "Previously" note was checked against the installments on 9 December 2026 and corrected; C hasn't reviewed it yet.
 
 ## Where it comes from
 
@@ -17,9 +17,15 @@ A separate AU with its own premise, not a branch of the main line: **Frances mee
 
 ## Previously
 
-None for the trunk: it opens in early 2015, with Frances on Alec's trial data monitoring committee, saying no. Each arm has its own short "Previously" below.
+None for the trunk: it opens in early 2015, with Frances on Alec's trial data monitoring committee, saying no.
+
+*AC - Arm A* opens with its own summary of the trunk, since it doesn't include the trunk itself: see Book 2 below.
 
 ## Reading order
+
+Two books (C, 9 December 2026; Line Map §5.10).
+
+### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 67k words)
 
 **Trunk (01–08)**
 
@@ -32,9 +38,7 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 7. 07-AC Safety Signal
 8. 08-AC Masking
 
-**Arm B: Frances and Alec make it work** (written first)
-
-*Previously, for arm B:* see the trunk; the fork is the night in 08–09 when what Alec has kept from Frances comes out, and in arm B he is the one who tells her.
+**Arm B: Frances and Alec make it work** (written first; follows straight on from 08, so no "Previously")
 
 1. 09B-AC Emergency Unblinding
 2. 10B-AC Long-Term Follow-Up
@@ -43,9 +47,11 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 5. 12B-AC Confirmatory Trial
 6. 13B-AC Preference Arm
 
+### Book 2: *AC - Arm A* (70k words; doesn't include the trunk)
+
 **Arm A: Frances leaves**
 
-*Previously, for arm A:* see the trunk; in arm A, Alec doesn't tell her himself, and she leaves.
+*Previously:* In 2015 Frances Pennock, a statistician at the trials unit in Cambridge, sat on the data monitoring committee for a trial run by Alec Spilsbury, a neurologist at Queen Square who also works for Limen, a company in King's Cross. She told him no. They fell for each other, and he arranged her replacement on the committee before she could declare it herself. She minded, and said so, and they have gone on like that: with a great deal of work, they brake each other. They bought a house in Chesterton and married in October 2018. When she asked in January 2019 to start a family, he took a month to think, at her suggestion, and came back with his reasons in order, the third against himself, before he said yes. Their son Hal was born at the Rosie on 17 April 2020, in lockdown, while Alec was on the Covid wards in London and living away from them. On 29 May 2020, six days after he came home for good, Alec found out that Hal is sensitive, and only to him: what Alec feels goes into his son through the skin. He has told nobody. For nearly two years he has made himself calm whenever there is skin, and reached for a muslin when he can't, and Frances, who noticed, has argued herself out of it. All she sees is that her husband, who never used to be calm, has become calm. On the statistics board, where she is setter, her friend thirdline (Reggie Tar) has been her sounding board since 2017. On the first Sunday in February 2022, with Hal asleep upstairs, Frances asks Alec to start thinking about a second child.
 
 1. 09A-AC Protocol Violation
 2. 10A-AC Withdrawal of Consent

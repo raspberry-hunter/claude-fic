@@ -152,11 +152,11 @@ Branches from 09 after §IV (the night Reggie comes home from Manchester). Reggi
 
 09j Visualization · 10j Embargo · 11j Single-Blind Review · 12j Major Revision · 13j Response to Reviewers · 14j Corrigendum · 15j Open Review · 16j Rapid Communication · 17j Acknowledgements · EXTRA-17j-1 Post-Publication Peer Review (the j line's board) (all `-EOC`)
 
-### 2.6 k line: Regina (17)
+### 2.6 k line: Regina (19)
 
 Branches from 09 after §III (the hotel bar in Manchester). Reggie is a woman, Regina; Limen events about six months earlier; she's pregnant when she leaves; Ruth b. March 2020; they reconcile in 17k; second child Anna.
 
-09k Equal Contribution · 10k Preprint · 11k Competing Interests · 12k Figure Legend · 13k Corresponding Author · 14k Data Availability · 15k Desk Rejection · EXTRA-15k-1 Supplementary Material · 16k Impact Factor · 17k Resubmission · EXTRA-17k-1 Accepted Manuscript · 18k Proof Corrections · 19k Second Edition · 20k Version of Record · 21k Inclusion Criteria · 22k Limitations · 23k Retraction Watch (all `-EOC`)
+09k Equal Contribution · 10k Preprint · 11k Competing Interests · 12k Figure Legend · 13k Corresponding Author · 14k Data Availability · 15k Desk Rejection · EXTRA-15k-1 Supplementary Material · EXTRA-15k-1-2 Overfitting · 16k Impact Factor · EXTRA-17k-0 Maximum Tolerated Dose · 17k Resubmission · EXTRA-17k-1 Accepted Manuscript · 18k Proof Corrections · 19k Second Edition · 20k Version of Record · 21k Inclusion Criteria · 22k Limitations · 23k Retraction Watch (all `-EOC`)
 
 ### 2.7 l line: Alec pregnant (23)
 
@@ -285,7 +285,8 @@ The whole thing sits under one top-level folder in the vault, so it doesn't mix 
 │   ├── file-manifest.csv         folder, line and kind for every Project doc
 │   ├── import_project_docs.py    copies the docs in from the claude.ai export
 │   ├── check_files.ps1           checks front matter, line files and this map (§4.2)
-│   └── (the EPUB build script, to come)
+│   ├── build_epubs.ps1           builds the EPUBs into dist/ (§5, §6a)
+│   └── epub.css                  their stylesheet
 └── .gitignore                    keeps built EPUBs out of git
 ```
 
@@ -337,15 +338,15 @@ The main line's file says it's the root, and its "Previously" is empty. The 23-v
 
 ### 3.2 EXTRAs: what kind each one is
 
-"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 32 EXTRAs are:
+"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 34 EXTRAs are (32 at the move, plus EXTRA-17k-0, added 10 December 2026, and EXTRA-15k-1-2, added 18 December 2026):
 
 | kind | Meaning | Files |
 |---|---|---|
-| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 29 files: every EXTRA not listed below |
-| `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3) |
+| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 30 files: every EXTRA not listed below |
+| `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3), EXTRA-15k-1-2 (of EXTRA-15k-1) |
 | `alternate` | A second take on something that already exists. Not read in sequence. | EXTRA-31-1b Late Responder (of EXTRA-31-1 Run-In) |
 
-The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
+The side pieces by line: main (17, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-0, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
 
 The other real alternates already have their own markers: the `x` files (retired or kept for comparison) and the 23 variants (their own folder).
 
@@ -375,7 +376,7 @@ Existing filenames stay as they are, since everything refers to them.
 ### 4.1 The move
 
 1. **Copy the 211 docs out of the Project exactly, not by retyping.** Done 8 December 2026: all 215 Project docs were downloaded from the Project's docs list on claude.ai with a SHA-256 checksum each, every checksum verified, and `tools/import_project_docs.py` placed the 211 modern-AU files using `tools/file-manifest.csv`. Each file is byte for byte what was in the Project, apart from `line:` and `kind:` added to its front matter.
-2. Write a line file (§3.1) and a rulings file (§4.5) for each folder. (Done 8 December 2026: drafts of all 13 of each are in the folder. The "Previously" notes need checking against the text.)
+2. Write a line file (§3.1) and a rulings file (§4.5) for each folder. (Done 8 December 2026: drafts of all 13 of each are in the folder. The "Previously" notes were checked against the text on 9 December 2026 and corrected; they await C's review.)
 3. After the move, the Project can be slimmed down to what a chat needs: the bible, the Writing Rules, this map, and whatever line is being worked on.
 
 ### 4.2 Front matter
@@ -459,7 +460,7 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 1. **One book per line, built from the line file.** The line file's reading order is the manifest. Where a line is too long for one book, the line file can mark split points.
 
 2. **The "Previously" notes need writing.** They're the one piece of new prose the move needs (§3.1). They should be short, in the house style, and say both what happened before the branch and what's different. A few need care:
-   - The e line branches mid-section in 25, so its note has to cover the first part of 25.
+   - The e line branches mid-section in 25, so its note has to cover the first part of 25. (Decided 9 December 2026: the e book opens with 25 itself, from the start up to "And there he was.", as a prologue; the note now covers only what comes before 25. See the e line file and rulings.)
    - The f, g and h variants assume 22 without the neck rub, which no file shows. Their notes should say so plainly.
    - The k and l lines change who someone *is* (Regina; Alec as a woman), so their notes should say so up front, before the reader meets a familiar name with the wrong pronoun.
 
@@ -496,4 +497,18 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 - **EPUBs:** for C's own use; branch books don't include the parent line, but open with a "Previously" note.
 - **EXTRAs:** each lives in its own line's folder (the main line's in `3-cor/`, no separate `extras/` folder). Each gets a `kind:` (side, continuation, alternate) in front matter; no renames; new files follow the naming rule in §3.2. In the EPUB, C must always be able to tell she's reading an extra, and be able to skip it.
 
-**Still to decide** (CC proposes, C approves): how the main line splits into books (§5.3); how extras are marked and skipped (§5.4); where the Alec pieces go (§5.5); where the alternate goes (§5.6); book titles (§5.8); retired drafts (§5.9); how AC splits (§5.10).
+**Still to decide** (as of 8 December): how the main line splits into books (§5.3); how extras are marked and skipped (§5.4); where the Alec pieces go (§5.5); where the alternate goes (§5.6); book titles (§5.8); retired drafts (§5.9); how AC splits (§5.10). All decided on 9 December: see §6a.
+
+## 6a. Decided (9 December 2026)
+
+- **Reader:** C reads on a Kindle, which gets unstable with very long books. Keep each book under about 135k words (roughly a 490-page paperback), and put each installment in its own file inside the EPUB.
+- **Main line (§5.3):** four books. *No Competing Interests / Expression of Concern* (01–13, 77k); *Correspondence, Part 1* (14–25, 77k); *Correspondence, Part 2* (26–29, 104k); *Correspondence, Part 3* (30–34 and the Alec section, 98k). The main line file lists each book's contents.
+- **Extras (§5.4):** a missing scene goes after the installment it belongs to, or between the two it falls between, as numbered; strict date order doesn't work, because the COR installments overlap. One set inside an installment (EXTRA-22-1, EXTRA-28-1) goes after it rather than splitting it. A run of extras that tells its own story is collected into one section. Each extra is labelled, has a skip link, and is indented in the contents (to be checked on C's Kindle with the first book).
+- **Alec pieces (§5.5):** collected, in order, as a section after 34 in *Correspondence, Part 3*. C, on such collections: "I'd put all of those together."
+- **Alternate (§5.6):** EXTRA-31-1b *Late Responder* in an Alternates section at the end of *Correspondence, Part 3*.
+- **Titles (§5.8):** the series title, with *Part N* where a series is split. Lines: the line letter and a few words (`line k: Regina`), recorded as `book_title` in each line file; the words are Claude's, from the line names, for C to change if she likes. *Correspondence: the 23 variants*; *Inception Cohort*.
+- **Outtakes (§5.9):** only the two `retired` files. Each goes in an Outtakes section at the end of its own book: x16 in *Correspondence, Part 1*, x23i-IV Dream (physical) in the 23 variants book.
+- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
+- **e line:** the book opens with 25 up to "And there he was." (see the e line file).
+
+**Still to do:** check the extra labels, skip links and nested contents on C's Kindle. (The build script, `tools/build_epubs.ps1`, was written on 9 December 2026; first run built all 17 books, each under 130k words.)

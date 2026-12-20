@@ -30,3 +30,7 @@ summary: C's rulings, plans and reactions for the e line, 25e–32e and EXTRA-28
 - **31e Data Access Request.** "A GREAT cap to this line… GO ALEC." Reggie making Ned wait till 18 isn't the same as what Alec did (Ned's a minor and Reggie's his parent), so Ned's objection must be fairer. Reggie is entitled to his own data. Alec pooled because he didn't want Reggie to know (protecting what their love rested on), not out of method. Agreed Ned's second ask becomes asking Alec to correspond about the work, which Alec refuses ("you would like it too much").
 - A 16-year-old privately corresponding with his dad's ex-husband, behind his parents' backs and looking like his dad, would be creepy, so Alec would be within his rights to refuse on that alone. Agreed Alec states that reason first, then "I have another".
 - **32e (planning, 22 Nov 2026).** Wants Ned and Reggie to find a way to do the science (heritability) without hurting anyone: they shouldn't have to give up science just because they might hurt someone in the future.
+
+## The book
+
+- (9 Dec 2026) The e book opens with 25 *Replication* as written, from the start up to and including "And there he was." (§III), so that the reader has the first part of 25 and not only a note about it. Asked: should the e book open with 25 up to that line? C: "Yes, open with it".
