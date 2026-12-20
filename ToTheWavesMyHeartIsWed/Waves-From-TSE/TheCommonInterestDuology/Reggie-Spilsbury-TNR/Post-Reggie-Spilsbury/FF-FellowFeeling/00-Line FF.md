@@ -37,9 +37,9 @@ Charles was a sensitive: he felt what others felt through touch, most of all wit
 
 **Far future** (a final section, or a short book of its own; Line Map §5.8)
 
-14. 14-FF_Webers_Law (a Psi Corps cadet textbook, 2252)
-15. 15-FF_Figure_and_Ground (*The Weather*)
-16. 16-FF_Change_Blindness (the Telepath War)
+14. 14-FF_Webers_Law *(a Psi Corps cadet textbook, 2252)*
+15. 15-FF_Figure_and_Ground *(*The Weather*)*
+16. 16-FF_Change_Blindness *(the Telepath War)*
 
 ## Branches off this line
 

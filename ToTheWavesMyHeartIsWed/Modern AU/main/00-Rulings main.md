@@ -149,6 +149,19 @@ Rulings on the 23 variants (b, c, d, f, g, g2, h, i), including some that were m
 - Asked for the head-over-heels months after they get together (EXTRA-24-2 Off-Label Use): Frances can't tell trying for a kid from being really into him. An Iris-POV section (one bed means one place to tell dreams, but they're always DOING KISSING and it's OBNOXIOUS; she tells Bryony).
 - **EXTRA-24-2 Off-Label Use.** They're having sex from the bench on, not waiting for May. Reggie wouldn't worry about or remark on sex outside her fertile days. Include his "we'll have to try again" / her "that's a protocol" exchange (from 25), with a paragraph or two of emotion, not mechanics.
 
+### Flu (EXTRA-23-1)
+
+- (16 Dec 2026) Asked for a modern-AU piece set before Reggie and Frances get together: they both get flu, one after the other, with a lot of whump. Reggie makes chicken soup for Frances and brings her ibuprofen and fluids when she can't get out of bed. When he goes down she's less domestic ("she just buys some soup from the store"). On the worst night he's shivering, she asks if he wants anything, and he wants her to lie down next to him and be warm (he "might not be very coherent"). She does, and wakes in the night to find him wrapped all over her. Nothing more happens: she extricates herself, he doesn't wake, and she goes back to her own bed. They both wake later feeling less warm than before; Reggie thinks it was probably a dream; some pining. They trade off being pretty much solely responsible for Iris, and Iris "somehow" doesn't get sick.
+- (16 Dec 2026) It could be set in one of the AUs where the neck rub doesn't happen, if needed. Claude placed it on the main line instead, inside 23 between IV and V (late February 2026), so that both are already pining with the wrong explanation (Frances thinks he's met somebody).
+- Iris not catching it is given a cause: she had the children's nasal-spray flu vaccine at the GP in October; neither adult was vaccinated.
+- **EXTRA-23-1 Best Supportive Care.** "This is lovely and so much pining, I love it!" Loves the Botanic Garden dream. Setter wouldn't write something that long on the first day of flu: her board post cut to four lines (Reggie now notices the shortness). Frances wouldn't say she "looked in"; she'd say something like she "checked then".
+
+### Seeing each other in the children (EXTRA-29-2)
+
+- (17 Dec 2026) Asked for a story spanning Iris's birth to Iris and Felix as teenagers, in which Reggie and Frances keep seeing the other parent in the children, and see the other interact with the children in ways they can't or don't themselves, and it makes them fall more and more in love. Felix is so snuggly that neither of them thinks it's from them ("maybe from their parents?"). For the first couple of years they don't realise they're in love; then they do and pine; then it's just happy.
+- Claude's reading: neither works out the headcanon that each is closer to the child who is like the spouse (§6, 30); they note traits and love them, nothing more. Placed after 29 so the reading order doesn't run ahead.
+- **EXTRA-29-2 Cumulative Incidence.** "This is so lovely!! I love it!!" Asked for one segment where Reggie sees something in Felix that's actually from Frances: "She thinks he's all Reggie but that can't be true!" Added as XIV (November 2036, Granny's fall, the hospital corridor that 30 mentions): Felix stops Reggie with Frances's hand flat on the knee, without looking; Reggie tells Frances on the phone that the reading is his but what Felix does with it is hers ("He's got your brake"). The 2040 sofa section is now XV.
+
 ### Hugh and Moira (EXTRA-26-2)
 
 See §9.

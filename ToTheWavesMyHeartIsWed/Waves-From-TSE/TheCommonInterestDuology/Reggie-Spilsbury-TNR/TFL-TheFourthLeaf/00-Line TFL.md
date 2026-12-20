@@ -23,22 +23,23 @@ In April 1963 Gamma, the old female the Martin has kept since before 1954, dies.
 
 ## Reading order
 
-1. 01b-TFL_Unblinded
-2. 02-TFL_Terms_of_Appointment
-3. 03-TFL_Collateral_History (Marguerite's POV)
-4. 04-TFL_Enclosures
-5. 05-TFL_In_Company (Alec's POV)
-6. 06-TFL_Resident
-7. 07-TFL_Freely_Pass (Pascual's POV)
-8. 08-TFL_In_Discussion
-9. 09-TFL_Personal_Communication
-10. 10-TFL_Signatories (Hester's POV)
-11. 11-TFL_Indeterminate (rotating POV)
-12. 12-TFL_Continuous_Service (Alec's POV)
+1. 01-TFL_Gross_Findings *(up to and including "He said something else to me on that step."; the rest is an alternate)*
+2. 01b-TFL_Unblinded
+3. 02-TFL_Terms_of_Appointment
+4. 03-TFL_Collateral_History *(Marguerite's POV)*
+5. 04-TFL_Enclosures
+6. 05-TFL_In_Company *(Alec's POV)*
+7. 06-TFL_Resident
+8. 07-TFL_Freely_Pass *(Pascual's POV)*
+9. 08-TFL_In_Discussion
+10. 09-TFL_Personal_Communication
+11. 10-TFL_Signatories *(Hester's POV)*
+12. 11-TFL_Indeterminate *(rotating POV)*
+13. 12-TFL_Continuous_Service *(Alec's POV)*
 
-**To check:** 01b diverges from 01 *Gross Findings* at half past midnight and replaces everything after. If 01b doesn't include the evening before that, the book should read 01 up to half past midnight, then 01b. If it does, 01 is an alternate.
+01b picks up straight after that line ("Diverges from TFL 01 at the line … Everything up to that point is as written"), and doesn't repeat the evening before it, so the book reads 01 up to the line and then 01b (checked 9 December 2026).
 
-**Not in the book (alternate), probably:** 01-TFL_Gross_Findings, the version where Pascual stops Reggie.
+**Not in the reading sequence:** the rest of 01 after that line, the version where Pascual stops Reggie. It goes in an "Alternates" section at the end of the book, taken from 01 by the build rather than kept as a separate file.
 
 ## Branches off this line
 

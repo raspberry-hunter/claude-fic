@@ -1,7 +1,7 @@
 ---
 title: ACR b line
 line: acr-b
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, b line
 branches_from: 01-ACR_Without_Prejudice
 branch_point: the last line of 01
 status: finished

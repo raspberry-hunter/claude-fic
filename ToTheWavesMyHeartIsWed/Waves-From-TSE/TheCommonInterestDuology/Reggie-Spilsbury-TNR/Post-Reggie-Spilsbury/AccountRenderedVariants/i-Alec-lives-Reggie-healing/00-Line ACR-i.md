@@ -1,7 +1,7 @@
 ---
 title: ACR i line
 line: acr-i
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, i line
 branches_from: 05b-ACR_Standing_Orders
 branch_point: after 05b (November 1970)
 status: open
@@ -25,19 +25,21 @@ Pascual married Dr Marguerite Sealy in 1962. In the spring of 1970 Alec wrote a 
 2. 07i-ACR_Balance_Struck
 3. 08i-ACR_Opening_Balance
 4. 09i-ACR_Third_Party
-5. 10i-ACR_Accord_and_Satisfaction (Desmond's POV)
+5. 10i-ACR_Accord_and_Satisfaction *(Desmond's POV)*
 6. 11i-ACR_Letters_of_Advice
 7. 12i-ACR_Clean_Bill
 8. 13i-ACR_Joint_and_Several
-9. 14i-ACR_Acceptance (Clement and Win's wedding)
+9. 14i-ACR_Acceptance *(Clement and Win's wedding)*
 10. 15i-ACR_Correspondent
 11. 16i-ACR_Per_Annum
 12. 17i-ACR_Passbook
-13. 18i-ACR_Account_Stated (Reggie and Alec's last talk, around 1983)
-14. 18ic-ACR_Two_Degrees (Alec and Callum)
-15. 18id-ACR_Address_Unchanged (Alec's death)
+13. 18i-ACR_Account_Stated *(Reggie and Alec's last talk, around 1983)*
+14. 18ic-ACR_Two_Degrees *(Alec and Callum)*
+15. 18id-ACR_Address_Unchanged *(Alec's death)*
 
-**Not in the sequence (alternate):** 18ib-ACR_Account_Stated_variant, a different final scene for 18i ("I'm warm": Callum). It goes in an "Alternates" section at the end of the book.
+**Not in the reading sequence:**
+
+- 18ib-ACR_Account_Stated_variant: *alternate*, of 18i's final scene ("I'm warm": Callum). Goes in an "Alternates" section at the end of the book.
 
 ## Branches off this line
 
