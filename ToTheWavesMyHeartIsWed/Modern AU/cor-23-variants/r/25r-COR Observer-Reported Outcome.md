@@ -16,13 +16,11 @@ kind: installment
 
 He woke at six, before the alarm, and remembered, and put his arm over his eyes.
 
-No time at all. He'd been right in the night and he was right now. He hadn't counted; nobody could have counted. But he'd lain on his back in the dark afterwards, once she was asleep, and gone over it, the way he'd go over a result he didn't like, and however he held it, it came out short. Five years. Five years, five weeks, a sofa, a rug, a train, a taxi, a tunnel, a paper bag and three points on a bridge, and at the end of all of it, very nearly nothing, in the dark, with a box of condoms that he'd had to fight.
+It had been quick. He hadn't counted; nobody could have counted. But he'd lain on his back in the dark afterwards, once she was asleep, and gone over it, the way he'd go over a result, and however he held it, it came out short. Five years, five weeks, a sofa, a rug, a train, a taxi, a tunnel, a paper bag and three points on a bridge, and at the end of all of it, in the dark, with a box of condoms he'd had to fight, not very long at all.
 
-He lay there with his arm over his eyes and was more embarrassed than he'd been in his life. He'd once had an expression of concern published about his own paper, and that hadn't been as bad.
+She'd said it was lovely. He'd asked her, and she'd said so, and Frances didn't say things she didn't mean. He'd known that about her for five years. He believed her. He lay there with his arm over his eyes and believed her, and was still, round the edges, a little embarrassed, the way you'd be embarrassed to have run for a train and caught it with your coat half off.
 
-He was also, at the same time and in the same body, so happy he could barely breathe.
-
-He didn't know what to do with the two of them together. They wouldn't net off. He lay there and had both, at full strength, and the ceiling looked back at him.
+Mostly he was so happy he could barely breathe. He lay there and had both, and the happy one was a great deal bigger, and the ceiling looked back at him.
 
 Beside him, Frances turned over.
 
@@ -30,7 +28,7 @@ Beside him, Frances turned over.
 
 "Stop what?"
 
-"You're doing the face. I can hear you doing it. It's the face you had last night. After."
+"You're doing the face. I can hear you doing it. It's the face you had last night, after, before you asked me."
 
 "I'm not doing a face. It's dark. You can't see whether I'm doing a face."
 
@@ -534,7 +532,7 @@ She couldn't help it. It was how she was made. She reached for his shirt, which 
 
 "No," he agreed. "It isn't. That's the point." He was propped on one elbow over her, looking down, in the lamplight, with his glasses still on. "We split everything. We've split everything since 2022. Money, nights, the taxi from Ely. I'd split the air in this room with you if there were a fair way to do it. I love it. It's the best thing we've got." He put his hand flat on her stomach, over the scar. "But tonight isn't half each. Last night you had nothing, and I had —"
 
-"I did not have *nothing*."
+"I did not have *nothing*. You asked me last night. I told you."
 
 "You had —"
 

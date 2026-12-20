@@ -518,7 +518,7 @@ He stopped, all of him, completely still, inside her, shaking.
 
 He didn't stop. He moved, and she moved with him, and it was clumsy and fast and the bed creaked and she didn't care. She had her arms round him and her heels on the backs of his legs, holding him, and his face was in her neck. It was so good, and so much, and so entirely him. She could feel him trembling all over with the effort of holding something back, and she could feel him losing.
 
-"Frances," he said, in a kind of despair. "I can't — I'm going to — I'm sorry, I can't —"
+"Frances," he said, in a kind of despair. "I can't — I'm going to — I can't —"
 
 "Then don't," said Frances. "Don't. It's all right. Come here."
 
@@ -530,43 +530,45 @@ She lay under him with her arms round him, holding on, and looked at the dark ce
 
 It was perhaps a minute before he lifted his head.
 
-"Oh, God," said Reggie.
+"Hello," said Frances.
 
 "Hello."
 
-"Oh, *God*. Frances. I'm so — that was —" He put his face back down in her neck. "That was no time at all."
+He didn't say anything else for a while. She could feel him thinking, all along the front of her, and she could feel him start to say something, twice, and stop. His breath went in for it and came out again with nothing on it. She waited. She'd learnt, these five weeks, that if she waited he got there.
 
-"It was longer than that."
+"Can I ask you something?" he said at last, very low.
 
-"It was not *meaningfully* longer than that."
+"Yes."
 
-"I wasn't counting."
+"I don't know how to ask it." He was quiet again. "I'm not going to apologise. I thought about apologising and I've decided against it, because I don't think I'm sorry, and I don't want to say it if I'm not. But it was —" He stopped. "It was very quick. And I'd like to know. Was it — did you —" He put his face down in her neck, as if it would be easier to say into her collarbone, and it seemed it was. "Was it all right? For you?"
 
-"Neither was I. I didn't need to." He groaned, into her collarbone. "Five years. Five years, and *that*. I've been thinking about this for — I'd planned — not *planned*, I hadn't *planned*, but I'd thought about it, I'd thought about it a great deal, and in none of the — it was never *that*. I'm so sorry."
+She lay there and felt something go through her that she couldn't have named. It was partly laughter. It was mostly something else. He'd asked. He'd asked about everything for five weeks except this, and now he'd done it, with his face hidden, in the dark, as if it were the hardest question he'd ever put to anybody. Perhaps it was.
 
-"You're not to be sorry."
+"Reggie." She took his face in both hands and lifted it, so that she could more or less see him. "Listen to me. I asked. You know what I'm like about asking, and I asked you, at ten past two in the morning, with one hand, and you said yes before I'd finished. And it was —" She stopped, because her voice had gone. "It was lovely. It was the loveliest thing. You were there. You must have noticed."
 
-"I *am* sorry."
+"I noticed some things," said Reggie. "I wasn't in a state to draw conclusions."
 
-"Reggie." She took his face in both hands, in the dark, and lifted it, so that she could more or less see him. "Listen to me. I asked. You know what I'm like about asking, and I asked you, at ten past two in the morning, with one hand, and you said yes, and it was —" She stopped, because her voice had gone. "It was lovely. It was the loveliest thing. There's nothing to be sorry for."
+"Then I'll draw them for you. It was lovely, and I'm very happy, and I'd do it again."
 
-He was quiet for a moment. She could feel him thinking, all along the front of her.
+"Truly?"
 
-"Tomorrow," he said.
+"I don't say things I don't mean."
+
+"No," he said. "You don't." She felt him take it in. She felt it go all the way through him, slowly, and then she felt him smile, against her palm, a great helpless smile that went on and on and that he obviously couldn't do anything about. "All right. All right. Good."
+
+He lay there for a bit, being pleased. Then she felt him gather himself up, all along the front of her, in the way she knew from meetings, when he'd decided something and was about to put it on the table.
+
+"Tomorrow, though," he said.
 
 "What about tomorrow?"
 
-"Tomorrow evening. After bedtime. I'm going to make it up to you." He said it with enormous seriousness, as if he were taking an oath in a court of law. "Properly. Slowly. As slowly as you like. I'm going to do it *properly*, Frances, I swear it, I'm going to —"
+"Tomorrow evening. After bedtime. It's your turn." He said it with enormous seriousness, as if he were taking an oath in a court of law. "I'd like to do something for you. Properly. Slowly. As slowly as you like. Just for you. I'm going to do it *properly*, Frances, I swear —"
 
-"It isn't something that needs making up."
-
-"I know, but —"
-
-"It isn't a *debt*, Reggie. You don't owe me anything. I'm not sitting here with a column marked *owed*. You don't have to keep score."
+"It isn't a turn," said Frances. "It isn't something that needs making up, Reggie. It isn't a *debt*. I'm not lying here with a column marked *owed*. You don't have to keep score."
 
 "I'm not keeping score."
 
-"You just said *make it up*."
+"You just said *your turn*."
 
 "That's a figure of speech."
 
@@ -596,4 +598,4 @@ She thought about it. She thought about it quite seriously, with his hand there,
 
 "Tomorrow."
 
-She went to sleep almost at once, with him still murmuring something into her hair about his own failings. She thought it might have been an apology, and she thought it might have been the first draft of a protocol, and she thought, sliding down into it, that with Reggie there probably wasn't much difference. She'd asked. That was what she was thinking about, at the end. She'd asked, and he'd said yes before she'd finished the sentence, and it had been the easiest thing she'd ever done.
+She went to sleep almost at once, with him still murmuring something into her hair. She thought it might have been the first draft of a protocol, and she thought it might have been a love letter, and she thought, sliding down into it, that with Reggie there probably wasn't much difference. She'd asked. That was what she was thinking about, at the end. She'd asked, and he'd said yes before she'd finished the sentence, and it had been the easiest thing she'd ever done.
