@@ -4,7 +4,7 @@ series: Waves, Part 2
 order: 18 (side piece, sequel to No Observations)
 status: claude-draft
 placement: October 1960 – December 1984; Wenlow College, in the Midlands, and Reggie's cottage at Wenlow; POV Reggie Tar
-summary: After No Observations. The correspondence with Jean, the headship, the old boys, and the news from Jean in 1984.
+summary: After No Observations. The correspondence with Jean, the science side and its new laboratories, Fairlie's headship, the old boys, and the news from Jean in 1984.
 characters:
   - Reggie
   - Jean
@@ -56,7 +56,7 @@ characters:
 
 So he writes at Christmas, and she answers in the summer, and that's how it goes on.
 
-It isn't a great correspondence. There are no fourteen-page letters. She writes about prawns and about the station, where she is the only woman who isn't a typist and has been made to feel it, until 1963, when the Director needs her drawings for something that matters and is made to feel it himself; and about the Clyde puffer that brings the coal, and her mother's hip. He writes about the Lower Fourth. He writes about the chapel roof, which goes from bad to worse, and about the sailing club, and about Pell, who goes to Bristol in 1962 instead of to Cambridge.
+It isn't a great correspondence. There are no fourteen-page letters. She writes about prawns and about the station, where she is the only woman who isn't a typist and has been made to feel it, until 1963, when the Director needs her drawings for something that matters and is made to feel it himself; and about the Clyde puffer that brings the coal, and her mother's hip. He writes about the Lower Fourth. He writes about the laboratories, which are going to be built, and the chapel roof, which isn't, and about the sailing club, and about Pell, who goes to Bristol in 1962 instead of to Cambridge.
 
 He'd wanted Cambridge for him very badly. He'd had it all worked out: the scholarship papers, which college, which man. It came as a nasty jolt to find the boy had worked something out as well.
 
@@ -74,181 +74,233 @@ Neither of them ever mentions the thing in the corridor. It isn't in any of the 
 
 ---
 
-*THE GOVERNING BODY OF WENLOW COLLEGE*
+Haddow is going to retire. He has been going to retire since before Reggie came; it's understood in the Common Room that he'll go at the end of the year after next, and it has been understood since 1951. Meanwhile he keeps the Sixth, and the good balance, and the key to the good balance on his watch-chain, and comes in at ten.
 
-*Minutes of a special meeting held at the Grand Hotel, Leicester, on Thursday 10th March 1966*
+Reggie does the rest. He does the timetable and the orders and the stores, and the Upper Fifth, and the Sixth's practicals on a Tuesday afternoon, while Haddow reads *The Times* in the prep room with the door open and puts in a word now and then, generally a good one. He's allowed the balance on Tuesdays and Fridays. He has to ask for the key.
 
-*Present: Sir Hubert Lacey (Chairman), the Rev. Canon F. G. Harte, Mr S. Dalby, Mr W. R. Ingram, Mr P. Mottram, Mrs E. Cowper, Dr. H. Ruddle, Mr J. Tebbutt, Alderman T. Ward*
+He minds that more than he'd have thought. He's past forty. He has run a laboratory of his own, and every Tuesday at two he knocks on the prep-room door, and Haddow takes out his watch-chain and unhooks the key, slowly, and holds it out, and says, "Mind the third weight." Reggie says he will. Nobody has told him what's the matter with the third weight, and he hasn't asked. By 1960 it seems to him to have become a matter of principle on both sides.
 
-*3. APPOINTMENT OF HEADMASTER IN SUCCESSION TO MR. A. L. PARGETER*
+It's Reggie who finds the Fund, in a paragraph at the foot of a page of the *Times Educational Supplement*. He fills in the forms himself, in the summer of 1959, and takes them into the prep room, and puts them down on top of *The Times*.
 
-*The Governors interviewed Mr. G. R. Fairlie, Dr. R. Tar and Mr. N. Ashworth-Hale.*
+"What's this?"
 
-*After discussion it was moved by Canon Harte, and seconded by Mr. Mottram, that Dr. Tar be appointed. The motion was carried by five votes to four.*
+"Money," says Reggie. "From industry. For laboratories."
 
-*Mrs. Cowper asked that her vote be recorded.*
+"We've got a laboratory."
 
----
+"We've got a coach house."
 
-He hadn't meant to stand.
+Haddow reads the forms right through, which takes some time, because he reads everything right through. Then he takes off his spectacles. "You've filled them in."
 
-Pargeter told him in October that he was going, in a voice of such enormous relief that Reggie congratulated him before he could stop himself. He'd been there nineteen years and the roof had beaten him. There was a field: Fairlie, of course, who was Second Master now and had the boys and half the staff in his pocket; and a man from Oundle with a double-barrelled name and a great deal of house spirit. Pargeter thought Reggie ought to go in for it.
+"Yes. They want your signature. You're the Senior Science Master."
 
-"Good God, no," said Reggie. "I'd be appalling at it. I can't do a dinner, I can't do the parents. I'd have to go to *Leicester*."
-
-"You'd be no worse than me at dinners. Nobody could be."
-
-"I'd have to stop teaching."
-
-"Not entirely. I don't."
-
-"You teach Divinity to the Upper Fifth on Thursday afternoons," Reggie said, "and you've told me yourself they're asleep."
-
-So that was that, he thought, until a wet afternoon in November when he went along the bottom passage of School House to find Gaskell about a timetable.
-
-There was a boy outside Gaskell's study. He was perhaps twelve. He was standing on the mat with his back to the wall, quite still, in the attitude in which they always stood, with his hands not knowing what to do. He looked round when he heard the door from the yard, and then he looked away again. It wasn't Reggie he was waiting for.
-
-Reggie stopped. He found that he was standing exactly where he'd stood eight years before, in his socks, in a different building, holding a notebook out to someone as if they might care to check it.
-
-He went and found Gaskell later, and sorted out the timetable, and didn't ask what the boy had done. That evening he wrote to Pargeter that he would stand after all.
-
----
-
-The interview's in a private dining room at the Grand Hotel, under a portrait of a horse. There are nine of them down one side of the table and a carafe of water, and Reggie is put on a chair by himself on the other side, like a defendant.
-
-They ask about the roof. He tells them it will cost nine thousand pounds, and that it will cost ten in a year, and how he arrived at both figures. They ask about the Sixth. They ask about Oxford and Cambridge; he tells them what he thinks of the entrance papers, and then what he thinks of the entrance papers in science, and Canon Harte laughs. They ask about games, and he says he's in favour.
-
-"Have you any views on discipline, Dr Tar?" says Sir Hubert. He's the Chairman, a big pink man in the hosiery trade whose grandfather built the place, and he asks it in the voice of a man who has asked it of every candidate since the war and been given the same answer.
-
-"Yes. I'd stop the beating."
-
-There's a short silence. Mr Tebbutt, who has the boot and shoe interest, puts down his pencil.
-
-"Stop it?"
-
-"Stop it altogether. The house tutors, the housemasters, the prefects. And the Head, which would be the easy part, since it would be me."
-
-"You're serious."
-
-"Very."
-
-"Well, but on what grounds? It's the custom in every school in the country. I was beaten at Wenlow myself." Sir Hubert looks round the table for agreement and gets some. "It never did me any harm."
-
-"I'm sure it didn't," says Reggie. "I had a boy beaten twice in 1958 for being good."
-
-"For being *good*?"
-
-"Mr Gaskell did it, and he's a fair man. The boy wouldn't tell him what he'd been doing, because a master had told him it mattered. That was me. It's on the record, if you'd like it." Reggie looks along the table. "It isn't the pain that's the difficulty. It's that they won't tell you anything while they think that's what's at the other end of it."
-
-"Boys never tell you anything," says Mrs Cowper. "That's boys."
-
-"They'll tell you if it's safe to. I've been at it since 1955. I've got the figures."
-
-"You've got *figures*?" says Mr Tebbutt.
-
-"Of course I have."
-
-He has, too; he's brought them. He doesn't get them out. He had them under his arm all the way from Wenlow in a buff folder, and he can see, now, the nine faces on the other side of the carafe, and they aren't the kind of faces that a buff folder is any use for. He leaves it on his knee.
-
-Mrs Cowper has a son at Wenlow, in Gaskell's. She has been watching him, he realises, for some minutes. "And if it were your own son, Dr Tar?" she says. "If he were behaving badly?"
-
-"I haven't got one. I've got two hundred and twelve," says Reggie. "I can only tell you what I'd do with those."
-
-They go out into the passage and wait under another horse, the three of them, while the Governors decide. Ashworth-Hale walks up and down. Fairlie lights a cigarette and offers Reggie one, and Reggie declines it, and Fairlie says, with real affection and not lowering his voice in the least, "You bloody *fool*, Tar. You've done it now."
-
----
-
-"You'll be awful at the dinners," says Fairlie the next week.
-
-He's taken it well. He's taken it much better, in fact, than Reggie would have done in his place. There was a bad evening, which Reggie heard about from the porter; and then Fairlie came into the laboratory on the Monday and sat on a bench and swung his feet.
-
-"Yes," says Reggie. "I wanted to ask you about that. Would you do them?"
-
-"Do what?"
-
-"The dinners. The Old Boys. The parents, the ones who want to be talked to about the First Fifteen. The prospectus. Speech Day, the parts of it that aren't the speech. Nobody could do them better than you, and I'll be dreadful, and they'll find me out in a week."
-
-Fairlie stops swinging his feet.
-
-"You're asking me to be your Second Master," he says. "To do the things you're no good at."
-
-"I'm asking if you'd stay on as it. You've got the right to say no. You've got the right to be extremely annoyed, actually, and I'd sooner you said so now than at a dinner."
-
-"I *am* extremely annoyed."
-
-"Yes."
-
-"I'd have been rather good, you know."
-
-"You'd have been very good," says Reggie. "That's not why I stood."
-
-"It's the beating, isn't it?"
-
-"Yes."
-
-Fairlie looks at him for a long time. He's going grey over the ears. The boys still call him Toby, and the favourites in his house still come up to the dining hall arm in arm with him, and there are boys at Wenlow, here and there, who'd give a year off their lives to have him look at them that way and are never going to be looked at.
-
-"Gaskell's not going to like it," he says at last.
-
-"I'm going to ask Gaskell first."
-
-"*Ask* him?" Fairlie gets down off the bench. "Christ. I'm going to enjoy this. All right. I'll do your bloody dinners."
-
----
-
-Gaskell has his study as it was, with the gunner's photographs and the window on the yard. He hears the whole thing out, standing up, with his back to the fire.
-
-"I thought that might be it," he says. "When they gave it you."
-
-"I'd rather do it with you than over you. I'd like to know what you think."
-
-"You know what I think. I've done it for twenty years. It's how it's done." He has his hands behind him. "It's quick. And it's finished with, and the boy knows where he is."
-
-"Does he?"
-
-Gaskell doesn't answer that. He looks out at the yard, where there are some boys kicking a tennis ball against the coal-hole door, and then he looks at the wall where the photographs are.
-
-"That boy," he says. "Pell."
-
-"Yes."
-
-"I've thought about him from time to time. I gave him six on a Tuesday, and he said *thank you, sir*." He turns round. "I don't like to be made a fool of, Headmaster. I'd sooner do the thing than not. But I'll not be made to do it wrong."
+"So I am," says Haddow. "They'll take three years to build anything, you know. I shan't be here."
 
 "No."
 
-"I'll want something in its place. I'm not having a free-for-all."
+"You'll want to be the one that builds it."
 
-"Tell me what you'd want," says Reggie, "and I'll get it for you."
+"Yes," says Reggie.
 
-Gaskell goes to the cupboard and takes the cane out. It's a plain thing, rather yellow, with a crook at one end, and he lays it on the desk in front of Reggie and looks at it with a sort of distaste, as if it had come in by itself on somebody's boots.
+Haddow looks at him over the top of the newspaper for a while, with no particular expression. Then he finds his pen, and signs where Reggie has put the crosses, and blots it, and goes back to the leader.
 
-"You'd better have this, then," he says. "I don't want it about."
-
-Reggie takes it back up to the Head's study, which is still mostly Pargeter's, and stands holding it. He hasn't the least idea what one does with a cane one has no intention of using. He can't burn it; it would look like a ceremony. In the end he props up the sash of the study window with it. That window hasn't stayed open by itself since 1868, and it turns out to be exactly the right length.
+"Mind," he says, "I shall come and look."
 
 ---
 
-*From the Headmaster to all members of staff*
+*THE GOVERNING BODY OF WENLOW COLLEGE*
 
-*12th September 1966*
+*Minutes of a meeting held at the Grand Hotel, Leicester, on Thursday 8th December 1960*
 
-*From the beginning of this term there will be no corporal punishment at Wenlow College, by any master or by any boy.*
+*Present: Sir Hubert Lacey (Chairman), the Rev. Canon F. G. Harte, Mr. S. Dalby, Mr. W. R. Ingram, Mr. P. Mottram, Mrs. E. Cowper, Dr. H. Ruddle, Mr. J. Tebbutt, Alderman T. Ward. In attendance: the Headmaster; Mr. H. J. Haddow; Dr. R. Tar*
 
-*Housemasters have agreed the arrangements that will take its place, and will explain them.*
+*5. SCIENCE BUILDINGS*
 
-*Any boy may come and see me at any time about anything. My door will be open between 4 and 6 o'clock every weekday. This is not a figure of speech. The door has been taken off.*
+*The Chairman reported that the Industrial Fund for the Advancement of Scientific Education in Schools had offered a grant of £15,000 towards the cost of new science laboratories, on condition that the College find the balance of £8,500 by 31st December 1961.*
 
-*R. Tar*
+*Dr. Tar explained the plans and answered questions. Mr. Tebbutt asked whether the College could not manage with the existing laboratory. Dr. Tar replied that the existing laboratory had been built for a coach and four, and was well suited to it.*
+
+*It was resolved to accept the grant, and that Dr. Tar be asked to take charge of the building and of the appeal, under the direction of Mr. Haddow. Mr. Haddow said that he had no objection.*
+
+*Mrs. Cowper asked that it be recorded that the Chapel roof is still leaking.*
 
 ---
 
-Three boys are taken away by Christmas. The fathers write to say why, and Reggie writes back to each of them, two lines, wishing the boys well. A father in Derby writes four pages, on the other hand, saying that he'd been at a school where he was beaten nearly every week for five years, and that he'd moved his son from it to Wenlow at the half-term for no other reason, and that he would like to shake Dr Tar by the hand. The letter's not well spelt. Reggie keeps it with the others.
+A man from the Fund had come to look at them in the spring, a retired chemist from Billingham in a bowler hat. Reggie showed him the coach house, with its one sink and its six gas taps, and the pipe that brought the gas across the yard, which Haddow had lagged in the winter of 1947 with his own scarf. Haddow, who had come down to see what the fuss was, explained about the scarf at some length. The man from Billingham looked at it for some time. Then he took his hat off, and Reggie, who had been watching him, went home and began on the drawings that night.
 
-The Old Wenlovians' dinner that November is sticky. Fairlie does it. He comes back on the late train and puts his head round the study door, which isn't there, and says, "Well, I'm not speaking to you," and goes to bed.
+The balance he raises himself. He finds, to his surprise and everybody else's, that he's quite good at money, so long as it's the money of the kind of men who like figures; and there turn out to be a good many of those in the Midlands, in hosiery and boots and engineering, men who left school at fourteen and have three works and will give five hundred pounds to anybody who can tell them precisely what it'll go on. He goes to Birmingham and Coventry and Nottingham with drawings and a bill of quantities in a leather case. He has the eight and a half thousand by October.
 
-For the first term it's very bad. There's a great deal of noise and a certain amount of window glass. A good many boys, it turns out, have been waiting all their lives to find out what happens next, and they have to find out for themselves, one at a time, that what happens next is that the Headmaster sends for them and asks them what's going on. Several of them try to answer *nothing, sir*.
+The laboratories begin to go up in the spring of 1962 on the far side of the yard, in yellow brick, with steel windows and benches of iroko and fume cupboards that draw. Haddow comes down most mornings to look at them, as he said he would, and stands in the mud in a British warm with his hands behind his back and says what he thinks of the iroko.
 
-"Then you'll have to try harder," says the Headmaster. "I've got all afternoon."
+---
+
+*THE WENLOVIAN*
+
+*Summer 1962*
+
+*SCHOOL NOTES*
+
+*Mr. H. J. Haddow retires at the end of this term, after thirty-six years in charge of the Science Side. He will be greatly missed in the Sixth, and in the prep room, and by readers of the leaders in* The Times*, which he has generally finished by ten.*
+
+*Dr. R. Tar succeeds him as Senior Science Master. We welcome Mr. C. J. Nye, B.A. (Cantab.), who joins the Science Department in September.*
+
+---
+
+On the last day of term Haddow takes the key off his watch-chain in the prep room, slowly, and holds it out.
+
+"Mind the third weight," he says.
+
+Reggie says he will.
+
+The laboratories are opened in May of 1963 by a Lord from the Fund who calls them a cathedral of science and is shown, at Reggie's suggestion, the Chapel bucket on the way out, for comparison. Haddow comes back for it, in a new scarf.
+
+It turns out that being in charge of the science means that he has no time left to teach any.
+
+He sorts that out in his first fortnight. He gives up the Upper Fifth, and the timetable, and the stores, and two-thirds of the committee; he keeps the Lower Fourth and the Sixth, and he keeps the coach house, which is to be pulled down, and isn't, because it's got a sink you can get a pike into. The rest he gives to other men. He's got three of them now. He has to find them, which is bad enough, and then he has to watch them teach, which is worse.
+
+---
+
+The first one he takes on is called Nye.
+
+He's twenty-two, with a First in physics from Cambridge, and he's very tall and very fair and very anxious to be liked. On his third morning Reggie goes and sits at the back of his lesson with the Upper Third.
+
+Nye writes on the board. He writes very well, in a large clear hand: the whole theory of the lever, from Archimedes on. He's put a great deal of work into it, and it's all correct. The Upper Third copy it down. Some of them copy down a joke he makes about Archimedes, word for word, in case it comes up. At ten to the hour Nye turns round, chalky to the elbow, and says, "Is that clear?"
+
+There's a silence. A boy by the window says, "No, sir."
+
+Nye looks at the board. He looks at the boy. He picks up the duster, and Reggie, from the back of the room, can see exactly what he's going to do, and says nothing, and lets him do it, all the way through to the bell.
+
+"I thought that went rather well," says Nye, in the prep room. "Apart from the end."
+
+"Did you? What did Morley think?"
+
+"Who's Morley?"
+
+"By the window. The one who said no. He's the only honest boy in the room, and you've written the lever out twice for him, and he still doesn't know which end to push." Reggie's at the sink, washing a beaker that somebody's put away dirty. "Name me three others."
+
+Nye can't. He goes rather pink.
+
+"Learn their names by Friday. All of them," says Reggie. "Then on Monday go in and give Morley a broom and a brick, and ask him to lift the brick with the broom, and don't tell him anything at all for ten minutes."
+
+"What do I do for ten minutes?"
+
+"Watch his hands."
+
+"And then?"
+
+"Then ask him why he put them where he did. He'll be wrong."
+
+"And then I put him right?"
+
+"Not yet. It doesn't matter that he's wrong, so long as he's wrong in his own words. Write down what he says. Write down what all of them say. You'll find there are only about six ways of being wrong about a lever, and once you've got them in a book they'll stop surprising you."
+
+Nye looks at him with dawning doubt. "Have you got a book like that, sir?"
+
+"Two volumes," says Reggie. "The Lower Fourth are very fertile. And you needn't call me sir."
+
+"How did you find out? About the ten minutes?"
+
+Reggie dries the beaker and holds it up to the light.
+
+"By doing exactly what you did this morning," he says, "for a term and a half. You've only done it for three days. You're well ahead."
+
+Nye is bad for a year. Then he isn't bad, and then he's quite good, and the Upper Third begin to call him Lofty and to bring him things in jam jars. One morning in 1965 Reggie hears him through the wall of the physics room, saying, perfectly cheerfully, "Well, that's wrong. How did you get there?" He goes into the prep room and does something unnecessary to the fume cupboard for a while.
+
+---
+
+*DEPARTMENT OF EDUCATION AND SCIENCE*
+
+*Report by H.M. Inspectors on Wenlow College, Leicestershire*
+
+*Inspected on 10th, 11th, 12th and 13th November 1964*
+
+*. . .*
+
+*SCIENCE*
+
+*The science of the school is in the charge of Dr. R. Tar, who came to Wenlow in 1955 and has had charge of it since 1962. He is assisted by three graduate masters, two of them in their first appointments, and by a laboratory technician. The new laboratories, opened in 1963 with the help of the Industrial Fund, are well planned and very well kept.*
+
+*The teaching of the junior forms is unusual and deserves notice. Boys are expected to propose explanations before any is given to them, and their errors are recorded and discussed with a seriousness which the Inspectors have not met elsewhere. Some visitors might find the lessons noisy. They are seldom idle. A boy of the Lower Fourth, asked by an Inspector what he was doing, replied that he was finding out why he was wrong, and appeared to regard this as a satisfactory occupation.*
+
+*The practical notebooks of all forms have at the head of each record a column for the "condition of observer". The Inspectors were invited by a boy of the Lower Fourth to supply their own, and were not able to give a satisfactory account of it.*
+
+*Results at Advanced level are good, and in chemistry very good.*
+
+*The Senior Science Master teaches nineteen periods a week, which is more than is usual for the head of a department of this size. He has declined to teach fewer.*
+
+---
+
+Pargeter goes in the summer of 1966. He's been there nineteen years, and the roof has beaten him.
+
+The Governors give it to Fairlie, as everybody knew they would. Fairlie has been Second Master since 1962. He has the boys and the Old Boys and most of the staff in his pocket, and he's very good at dinners. Several people ask Reggie whether he means to go in for it himself, and he tells them that he'd sooner be shot; and when it's announced he writes Fairlie a note of congratulation, and means every word of it.
+
+A week later he goes along the bottom passage of School House on a wet afternoon, to find Gaskell about a set of marks.
+
+There's a boy outside Gaskell's study. He's perhaps twelve. He's standing on the mat with his back to the wall, quite still, in the attitude in which they always stand, with his hands not knowing what to do. He looks round when he hears the door from the yard, and then he looks away again. It isn't Reggie he's waiting for.
+
+Reggie stops. He finds that he's standing just where he stood eight years before, in his socks, in a different building, holding a notebook out to someone as if they might care to check it.
+
+He goes and finds Gaskell later, and sorts out the marks, and doesn't ask what the boy had done.
+
+---
+
+"I want you for Second Master," says Fairlie.
+
+He's come over to the new laboratories on a Saturday morning and is sitting on a bench in the physics room, swinging his feet. He's going grey over the ears. The boys still call him Toby, and the favourites in his house still come up to the dining hall arm in arm with him, and there are boys at Wenlow, here and there, who'd give a year off their lives to have him look at them that way and are never going to be looked at.
+
+"Good God, no," says Reggie. "I'd be appalling at it."
+
+"Yes, I know. You'd be rude to the parents and you'd never come to anything and I'd have to do most of it myself. I'd like you to do it anyway."
+
+"Why?"
+
+"Because you're the only man in the Common Room who'd tell me when I'd made a fool of myself," says Fairlie. "They're all frightened of you. In a nice way."
+
+"No. Thank you. I'd have to stop teaching."
+
+"Not entirely."
+
+"Enough," says Reggie. "Ask Dowling. He wants it, and he'll be good at it, and he likes a dinner."
+
+Fairlie sighs. "All right. Is there anything you do want? Everybody wants something from a new Head. I've had letters. Ledbitter's written to me from Budleigh Salterton about the Latin verse prize."
+
+"Yes," says Reggie. "Stop the beating."
+
+Fairlie stops swinging his feet.
+
+Reggie tells him about the boy on the mat. He doesn't tell him about Pell; he doesn't need to. Fairlie was there, in the common room, with the crumpet. He gets down off the bench and goes to the window and looks out of it at the yard.
+
+"I can't," he says at last. "Not in my first year. The Governors would have me out by Christmas, and the Old Boys would hold the door for them. Half the housemasters would resign. Gaskell would resign."
+
+"Gaskell would come round."
+
+"Would he?" Fairlie turns round. "I'm not sure I'd blame him if he didn't. And I'm not sure I'm against it, Tar. I was beaten here. It's quick, and it's done with, and I've never been certain it did me any harm."
+
+"Nor have I," says Reggie. "I wasn't the boy I was thinking of."
+
+Fairlie looks at him for a long time.
+
+"The prefects," he says. "I'll give you the prefects. I never liked that: boys of seventeen. I'll stop the prefects this September and see who notices."
+
+"And the rest?"
+
+"When I can. Don't hold your breath." He picks his hat up off the bench. "And you'll do something for me."
+
+"What?"
+
+"Come to the Old Wenlovians' dinner. In a dinner jacket. And be civil to Sir Hubert."
+
+Reggie considers it, the way he'd consider a price.
+
+"Civil," he says.
+
+"Civil."
+
+"Once."
+
+"Once a year," says Fairlie. "I know you, Tar. I'm going to write it down."
+
+He goes to the dinner in November, and is civil to Sir Hubert for two hours and a quarter, and on the way out says something about the hosiery trade that Fairlie hears about for a week. The prefects have stopped beating in September. A number of Old Boys write to *The Wenlovian* about it. Nobody else seems to notice at all, which Fairlie says is the worst of it.
 
 ---
 
@@ -262,7 +314,7 @@ For the first term it's very bad. There's a great deal of noise and a certain am
 
 *I don't know if you'll want to write to him. I think you should. You needn't say much. He doesn't hold anything against you. I don't know if she did; I never asked her and she would not have told me.*
 
-*You've been Headmaster for more than a year and I have never congratulated you. Congratulations. God help them all. I think, actually, that they're lucky, and if you tell anybody I said so I shall deny it.*
+*Pell writes that you were seen at an Old Boys' dinner in a dinner jacket. I would have given a month's pay to see it. I would have given the prawns.*
 
 *Jean*
 
@@ -274,17 +326,27 @@ He doesn't know which promise she'd meant. He has a fair idea. He puts the lette
 
 ---
 
-The roof costs fourteen thousand in the end. He'd been wrong about the year.
+The roof costs fourteen thousand in the end.
 
-He raises it himself. He is no good at dinners, and he finds, to his surprise and Fairlie's, that he's quite good at money, so long as it's the money of the kind of men who like figures; and there turn out to be a good many of those in the Midlands, in hosiery and boots and engineering, men who left school at fourteen and have three works and will give five hundred pounds to anybody who can tell them precisely what it'll go on. He gets quite intense about it. He goes to London nine times in the Michaelmas term of 1968, and to Birmingham and Coventry and Nottingham, with drawings and a bill of quantities in a leather case. He takes the case to bed with him. In November he works out, on the back of an envelope in a train, that if he can get Sir Hubert's cousin to put in another thousand they'll be able to start in the Easter holidays; and he does.
+Fairlie asks him to raise it. He raised the laboratories; and the men in boots and hosiery, Fairlie says, don't want to be taken out to lunch by a Headmaster, they want to be shown a bill of quantities by a man who looks as though he'd count the change. Reggie says that this is the first sensible thing Fairlie has said since he got the job, and takes it on.
 
-He hands the door over to the prefects while he's away. It seems perfectly sensible. They're good boys, and they know who's who.
+He gets quite intense about it. He goes to London nine times in the Michaelmas term of 1968, and to all the old places, with drawings in the leather case. He takes the case to bed with him. In November he works out, on the back of an envelope in a train, that if he can get Sir Hubert's cousin to put in another thousand they'll be able to start in the Easter holidays; and he does.
 
-On the twenty-eighth of November a boy in the Lower Third called Martin Lacey, who's twelve, and is a cousin of the Chairman's at some remove, gets up an hour before the bell and walks out of School House in his overcoat with two pounds three shillings and his post office book, and takes the 6.40 bus into Market Harborough, and from there the train. Nobody misses him until breakfast. By lunchtime the police have been told. At half past one in the morning the Headmaster is fetched out of bed by a telephone call from the Transport Police at Crewe, where they have a small boy in a waiting room in an overcoat who won't say his name.
+He hands the Lower Third over to Nye while he's away. It seems perfectly sensible. Nye's good now, and the Lower Third like him. Reggie tells him to read the column first, before the result.
+
+On the twenty-eighth of November a boy in the Lower Third called Martin Lacey, who's twelve, and is a cousin of the Chairman's at some remove, gets up an hour before the bell and walks out of School House in his overcoat with two pounds three shillings and his post office book, and takes the 6.40 bus into Market Harborough, and from there the train. Nobody misses him until breakfast. By lunchtime the police have been told.
+
+At half past one in the morning there's a hammering on Reggie's door, and it's Fairlie, in a camel overcoat over his pyjamas.
+
+"Lacey. He's at Crewe," he says. "The Transport Police have got him in a waiting room. He won't give his name; they got it off the tape in his collar. I've said somebody's coming."
+
+"Yes. I'll get my coat. Who's going?"
+
+"You are," says Fairlie. "He's one of yours. He won't say a word to me. I'm the Headmaster, and I'm large, and I've never in my life been able to get a word out of that kind of boy. You can. God knows how."
 
 Reggie drives up. It takes him till four.
 
-Lacey's sitting on a bench under a poster about Llandudno with a cup of tea he hasn't drunk. He looks up when the door opens and then down again, and in that moment Reggie sees his face, and knows it. He's seen it on a mat outside Gaskell's study, and he's seen it in the Lower Fourth in 1955. He's seen it, God help him, every morning for a term. He's read *fine*, in that boy's hand, at the head of every page of every practical the Lower Third have done since September, and he thought that was what it meant.
+Lacey's sitting on a bench under a poster about Llandudno with a cup of tea he hasn't drunk. He looks up when the door opens and then down again, and in that moment Reggie sees his face, and knows it. He's seen it on a mat outside Gaskell's study, and he's seen it in the Lower Fourth in 1955. And he knows, before he's sat down, what's been written at the head of every practical that this boy has done since September, in the column, because it's what he'd have written himself. He hasn't read one of them.
 
 He sits down beside him on the bench. A constable thinks better of whatever he was going to say and goes out.
 
@@ -306,13 +368,17 @@ It comes out in the car, on the way back, in the dark, on the A51, with the heat
 
 "I wrote *fine*," says Lacey. "In the column."
 
-"I know you did."
+"I expect you did."
 
 "It's the rule, sir. You have to put something."
 
-They come through Leicester as it's getting light. Reggie stops the car outside a transport café, and buys him a bacon sandwich, and watches him eat it. He doesn't make any remark about it. Then he asks Lacey what he'd like to happen, and listens to the answer, all of it, which takes some time, and is not at all what Reggie would have done; and they do it Lacey's way.
+They come through Leicester as it's getting light. Reggie stops the car outside a transport café, and buys him a bacon sandwich, and watches him eat it. He doesn't make any remark about it. Then he asks Lacey what he'd like to happen, and listens to the answer, all of it, which takes some time, and is not at all what Reggie would have done.
 
-He goes back on the door that Monday. He stands there at a quarter to nine, in the cold, as the whole school goes past him into Chapel. It takes four minutes, two hundred and twelve faces. He does it every morning that he's at Wenlow from then on, until 1983. He gets so that he can do it while talking to the Bursar.
+He goes through the Lower Third's practical books that afternoon. Nye has read every one, as he was told. Under *Condition of observer*, in Lacey's round careful hand, it says *fine*, and *fine*, and *fine*, and Nye has initialled it each time, because it was. Reggie had never told him what the column was for. It hadn't occurred to him that it needed telling.
+
+He takes Lacey's way to Fairlie, all of it. Fairlie hears him out with his chin in his hands, and then says yes to every bit of it, which Reggie hadn't at all expected, and goes over to School House that night and sees to the dormitory himself.
+
+Reggie takes the Lower Third back on the Monday. He stands at the laboratory door at the beginning of every lesson, as he used to, and looks at every face as it comes past him, and he reads the column himself, first, before the result. He doesn't hand it on again until 1983.
 
 The appeal's done by March. They don't start the roof till the summer.
 
@@ -330,9 +396,47 @@ The appeal's done by March. They don't start the roof till the summer.
 
 *The Bucket saw service under four Headmasters. It received, by the estimate of the Science Department, some 2,300 gallons. It took no sides in the matter of the Prayer Book, and was the only member of the congregation of whom this can be said with confidence.*
 
-*At the Headmaster's suggestion it has been presented to the Science Department, where it will be used to illustrate the principle of the control.*
+*At the request of the Senior Science Master it has been presented to the new laboratories, where it will be used to illustrate the principle of the control.*
 
 *R.I.P.*
+
+---
+
+*From the Headmaster to all members of staff*
+
+*6th July 1970*
+
+*From the beginning of next term there will be no corporal punishment at Wenlow College.*
+
+*Housemasters have agreed the arrangements that will take its place, and will explain them. I am grateful to them.*
+
+*G. R. Fairlie*
+
+---
+
+Fairlie hasn't asked him about it. Reggie reads it on the Common Room board with everybody else, and goes and stands in the coach house for a while, by himself, among the pike jars.
+
+Gaskell retires that same week. On his last afternoon he comes over to the coach house with something under his arm in brown paper.
+
+"I'm told you keep a museum," he says.
+
+"A cupboard."
+
+"It'll do." He lays the parcel on the bench and doesn't unwrap it. He doesn't need to; it's the right shape. "The Head's stopped it. I dare say you know. I'll not say I'm sorry, and I'll not say I'm glad."
+
+"No."
+
+"I've thought about that boy from time to time. Pell."
+
+"Yes."
+
+Gaskell's looking at the parcel. "I gave him six on a Tuesday, and he said *thank you, sir*. I don't like to be made a fool of, Tar. I'd sooner do a thing than not. But I never liked to do it wrong."
+
+Reggie says nothing. Gaskell puts on his hat.
+
+"You'd better have that. I don't want it about, and I'll not have it in a cupboard at home with the wife looking at it."
+
+When he's gone Reggie unwraps it. It's a plain thing, rather yellow, with a crook at one end. He hasn't the least idea what one does with a cane one has no intention of using. He can't burn it; it would look like a ceremony. In the end he props up the sash of the coach-house window with it. That window hasn't stayed open by itself since 1868, and it turns out to be exactly the right length.
 
 ---
 
@@ -354,75 +458,59 @@ Carrick writes from a school in Coventry. It's a new comprehensive, with fourtee
 
 *My dear Carrick*, Reggie writes back. *Count. I count to fifteen in my head. If nothing has happened by fifteen, then I've asked the wrong question, and I ask a better one. Don't let them answer it for each other. You will be quite good at this, you know. You were always able to see a joke coming a long way off, and that's most of it.*
 
-Pell sends a tape, in 1971. It's in a flat cardboard box, and comes with no letter, only a label in that small upright hand: *Slimbridge, 6.10 a.m., February, fog*. He hasn't got anything to play it on. He has to borrow the Music School's machine, which is large and grey and older than Lacey, and he takes it into the laboratory after prep and shuts the door.
+Pell sends a tape, in 1971. It's in a flat cardboard box, and comes with no letter, only a label in that small upright hand: *Slimbridge, 6.10 a.m., February, fog*. He hasn't got anything to play it on. He has to borrow the Music School's machine, which is large and grey and older than Lacey, and he takes it into the coach house after prep and shuts the door.
 
 It's nothing much. There's a great flat hiss, and wind, and something a long way off, a goose or two. Then a croak, close, like a gate.
 
-He sits through the whole of it, all twenty-three minutes. He hasn't got Pell's ears, and he can't tell one grebe from another, and he finds he doesn't need to. He knows the length of the silences. He sits in the laboratory with his elbows on the bench and counts them, under his breath, until the other one answers.
+He sits through the whole of it, all twenty-three minutes. He hasn't got Pell's ears, and he can't tell one grebe from another, and he finds he doesn't need to. He knows the length of the silences. He sits in the coach house with his elbows on the bench and counts them, under his breath, until the other one answers.
 
 ---
 
-In February 1971 the Housemaster of School House comes up to the study with two boys of the Lower Sixth.
+In February 1971 he goes down to the Water on a Sunday evening to see about a mooring that's been dragging, and finds the boathouse door unlocked.
 
-He's a new man, Rennie, since Gaskell retired. He's a good one, young and earnest and tired, and he has a face that Reggie can read from the length of the passage: he has found something in the boathouse that he never expected to have to deal with, and wishes very much that it had happened in someone else's house.
+There are two keys to it. One is on his ring and the other is on a board in the Bursar's office, where anybody might borrow it. He stands in the doorway with his torch off and listens. There's somebody up in the sail loft. There are two somebodies; and after a moment he knows exactly what it is he's listening to, and stands at the foot of the ladder in the dark and thinks about it for perhaps half a minute.
 
-He asks that he might see the Headmaster alone first.
+Then he goes back out, and shuts the door, quite loudly, and opens it again, and calls up the ladder.
 
-He does. He says it all very fast, standing up, with his eyes on the carpet. Then he says that he supposes the boys will have to go, of course; only he'd like to put in a word for Kendrew, who's a scholarship candidate and whose father is ill.
+"Whoever's up there, I'm going to count to sixty," he says. "Then I'd like you to come down."
 
-"Did you see anything?" says Reggie.
+They come down at about forty-five. It's Ashby and Kendrew, of the Lower Sixth, both in School House, which has been Rennie's since Gaskell went, and both in the sailing club, which is how they'll have known about the board in the Bursar's office. Ashby comes first, white and furious. Kendrew comes after him with his jersey on inside out.
 
-"I — no. Not as such, Headmaster. They were in the loft. I heard them, and when I went up they were —" Rennie goes the colour of the carpet. "There wasn't any doubt."
+"Kendrew, go and stand on the jetty," says Reggie. "Ashby, you stay here."
 
-"Which of them is the elder?"
+He asks each of them the same thing, and the first thing he asks is not what they were doing. He asks whether the other one had made him do anything he didn't want to. He asks whether he'd been frightened. He asks it twice, in two different ways, and watches the answer by torchlight, because he can do that now, and has been doing it at the laboratory door every morning for thirteen years.
 
-"Ashby, I think. By a month or two."
+Ashby says no, and then *no*, *sir*, with a sort of contempt for the question that is the most convincing thing Reggie has heard all term. Kendrew is crying before Reggie's got to the end of the jetty. But he says no as well; and he says it to Reggie's face, with the Water going by underneath them, black.
 
-"Thank you, Rennie. Would you send in Ashby, please. And would you take Kendrew to your study and give him some tea, and not talk to him? I'll see him afterwards."
+Afterwards he has them both in together. They sit on an upturned dinghy, a foot apart, carefully not looking at each other. Ashby has his chin up. Kendrew has stopped crying and is breathing evenly through his nose.
 
-He sees them one at a time. He asks each of them the same thing, and the first thing he asks is not what they were doing. He asks whether the other one had made him do anything he didn't want to. He asks whether he'd been frightened. He asks it twice, in two different ways, and watches the answer, because he can do that now, and has been doing it at one door or another every morning for thirteen years.
+He tells them the law. He tells it to them plainly and without any moral attached, as he'd give anyone a fact they needed. He tells them how it stood until four years ago, and how it stands now, and that it won't apply to either of them for four years more, and what that means in a hotel, and a boathouse, and a court.
 
-Ashby is white and furious and says no, and then *no*, *sir*, with a sort of contempt for the question that is the most convincing thing Reggie has heard all week. Kendrew is crying before he's got the door shut. But he says no, as well; and he says it to Reggie's face.
-
-Afterwards he has them both in together. They stand side by side on the carpet, a foot apart, carefully not looking at each other. Ashby has his chin up. Kendrew has stopped crying and is breathing evenly through his nose.
-
-"Sit down," says Reggie.
-
-They sit.
-
-He tells them the law. He tells it to them plainly and without any moral attached, as he'd give anyone a fact they needed. He tells them how it stood until four years ago, and how it stands now, and that it won't apply to either of them for four years more, and what that means in a hotel, and a boathouse, and a court. He tells them that the police have never once been fetched to Wenlow for this sort of thing, and won't be by him.
-
-He tells them that nobody's going to be expelled.
+Then he tells them that he isn't going to say anything to Mr Rennie, or to the Headmaster, or to anybody.
 
 Kendrew lifts his head.
 
-"I'll want you both to be a good deal more careful," says Reggie. "Mr Rennie won't say anything. Nor will I. It's no business of anybody else's. That's all."
+"You're supposed to, though," says Ashby. He's been staring. "Aren't you, sir?"
 
-"Sir," says Ashby. He has been staring for some time. "What will — will we be moved?"
+"Yes."
 
-"Moved?"
+"Then why aren't you?"
 
-"Out of the house, sir. One of us."
-
-"No," says Reggie.
-
-Rennie, when he's told, takes it rather hard. He comes back to the study after Chapel to say so, and to say that he hopes the Headmaster won't think him narrow, but at the very least the two of them oughtn't to be left in the same house. Surely they ought to be separated. There'd be no stigma. He could put it about that it was a matter of numbers.
-
-"No," says Reggie again.
-
-"May I ask why not, Headmaster?"
-
-Reggie has got up to see him out. He's standing at the window with his hand on the cane, which is holding up the sash.
+Reggie puts the torch down on the dinghy between them, pointing at the floor.
 
 "I've seen it done," he says.
 
-Rennie waits for the rest of it. But that seems to be all, and the Headmaster has opened the study door, which has been put back on its hinges for the winter. So he says good night.
+Ashby waits for the rest of it. But that seems to be all.
+
+"I'll want you both to be a good deal more careful," says Reggie. "And not in my boathouse. I'm responsible for the boathouse." He gets up. "Kendrew, your jersey's on inside out. I'd see to that before you go past the Lodge."
+
+He takes the Bursar's key off the board on Monday morning and puts it on his own ring, and nobody asks him why. He knows quite well what Fairlie would have to do if he ever heard of it, and what he'd have to do about Reggie. He goes back up to the College that night and sits at his desk for a long time, and doesn't write any of it down, which he finds is the hardest part.
 
 ---
 
 In June 1973 the Lower Fourth want to go to the Marineland at Morecambe.
 
-It's all arranged by the time it reaches him. Fairlie's taking them, on the coach, with a packed lunch. They have the leaflet. They bring it up to the study, three of them, as a deputation, to have the letter to parents signed; and Reggie sits with the leaflet in his hands, under the window. *SEE THE MERMAIDS*, it says, *THE ONLY BREEDING PAIR IN BRITAIN*, and there's a photograph. It's a concrete pool with railings round it and an awning, blue and clean, with two dark shapes in it near the bottom.
+It's all arranged by the time it reaches him. Hesketh's taking them, the new biology man, on the coach, with a packed lunch. They have the leaflet. They bring it over to the coach house, three of them, as a deputation, to have the letter to parents countersigned by the Senior Science Master; and Reggie sits with the leaflet in his hands under the window with the cane in it. *SEE THE MERMAIDS*, it says, *THE ONLY BREEDING PAIR IN BRITAIN*, and there's a photograph. It's a concrete pool with railings round it and an awning, blue and clean, with two dark shapes in it near the bottom.
 
 "Will you come, sir?" says one of them.
 
@@ -430,7 +518,7 @@ It's all arranged by the time it reaches him. Fairlie's taking them, on the coac
 
 "Why won't you come?"
 
-He's a boy called Jowett, who has never in two years given anybody the answer they wanted on the first try. He's looking at the Headmaster with real curiosity. The Headmaster has a rule about telling him why.
+He's a boy called Jowett, who has never in two years given anybody the answer they wanted on the first try. He's looking at Dr Tar with real curiosity. Dr Tar has a rule about telling him why.
 
 "Because I wrote the paper that showed them how to keep them in a pool like that," Reggie says. "In pairs. Before that they used to die."
 
@@ -438,17 +526,17 @@ He's a boy called Jowett, who has never in two years given anybody the answer th
 
 "Yes," says Reggie. "It's the most useful thing I ever did." He signs the letter, and blots it, and gives it back. "Take a raincoat. It's Morecambe."
 
-They come back on Saturday night, sunburnt and sick on the coach. Jowett comes up to the study on Monday, between four and six, and stands on the carpet.
+They come back on Saturday night, sunburnt and sick on the coach. Jowett comes over to the coach house on Monday after tea and stands by the bench.
 
-"There were two of them," he says. "They just went round mostly. People kept banging on the glass. Mr Fairlie made some men stop it."
+"There were two of them," he says. "They just went round mostly. People kept banging on the glass. Mr Hesketh made some men stop it."
 
-"Good for Mr Fairlie."
+"Good for Mr Hesketh."
 
 "And then the big one stopped going round, and put its hand on the other one's face." Jowett shows him, with his own hand, on the side of his own face, over the ear. "Just like that. Just one of them. For ages. Is that good, sir? Does it mean something?"
 
-Reggie hasn't got an answer for him that he can give. He's quite sure of that. He looks at the boy's hand where it rests on the side of his own head, and the window's open behind him, and the Lower Third are at nets.
+Reggie hasn't got an answer for him that he can give. He's quite sure of that. He looks at the boy's hand where it rests on the side of his own head, and the window's propped open behind him, and the Lower Third are at nets.
 
-"I don't know," he says. "I've never seen it written down. What did you think it meant?"
+"I do not know," he says. "I've never seen it written down. What did you think it meant?"
 
 Jowett takes his hand away and considers.
 
@@ -464,9 +552,11 @@ He puts it on the mantelpiece with the others.
 
 ---
 
-He gives up the school in July 1983, the summer before he's sixty-five. He's been Headmaster seventeen years. There are two hundred and sixty boys at Wenlow, and a roof, and in the Sixth a few girls, whom he can't read in the least and has given up trying to; they've beaten the boys at chemistry for three years running and are horribly pleased about it. Fairlie had wanted a dinner. Reggie had said that he would sooner be shot, and in the end they compromised on a dinner at which he's not required to say anything; and then he gets up and says something anyway, for four minutes, and Fairlie, who's been dreading it, laughs so much that he has to go out.
+He gives up in July 1983, the summer before he's sixty-five. He's been at Wenlow twenty-eight years and in charge of its science for twenty-one. There are five men in the department now, and a woman, and in the Sixth a few girls, whom he can't read in the least and has given up trying to; they've beaten the boys at chemistry for three years running and are horribly pleased about it. Fairlie had wanted a dinner. Reggie had said that he would sooner be shot, and in the end they compromised on a dinner at which he's not required to say anything; and then he gets up and says something anyway, for four minutes, and Fairlie, who's been dreading it, laughs so much that he has to go out.
 
-On his last day he takes the Lower Fourth for heat, because he always has.
+On his last morning he gives Nye the key to the good balance. Nye takes it, and looks at it, and starts to say something, and Reggie tells him that the third weight from the left is a quarter of a milligram light and has been since 1937, and that Haddow knew, and that now he does.
+
+Then he takes the Lower Fourth for heat, in the coach house, because he always has.
 
 A small boy called Orgill — there's always an Orgill — tells him that heat is a kind of fluid.
 
@@ -474,7 +564,7 @@ A small boy called Orgill — there's always an Orgill — tells him that heat i
 
 ---
 
-He takes a cottage at the bottom of the village, within sound of the chapel bell. It has a long thin garden that goes down to a brook, and he finds out that he doesn't care about gardens. He's still an honorary something at the sailing club, and on Wednesdays from April to October he goes down to the Water on the bus and counts them out and counts them in. The new Head is very kind about it. He reads a great deal. He goes to Scotland in August of 1983 and stays a week with Jean at Millport, and goes out on the station's boat at four in the morning and comes back black to the elbows with Clyde mud and is so happy that she has to go into the next room.
+He takes a cottage at the bottom of the village, within sound of the chapel bell. It has a long thin garden that goes down to a brook, and he finds out that he doesn't care about gardens. He's still an honorary something at the sailing club, and on Wednesdays from April to October he goes down to the Water on the bus and counts them out and counts them in. Fairlie, who has two years still to go, is very kind about it. He reads a great deal. He goes to Scotland in August of 1983 and stays a week with Jean at Millport, and goes out on the station's boat at four in the morning and comes back black to the elbows with Clyde mud and is so happy that she has to go into the next room.
 
 At Christmas he gets thirty-one cards from Old Wenlovians and a tape from Pell, who's a senior man at Bristol now and has his name at the end of programmes, and Reggie has had to buy a television to see it. It's a tape of a nightingale, this time, in Kent. There's a note with it, the first one he's sent with a tape. *Thought you'd like to hear somebody else's*, it says. *They each have their own, you know. Like yours did. D.*
 
@@ -484,7 +574,7 @@ It's two sides. It's about the station and her mother's hip, which has been repl
 
 He knows her handwriting as well as he knows anybody's face. In 1961 there was one like this, he remembers. He hadn't asked then. He gets as far as *Dear Jean* on a fresh sheet, and then sits for a long time.
 
-He doesn't ask now. He writes to her about the garden, and the brook, and the new Head; and she doesn't answer that one. She has always answered.
+He doesn't ask now. He writes to her about the garden, and the brook, and Nye's Sixth; and she doesn't answer that one. She has always answered.
 
 ---
 
