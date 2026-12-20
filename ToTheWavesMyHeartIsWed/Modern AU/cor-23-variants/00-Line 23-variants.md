@@ -4,7 +4,7 @@ line: 23-variants
 book_title: Correspondence: the 23 variants
 branches_from: 22-COR Follow-Up (and 23g, 23h)
 branch_point: see each variant below
-status: b–i written; each is a short alternate
+status: b–i and r written; each is a short alternate
 ---
 
 # The 23 variants
@@ -90,6 +90,17 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 
 1. 23i-COR Unscheduled Visit
 2. EXTRA-23i-1 Observer Bias *(extra · side piece)*
+
+### r: branches inside 22: the neck rub never happens
+
+*What changes:* Too tired to get to bed, they keep falling asleep on each other; when they stop being tired, they start arranging it.
+
+*Previously:* By the end of 2025 Reggie and Frances have been bringing up Iris (born April 2023) for two and a half years: Reggie part-time, Frances back at work full-time, Bryony the nanny. They are not a couple. Everyone assumes they are, and on the board setter still corrects thirdline about his own household as if she were a stranger. In November Frances's trial goes wrong and Iris wakes at four every morning. In this version the neck rub at the end of 22 never happens: on the Thursday of the bad week they sit down on the sofa instead, to watch a canal boat for ten minutes.
+
+1. 23r-COR Positive Rechallenge
+2. 24r-COR Steady State
+3. 25r-COR Observer-Reported Outcome
+4. EXTRA-25r-1 Equivalence Margin *(extra · side piece)*
 
 Outtakes, at the end of the book (Line Map §5.9):
 
