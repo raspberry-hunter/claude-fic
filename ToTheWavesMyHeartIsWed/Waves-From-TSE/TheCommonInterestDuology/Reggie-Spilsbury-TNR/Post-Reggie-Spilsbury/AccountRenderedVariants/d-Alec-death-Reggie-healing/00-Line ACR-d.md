@@ -1,7 +1,7 @@
 ---
 title: ACR d line
 line: acr-d
-book_title: (to be decided; banking or legal term)
+book_title: Account Rendered, d line
 branches_from: 07b-ACR_Discharged
 branch_point: inside 07b, in the winter of 1971
 status: open
@@ -22,7 +22,7 @@ Pascual married Dr Marguerite Sealy in 1962. In 1970 Alec wrote a letter that wa
 ## Reading order
 
 1. 07d-ACR_Carried_Forward
-2. 08d-ACR_Per_Pro (Dacosta and Whitlock's POV)
+2. 08d-ACR_Per_Pro *(Dacosta and Whitlock's POV)*
 
 ## Branches off this line
 

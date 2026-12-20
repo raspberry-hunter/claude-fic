@@ -45,7 +45,7 @@ Spilsbury left in May 1954 saying he thought Reggie was right, and that he'd com
 22. 22-TCI_Paragraph_Five
 23. 23-TCI_The_Fourth_Case
 24. 24-TCI_The_Thirty-First
-25. 25-TCI_Revised (epilogue, May 1962)
+25. 25-TCI_Revised *(epilogue, May 1962)*
 
 ## Branches off this line
 

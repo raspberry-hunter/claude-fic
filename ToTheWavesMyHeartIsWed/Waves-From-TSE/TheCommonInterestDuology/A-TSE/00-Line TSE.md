@@ -34,3 +34,4 @@ Jean and Hester Bevan worked out that a merfolk hand to the face is a vow. John 
 ## Branches off this line
 
 - TCI, *The Common Interest*: continues after 09.
+- The Shore Establishment Trilogy: branches after 07, with its own 08–10, then *A Standing Arrangement* and *Not Fewer Than Two* (`TheShoreEstablishmentTrilogy/`).

@@ -1,0 +1,29 @@
+/* Stylesheet for the Modern AU EPUBs (tools/build_epubs.ps1). Kept simple for Kindle. */
+
+body { line-height: 1.4; }
+
+p { margin: 0 0 0.6em 0; text-indent: 0; }
+
+h1, h2, h3 { text-align: center; margin: 1.5em 0 0.8em 0; page-break-after: avoid; }
+
+/* Section numerals and board-thread headings inside an installment (## I., ## The Error Term > ...) */
+.sec { text-align: center; font-weight: bold; margin: 1.6em 0 0.9em 0; page-break-after: avoid; }
+.sec p { text-align: center; }
+.sec2 { font-weight: bold; margin: 1.2em 0 0.6em 0; page-break-after: avoid; }
+
+/* Scene breaks */
+hr { border: none; border-top: 1px solid #888; width: 30%; margin: 1.4em auto; }
+
+/* Extras: lighter title, a label and a skip link under it */
+section.extra > h1, section.extra > h2, section.extra > h3 { font-style: italic; font-weight: normal; }
+.extra-label { text-align: center; font-size: 0.85em; font-variant: small-caps; letter-spacing: 0.05em; margin: 0 0 0.3em 0; }
+.skip { text-align: center; font-size: 0.85em; margin: 0 0 1.5em 0; }
+
+/* Group headings (No Competing Interests, Arm B, Alec 2020-2044, Outtakes) and notes under them */
+section.group > h1 { margin-top: 3em; }
+.premise { font-style: italic; margin: 0 0 1em 0; }
+.previously { margin: 0 0 1em 0; }
+
+blockquote { margin: 0.6em 1.5em; }
+table { border-collapse: collapse; margin: 0.8em 0; }
+th, td { border: 1px solid #999; padding: 0.2em 0.4em; vertical-align: top; }
