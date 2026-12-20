@@ -5,6 +5,7 @@ book_title: No Competing Interests / Expression of Concern; Correspondence, Part
 branches_from: (none: this is the root)
 branch_point: (none)
 status: open
+last_written: EXTRA-29-2 Cumulative Incidence (17 December 2026)
 ---
 
 # Main line: No Competing Interests, Expression of Concern, Correspondence
@@ -57,10 +58,11 @@ Four books (C, 9 December 2026; Line Map §5.3). Word counts as of that date.
 22. 22-COR Follow-Up
 23. EXTRA-22-1 Field Trial *(extra · side piece; set between 22 §V and §VI, placed after 22)*
 24. 23-COR Confounding
-25. 24-COR Unblinding
-26. EXTRA-24-1 Cycle 1 *(extra · side piece)*
-27. EXTRA-24-2 Off-Label Use *(extra · side piece)*
-28. 25-COR Replication
+25. EXTRA-23-1 Best Supportive Care *(extra · side piece; set inside 23, between IV and V)*
+26. 24-COR Unblinding
+27. EXTRA-24-1 Cycle 1 *(extra · side piece)*
+28. EXTRA-24-2 Off-Label Use *(extra · side piece)*
+29. 25-COR Replication
 
 Outtakes, at the end of the book:
 
@@ -68,37 +70,38 @@ Outtakes, at the end of the book:
 
 ### Book 3: *Correspondence, Part 2* (26–29; 104k words)
 
-29. 26-COR Database Lock
-30. EXTRA-26-1 Extension Phase *(extra · side piece)*
-31. EXTRA-26-2 Query Resolution *(extra · side piece)*
-32. 27-COR Participant-Reported Outcome
-33. EXTRA-27-1 Selection Bias *(extra · side piece)*
-34. EXTRA-27-2 Counterfactual *(extra · side piece)*
-35. EXTRA-27-3 Learning Curve *(extra · side piece)*
-36. 28-COR Deferred Consent
-37. EXTRA-28-1 Equipoise *(extra · side piece; set inside 28 §VI, placed after 28)*
-38. EXTRA-28-2 Loss to Follow-Up *(extra · side piece)*
-39. EXTRA-28-3 Re-Consent *(extra · side piece)*
-40. 29-COR Open-Label Extension
-41. EXTRA-29-1 Play of Chance *(extra · side piece)*
+30. 26-COR Database Lock
+31. EXTRA-26-1 Extension Phase *(extra · side piece)*
+32. EXTRA-26-2 Query Resolution *(extra · side piece)*
+33. 27-COR Participant-Reported Outcome
+34. EXTRA-27-1 Selection Bias *(extra · side piece)*
+35. EXTRA-27-2 Counterfactual *(extra · side piece)*
+36. EXTRA-27-3 Learning Curve *(extra · side piece)*
+37. 28-COR Deferred Consent
+38. EXTRA-28-1 Equipoise *(extra · side piece; set inside 28 §VI, placed after 28)*
+39. EXTRA-28-2 Loss to Follow-Up *(extra · side piece)*
+40. EXTRA-28-3 Re-Consent *(extra · side piece)*
+41. 29-COR Open-Label Extension
+42. EXTRA-29-1 Play of Chance *(extra · side piece)*
+43. EXTRA-29-2 Cumulative Incidence *(extra · side piece; spans 2024–40, read after 29)*
 
 ### Book 4: *Correspondence, Part 3* (30–34, then Alec's years; 98k words)
 
-42. 30-COR N-of-1
-43. 31-COR Contamination
-44. 32-COR Crossover
-45. 33-COR Carryover
-46. 34-COR Matched Pair
+44. 30-COR N-of-1
+45. 31-COR Contamination
+46. 32-COR Crossover
+47. 33-COR Carryover
+48. 34-COR Matched Pair
 
 **Alec, 2020–2044** (the Alec pieces, collected as their own section after 34; Line Map §5.5)
 
-47. EXTRA-31-0 Screen Failure *(extra · side piece)*
-48. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
-49. EXTRA-31-1 Run-In *(extra · side piece)*
-50. EXTRA-31-2 Assent *(extra · side piece)*
-51. EXTRA-31-3 Maintenance *(extra · side piece)*
-52. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
-53. EXTRA-31-4 Debriefing *(extra · side piece)*
+49. EXTRA-31-0 Screen Failure *(extra · side piece)*
+50. EXTRA-31-0b Last Observation Carried Forward *(extra · continues "Screen Failure")*
+51. EXTRA-31-1 Run-In *(extra · side piece)*
+52. EXTRA-31-2 Assent *(extra · side piece)*
+53. EXTRA-31-3 Maintenance *(extra · side piece)*
+54. EXTRA-31-3b Interim Analysis *(extra · continues "Maintenance")*
+55. EXTRA-31-4 Debriefing *(extra · side piece)*
 
 Alternates, at the end of the book (Line Map §5.6):
 
