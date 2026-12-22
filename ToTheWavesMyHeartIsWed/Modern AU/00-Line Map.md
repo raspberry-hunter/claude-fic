@@ -38,7 +38,7 @@ graph LR
   COR -- "end of / inside 22" --> V["23 variants:<br/>b c d f g g2 h i r"]
   COR -- "inside 25" --> E["e line: 25e–32e<br/>Ned"]
   AC["Active Comparator<br/>01–08 (trunk)"] -- "at 09" --> ACA["arm A: 09A–21A"]
-  AC -- "at 09" --> ACB["arm B: 09B–13B"]
+  AC -- "at 09" --> ACB["arm B: 09B–14B"]
 ```
 
 Plain-text version, for anywhere the diagram doesn't render:
@@ -61,7 +61,7 @@ Modern AU
 └── Active Comparator (separate premise: Frances meets Alec first)
     ├── trunk 01–08
     ├── arm A 09A–21A
-    └── arm B 09B–13B
+    └── arm B 09B–14B
 ```
 
 **A note on series codes.** A lettered line keeps the series code of the series it descends from, so every k, l, m, n, o, p and q file is "-EOC", even 43m, which is set in the 2030s. That's fine for filenames, but the code can't be used as a book title. Each line needs its own book title (§5).
@@ -207,7 +207,7 @@ A new series (own code, numbered from 01) set after EXTRA-25l-1 in the l line. I
 
 01-IC Table 1
 
-### 2.14 Active Comparator (27)
+### 2.14 Active Comparator (28; 14B added 22 December 2026)
 
 A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hugh are a short, undramatic pair; the board runs with setter and thirdline. Forks into two arms at 09. Arm B (they make it work) was written first.
 
@@ -215,7 +215,7 @@ A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hu
 
 **Arm A, Frances leaves; Reggie and Frances; Alec and Callum (13):** 09A Protocol Violation · 10A Withdrawal of Consent · 11A Serious Adverse Event · 12A Partial Response · 13A Outcome Assessor · 14A Age-Matched Control · 15A Concordance · 16A Pooled Analysis · 17A Dose Reduction · 18A Multiple Membership · 19A Protocol Amendment · 20A Debriefing · 21A Site Transfer
 
-**Arm B, Frances and Alec make it work (6):** 09B Emergency Unblinding · 10B Long-Term Follow-Up · 11B Intention to Treat · EXTRA-11B-1-AC Inter-Rater Reliability · 12B Confirmatory Trial · 13B Preference Arm
+**Arm B, Frances and Alec make it work (7):** 09B Emergency Unblinding · 10B Long-Term Follow-Up · 11B Intention to Treat · EXTRA-11B-1-AC Inter-Rater Reliability · 12B Confirmatory Trial · 13B Preference Arm · 14B External Validity
 
 15A was inserted later and the old 15A (*Pooled Analysis*) renumbered to 16A, so if any notes say "15A Pooled Analysis", they mean 16A.
 
@@ -511,7 +511,7 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 - **Alternate (§5.6):** EXTRA-31-1b *Late Responder* in an Alternates section at the end of *Correspondence, Part 3*.
 - **Titles (§5.8):** the series title, with *Part N* where a series is split. Lines: the line letter and a few words (`line k: Regina`), recorded as `book_title` in each line file; the words are Claude's, from the line names, for C to change if she likes. *Correspondence: the 23 variants*; *Inception Cohort*.
 - **Outtakes (§5.9):** only the two `retired` files. Each goes in an Outtakes section at the end of its own book: x16 in *Correspondence, Part 1*, x23i-IV Dream (physical) in the 23 variants book.
-- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
+- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k; 79k with 14B); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
 - **e line:** the book opens with 25 up to "And there he was." (see the e line file).
 
 **Still to do:** check the extra labels, skip links and nested contents on C's Kindle. (The build script, `tools/build_epubs.ps1`, was written on 9 December 2026; first run built all 17 books, each under 130k words.)
