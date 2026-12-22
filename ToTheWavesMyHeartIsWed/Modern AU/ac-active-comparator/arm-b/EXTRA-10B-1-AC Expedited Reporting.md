@@ -349,6 +349,8 @@ She read him the rest of the complaints procedure, in case. Then she went back t
 
 *Aware: ______ (A. to complete.)*
 
+*Cross: yes. No time today. Carried forward.*
+
 ### Friday 29 April
 
 **Left**
@@ -380,6 +382,8 @@ She read him the rest of the complaints procedure, in case. Then she went back t
 *A. offered to fold the washing. Said no, I've got it.*
 
 *A. did the bill, from the landing, through the door. H. got hiccups. A. had to hold on to the banister.*
+
+*Cross: carried forward.*
 
 ---
 
@@ -551,17 +555,119 @@ Hal put his head down again. He seemed to find that satisfactory. In four minute
 
 ---
 
+She was picking bricks up off the rug when he said, "You told me that you were going to be cross."
+
+He was keeping his voice right down. She went on picking up bricks.
+
+"On Wednesday," said Alec. "You said you wouldn't have time later. I've been waiting for it. I thought it might be Friday."
+
+"You'd just come out of hospital."
+
+"Yesterday, then."
+
+"Yesterday you couldn't get off the sofa."
+
+"I still can't. I'm not going anywhere." He looked down at Hal. "And he won't get any of it. It's about the only thing to be said for this."
+
+She looked at the muslin. That was either the most sensible thing he'd ever said to her or the worst.
+
+"I can't shout at you," said Frances. "He's asleep."
+
+"You could whisper."
+
+It turned out that you could be extremely angry in a whisper. It came out of her like steam.
+
+"An egg *sandwich*," she hissed. "For five *hours*. You're a *doctor*. You moved seats on the train! It could have burst, Alec. It could have burst at Letchworth, and somebody I'd never met would have rung me up, and do you know what I'd have said? I'd have said there must be some mistake. I'd have said no, he'd have told me, he tells me things now."
+
+He'd shut his eyes. "Yes."
+
+"And I *asked* you. I did all of it. I said I was watching, out loud, like an idiot, over the pasta. I asked you straight out if there was something you weren't telling me. And you went off and had a look, and you came back and said *not that I know of*. And it was *true!* What am I meant to do with that? If you'd been lying I might have caught you."
+
+"I wasn't keeping it from you," whispered Alec. "I was keeping it from me. You happened to be standing there."
+
+"I'm *always* standing there!"
+
+Hal stirred. They both stopped dead. He smacked his lips, and got a better grip on his corner, and snored.
+
+"And do you know who knew?" said Frances, when it was safe. "*He* knew. Before I did. Again. He can't do up his own shoes. And you told him it was *all better*. You did it for me, upstairs, when you were telling me. You did the voice. I *know* that voice. I used to stop on the landing with the washing, when he was tiny, and listen to you doing it through the door, and think how lucky he was."
+
+She saw that one go in. She'd meant it to. It didn't make her feel nearly as much better as she'd expected.
+
+He didn't say that he was sorry. She was glad, because she was still holding a brick.
+
+"I did call you," he said, after a while.
+
+"I know you did."
+
+"I'd got away with it. He'd said *better*. He was perfectly happy. I could have finished the bill, and put him down, and come and told you that it had just that minute come on, and you'd never have known. And I called you. I'm not saying that it makes up for the rest. I'd like it to be in there somewhere, that's all."
+
+"It *is* in there. That's what's so *infuriating!*" Her whisper cracked down the middle. "I never get a clear run at you. In February I told you four things I was angry about, and by the time it got dark you were on the kitchen floor. So I've been saving it up. And I'd only just got you upright, and you went and had an *operation*. Every single time I want to be angry with you, you're ill. I'd like to be absolutely livid with you, just once, while you're standing up."
+
+There was a pause.
+
+"I could try and stand up," said Alec.
+
+"Don't you dare."
+
+"You'd have to take him for a minute."
+
+"And don't be *funny*. I haven't finished."
+
+"No," he said. "Go on."
+
+She went on. She told him about the doors of the ward, and what she'd worked out there, about four seconds too late to be any use. He'd known where he'd have to go. He could have said that. He could have said over the pasta, *I've got a pain, and I'm frightened of where they'll put me*, and she'd have known exactly what to do.
+
+"I didn't know I was frightened," said Alec. "I thought I was tired."
+
+"Then how's anybody supposed to *tell?*"
+
+It didn't come out like the rest of it. It wasn't a hiss at all. She stood there on the rug with the brick in her hand.
+
+"I mean it," said Frances. "I'm asking. We said I'd ask and you'd answer. That's all we've got. If I ask you, and you look, and you don't know it's there, then I don't know what I do."
+
+He didn't answer straight away. She could see that he hadn't got one ready.
+
+"The voice knew," he said slowly. "It knew before I did. You heard it, and I heard it, and neither of us could see what it was for, so we let it go. And I don't think we should have. If I come out with that, and I can't tell you why, that isn't nothing. That's—"
+
+"That's a signal."
+
+"Yes. And we oughtn't to wait for me to say what it is, because I'll say it's a sandwich."
+
+"We assume it's an appendix," said Frances.
+
+"Until it's proved otherwise."
+
+She went over it for holes. She couldn't help it.
+
+"It won't be any good if you just go quiet," she said.
+
+"No," said Alec. "It won't."
+
+They left that where it was. She put the brick down on the arm of the sofa, and found that her hand ached. She was still angry. She felt about underneath, and there was plenty there, old stuff, a long way down, that had nothing to do with sandwiches. But she'd said this piece of it. She'd said it to his face, and he'd sat there and had all of it, and he hadn't come apart. She hadn't known that he wouldn't. She thought she might have been waiting to find out.
+
+---
+
 She got the notebook. She stood at the arm of the sofa and wrote, on the right-hand page:
 
 *Sun 1 May, 16:20. Muslin. A. asked for it. I put it on.*
 
-She turned to the inside of the back cover, where the two columns were. She wrote *F. put the muslins in the loft and didn't say*. She held it down in front of him, with the pen, and he wrote opposite, with the hand that hadn't got Hal in it, *A. noticed and didn't say*. They both looked at it.
+*Exact voice, no known cause: assume appendix. Agreed, both.*
+
+*Cross: had out, in whispers. Some left.*
+
+He read it as she wrote it.
+
+"How much is some?" said Alec.
+
+"I'll let you know."
+
+She turned to the inside of the back cover, where the two columns were. She wrote *F. put the muslins in the loft and didn't say*. She held it out to him with the pen, and he wrote opposite, with the hand that hadn't got Hal in it, *A. noticed and didn't say*. They both looked at it.
 
 "We're going to need another page," said Alec.
 
 "I expect so."
 
-He'd got some colour back. Hal had begun to snore. Outside, the blossom was coming off the apple tree, a bit at a time, all over the washing that she hadn't got in.
+He'd got some colour back. Outside, the blossom was coming off the apple tree, a bit at a time, all over the washing that she hadn't got in.
 
 "You should sit down," he said. "You've been carrying people about since Wednesday."
 
@@ -571,7 +677,7 @@ He looked at her over the top of Hal's head.
 
 "That was the voice," he said.
 
-"It's *your* voice." She picked up the tea towel. "I've got the potatoes to do."
+"It's *your* voice. It doesn't count when I do it." She picked up the tea towel. "I've got the potatoes to do."
 
 He went on looking. She'd got as far as the door.
 

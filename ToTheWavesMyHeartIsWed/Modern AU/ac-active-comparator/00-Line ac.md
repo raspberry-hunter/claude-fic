@@ -25,7 +25,7 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 
 Two books (C, 9 December 2026; Line Map §5.10).
 
-### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 72k words)
+### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 73k words)
 
 **Trunk (01–08)**
 
