@@ -207,7 +207,7 @@ A new series (own code, numbered from 01) set after EXTRA-25l-1 in the l line. I
 
 01-IC Table 1
 
-### 2.14 Active Comparator (30; 14B, EXTRA-12B-1 and EXTRA-12B-2 added 22 December 2026)
+### 2.14 Active Comparator (31; 14B and EXTRA-12B-1 to 12B-3 added 22 December 2026)
 
 A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hugh are a short, undramatic pair; the board runs with setter and thirdline. Forks into two arms at 09. Arm B (they make it work) was written first.
 
@@ -215,7 +215,7 @@ A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hu
 
 **Arm A, Frances leaves; Reggie and Frances; Alec and Callum (13):** 09A Protocol Violation · 10A Withdrawal of Consent · 11A Serious Adverse Event · 12A Partial Response · 13A Outcome Assessor · 14A Age-Matched Control · 15A Concordance · 16A Pooled Analysis · 17A Dose Reduction · 18A Multiple Membership · 19A Protocol Amendment · 20A Debriefing · 21A Site Transfer
 
-**Arm B, Frances and Alec make it work (9):** 09B Emergency Unblinding · 10B Long-Term Follow-Up · 11B Intention to Treat · EXTRA-11B-1-AC Inter-Rater Reliability · 12B Confirmatory Trial · EXTRA-12B-1-AC Investigators' Meeting · EXTRA-12B-2-AC Adaptive Design (numbers and kinds provisional) · 13B Preference Arm · 14B External Validity
+**Arm B, Frances and Alec make it work (10):** 09B Emergency Unblinding · 10B Long-Term Follow-Up · 11B Intention to Treat · EXTRA-11B-1-AC Inter-Rater Reliability · 12B Confirmatory Trial · EXTRA-12B-1-AC Investigators' Meeting · EXTRA-12B-2-AC Adaptive Design · EXTRA-12B-3-AC Tipping Point (numbers and kinds provisional) · 13B Preference Arm · 14B External Validity
 
 15A was inserted later and the old 15A (*Pooled Analysis*) renumbered to 16A, so if any notes say "15A Pooled Analysis", they mean 16A.
 
@@ -341,15 +341,15 @@ The main line's file says it's the root, and its "Previously" is empty. The 23-v
 
 ### 3.2 EXTRAs: what kind each one is
 
-"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 39 EXTRAs are (32 at the move, plus EXTRA-17k-0, added 10 December 2026, EXTRA-23-1, added 16 December 2026, EXTRA-29-2, added 17 December 2026, EXTRA-15k-1-2 and EXTRA-25r-1, added 18 December 2026, and EXTRA-12B-1-AC and EXTRA-12B-2-AC, added 22 December 2026):
+"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 40 EXTRAs are (32 at the move, plus EXTRA-17k-0, added 10 December 2026, EXTRA-23-1, added 16 December 2026, EXTRA-29-2, added 17 December 2026, EXTRA-15k-1-2 and EXTRA-25r-1, added 18 December 2026, and EXTRA-12B-1-AC, EXTRA-12B-2-AC and EXTRA-12B-3-AC, added 22 December 2026):
 
 | kind | Meaning | Files |
 |---|---|---|
-| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 35 files: every EXTRA not listed below |
+| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 36 files: every EXTRA not listed below |
 | `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3), EXTRA-15k-1-2 (of EXTRA-15k-1) |
 | `alternate` | A second take on something that already exists. Not read in sequence. | EXTRA-31-1b Late Responder (of EXTRA-31-1 Run-In) |
 
-The side pieces by line: main (19, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); r (EXTRA-25r-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-0, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC, EXTRA-12B-1-AC, EXTRA-12B-2-AC).
+The side pieces by line: main (19, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); r (EXTRA-25r-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-0, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC, EXTRA-12B-1-AC, EXTRA-12B-2-AC, EXTRA-12B-3-AC).
 
 The other real alternates already have their own markers: the `x` files (retired or kept for comparison) and the 23 variants (their own folder).
 
@@ -511,7 +511,7 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 - **Alternate (§5.6):** EXTRA-31-1b *Late Responder* in an Alternates section at the end of *Correspondence, Part 3*.
 - **Titles (§5.8):** the series title, with *Part N* where a series is split. Lines: the line letter and a few words (`line k: Regina`), recorded as `book_title` in each line file; the words are Claude's, from the line names, for C to change if she likes. *Correspondence: the 23 variants*; *Inception Cohort*.
 - **Outtakes (§5.9):** only the two `retired` files. Each goes in an Outtakes section at the end of its own book: x16 in *Correspondence, Part 1*, x23i-IV Dream (physical) in the 23 variants book.
-- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k; 99k with 14B, EXTRA-12B-1 and EXTRA-12B-2); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
+- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k; 104k with 14B and EXTRA-12B-1 to 12B-3); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
 - **e line:** the book opens with 25 up to "And there he was." (see the e line file).
 
 **Still to do:** check the extra labels, skip links and nested contents on C's Kindle. (The build script, `tools/build_epubs.ps1`, was written on 9 December 2026; first run built all 17 books, each under 130k words.)
