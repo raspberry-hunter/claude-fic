@@ -5,7 +5,7 @@ arm: B
 continues: Adaptive Design (Reggie and Pascual)
 order: EXTRA-12B-3
 status: claude-draft
-placement: June – December 2029, after EXTRA-12B-2 Adaptive Design; the terrace in Leytonstone; the garden in Chesterton. POV Reggie Tar (I, IV), Frances Pennock (III), Tia (V, VII), Pascual Pobil (VI); a home–school book and a log (II, found documents). Number and kind provisional
+placement: June – December 2029, after EXTRA-12B-2 Adaptive Design; the terrace in Leytonstone; the garden in Chesterton. POV Reggie Tar (I, IV, VII), Frances Pennock (III), Tia (V, VIII), Pascual Pobil (VI); a home–school book and a log (II, found documents). Number and kind provisional
 summary: In a tipping-point analysis, you take a result you'd like to believe and see how bad things would have to be before it stopped being true. You make the missing data worse, and then worse than that, and you keep on until the conclusion falls over. It's a rude thing to do to a result. It's generally done by somebody who's going to have to rely on it.
 line: ac-b
 kind: side
@@ -59,7 +59,7 @@ She'd got her feet flat on the floor. She was looking straight at Reggie, and sh
 
 *She read the back of a bleach bottle to me on Sunday. P.P.*
 
-*6 Sept.* Hello from Year 2! Tia has settled in beautifully. She's so polite! Mr Adeyemi
+*6 Sept.* Hello from Year 2! Tia has settled in beautifully. She's so polite! Mr Amos
 
 *Give it a week. R.T.*
 
@@ -133,6 +133,10 @@ He'd turned round to look at her. She'd been thinking about it, on and off, sinc
 Reggie had his mouth slightly open.
 
 "She isn't telling you that it's false," said Frances. "She's finding out what it can stand."
+
+"There was a slide about this," said Reggie slowly. "On the course. Sinéad did it, it had a picture of a bridge. It's in Appendix D. I'd thought that it'd be the first *month*. I had the whole of the first month planned out. And she was so good that I thought we'd been let off."
+
+"I don't suppose she'd got anything to lose, in the first month," said Frances.
 
 "But it doesn't tip," he said. "There isn't one. She could burn the house down. I'd be *livid*. I'd be stood there on the pavement in my pyjamas, holding her *hand*."
 
@@ -390,7 +394,7 @@ She had eleven, off his plate. She counted them as she took them.
 
 It wasn't the end of it. He'd half thought it would be. He told Alec afterwards that he'd felt like a man who'd been through childbirth, and on the Sunday morning she'd cut the sleeves off his good shirt.
 
-But it was more spread out. It'd be two days, and then four. Reggie took the log down off the airing cupboard door. He'd plotted it first, of course. He didn't show anybody. He only said, one night, in the dark, that it wasn't a cliff, it was a *slope*. And the woman in Walthamstow had a dolls' house and a very quiet voice, and she'd told them that they looked tired.
+But it was more spread out. It'd be two days, and then four. Reggie took the log down off the airing cupboard door. He'd plotted it first, of course. He said, one night, in the dark, that it wasn't a cliff, it was a *slope*.
 
 You could mend it, that was the thing. He hadn't known. He'd rung up Pilar to tell her that *Abuela's* pan was dead, and Pilar had shouted at him for ten minutes. It was *iron*, she said. Was he an idiot? Did he think that nobody had ever left it in the rain before? *She* had, in 1994! You took salt to it, and half a potato. And then it was oil, very thin, and an hour in a hot oven, and you let it go cold. And then you did it again.
 
@@ -414,9 +418,91 @@ She didn't come every night. On the third she said that it was boring, and that 
 
 ## VII.
 
+Her name was Dr Sethi, and she'd read the form. She'd read both of them. The second one had a ring on it from Pascual's beer.
+
+She was about sixty, and small, with a very quiet voice. There was a dolls' house in the corner with all its furniture in a heap. She wasn't writing anything down, and Reggie was finding that hard.
+
+"I've brought a graph," he said.
+
+He'd thought that she'd be kind about it. But she took it over to the window, and put her glasses on, and looked at it properly, and that was when he began to trust her.
+
+"What happened the day before these?" said Dr Sethi. She'd got her finger on the peaks.
+
+"Something nice," said Pascual. "Every time."
+
+"Yes. It would be."
+
+"We've got a friend who thinks that she's testing us," said Reggie. "She's a statistician. She says that Tia's been given a result, and she's trying to find out how bad it'd have to get before it fell over."
+
+"That's rather good," said Dr Sethi. "I'd say she was half right."
+
+"She'll want to know which half."
+
+"The suitcase. Tia planned that. She couldn't stand waiting for it, so she went to fetch it." She gave him back the graph and sat down. "But I don't think it's what she's doing when she's screaming about peas. She isn't finding anything out then. She was three, and she'd got a baby to look after. She couldn't be frightened, because there wasn't anybody to be frightened *to*. She certainly couldn't be cross. So she put it all by for later. And now it's later. There are two grown men in the house, and somebody else is listening out for Kian. She can put him down for a minute, and there it all is, and it's still three years old." She thought about it. "You've got a girl of six who can read the back of a bleach bottle. Some days you've got one of three. They'll be wearing the same shoes."
+
+Neither of them said anything. Pascual had got his own tissues out. He'd brought a box.
+
+"So it's a good sign," said Reggie, when he could.
+
+"I expect that people keep telling you so."
+
+"They *do*."
+
+"It's true, I think. I've never found that it helped much with the lentils."
+
+"I shouted at her," said Pascual. It burst out of him. "About the pan. It's not in the form, it was after the form. I said that I couldn't look at her. Kian went under the table. I went out, and I banged the door."
+
+"And then what did you do?"
+
+"I sat on the compost."
+
+"And then?"
+
+"I came back in," said Pascual. "Of course I came back in."
+
+"I wouldn't recommend the shouting," said Dr Sethi. "And I'd mind about the table. I can see that you do. But I don't suppose she'd ever seen that last bit. As far as she knew, when somebody goes out of the door, it's the end of the book." She let him blow his nose. "What do you tell her, when she asks if she's going?"
+
+"That she isn't," said Reggie. "That she's staying. We say it all the time."
+
+"What does she say?"
+
+He could hear it. He could hear the exact pitch of it. "*You always say.*"
+
+"Then I'd give it a rest. I don't mean that you should stop meaning it. But she's had that sentence before, from some very nice people. I'd tell her about Thursday."
+
+"What about Thursday?"
+
+"What's going to happen on it. And on Friday, and the week after. She told you that it's just a day, and nobody says. So you say. Put it up somewhere that she can see it. It ought to be extremely dull. Put the bins on."
+
+It was so simple, and it was so *good*. He could see it. You could do it on a roller. You could have a magnet for each of them, and a little window that moved along, and if you used the back of the airing cupboard door—
+
+"I could make a—" said Reggie. He'd actually got the pen in his hand. He looked at Pascual.
+
+Pascual looked back at him, and waited. He'd slept, this week. He'd got one eyebrow up.
+
+"I could ask her if she'd like a calendar," said Reggie.
+
+Dr Sethi smiled for the first time.
+
+"You both look very tired," she said. "What do you do when it's too much?"
+
+There was a pause.
+
+"I've got a shed," said Pascual.
+
+"There's a cupboard," Reggie admitted.
+
+"I see," said Dr Sethi. "Do you ever go in the same one?"
+
+---
+
+## VIII.
+
 You had to have a suitcase to go to Zaragoza.
 
-It was for Christmas, and it was for nine days. It was on an aeroplane. Reggie had made a list for everybody, and he'd *asked*, and he'd let her cross out vests. Pilar was going to meet them. They were going to stay in a flat with a balcony, and there'd be about thirty people, and all of them would shout. Pascual said that she and Kian could be the ones who brought the egg.
+It was for Christmas, and it was for nine days. It was on the calendar. That was on the fridge, and it was only a paper one, from the shop, because she'd said that she didn't want one with a window. She'd done the writing. There were nine orange squares, and the one after them said *bins*.
+
+It was on an aeroplane. Reggie had made a list for everybody, and he'd *asked*, and he'd let her cross out vests. Pilar was going to meet them. They were going to stay in a flat with a balcony, and there'd be about thirty people, and all of them would shout. Pascual said that she and Kian could be the ones who brought the egg.
 
 Kian had done his packing. He'd got the digger, and one sock.
 

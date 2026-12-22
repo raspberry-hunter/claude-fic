@@ -511,7 +511,7 @@ The EPUBs are for C's own reading. A branch book does **not** include its parent
 - **Alternate (§5.6):** EXTRA-31-1b *Late Responder* in an Alternates section at the end of *Correspondence, Part 3*.
 - **Titles (§5.8):** the series title, with *Part N* where a series is split. Lines: the line letter and a few words (`line k: Regina`), recorded as `book_title` in each line file; the words are Claude's, from the line names, for C to change if she likes. *Correspondence: the 23 variants*; *Inception Cohort*.
 - **Outtakes (§5.9):** only the two `retired` files. Each goes in an Outtakes section at the end of its own book: x16 in *Correspondence, Part 1*, x23i-IV Dream (physical) in the 23 variants book.
-- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k; 104k with 14B and EXTRA-12B-1 to 12B-3); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
+- **Active Comparator (§5.10):** two books. *AC, Part 1 - Arm B* (trunk, then arm B, 67k; 105k with 14B and EXTRA-12B-1 to 12B-3); *AC - Arm A* (arm A only, 70k), which opens with the trunk summary in the AC line file.
 - **e line:** the book opens with 25 up to "And there he was." (see the e line file).
 
 **Still to do:** check the extra labels, skip links and nested contents on C's Kindle. (The build script, `tools/build_epubs.ps1`, was written on 9 December 2026; first run built all 17 books, each under 130k words.)
