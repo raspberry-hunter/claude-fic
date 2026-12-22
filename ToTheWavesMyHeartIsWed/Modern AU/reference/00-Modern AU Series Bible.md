@@ -353,6 +353,7 @@ Ages are as on the page; §11 lists the dates settled while compiling.
 | File | When | What |
 |---|---|---|
 | EXTRA-22-1 Field Trial | Sep 2025 | First camping trip ("Iris needs to go camping"); Reggie gains competence and likes it |
+| EXTRA-23-1 Best Supportive Care | Feb 2026 | Inside 23: flu, Frances then Reggie; Pascual's soup and shop soup; the night in the box room, which Reggie takes for a dream; Iris, vaccinated, stays well |
 | EXTRA-24-1 Cycle 1 | May 2026 | Camping, first month trying; presents (a stove, not a book) |
 | EXTRA-24-2 Off-Label Use | 2026 | The head-over-heels months; Iris POV: "always DOING KISSING" |
 | EXTRA-26-1 Extension Phase | May 2029 | Camping with Felix at two; the new four-person tent with a porch |
@@ -363,6 +364,7 @@ Ages are as on the page; §11 lists the dates settled while compiling.
 | EXTRA-28-1 Equipoise | Aug–Sep 2038 | Iris comes round to Reggie: by deciding she knows enough to act, not that he's good |
 | EXTRA-28-2 Loss to Follow-Up | 2033–40 | Hattie's POV on her parents' divorce |
 | EXTRA-29-1 Play of Chance | 2030–32 | Frances watches Cath fail to stop Owen, and sees herself |
+| EXTRA-29-2 Cumulative Incidence | 2024–40 | Reggie and Frances each see the other in the children, and watch the other do what they can't; Felix's leaning, and who he gets it from |
 | EXTRA-31-1 Run-In | 2032–33 | Alec meets Callum at the Barrier; the telling; meeting Rory |
 | EXTRA-31-2 Assent | 2033–34 | Alec and Rory; the storm; Rory says yes |
 | EXTRA-31-3 Maintenance | 2035–36 | Living together; the school fight; Alec's list in a drawer |

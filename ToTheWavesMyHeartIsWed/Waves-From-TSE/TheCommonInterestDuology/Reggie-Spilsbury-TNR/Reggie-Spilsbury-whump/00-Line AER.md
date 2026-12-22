@@ -23,17 +23,39 @@ Twelve days a year is very hard on Alec, though he won't say so, not even to him
 
 **Trunk**
 
-1. 01-AER_No_Application_Received (September 1964 – April 1972)
+1. 01-AER_No_Application_Received *(September 1964 – April 1972)*
 
-**Forks** (each opens with its own short "Previously" in the book)
+**Forks** (each is its own section of the book and opens with its own short "Previously")
 
-2. 01b-AER_Insufficient: forks from 01 in May 1967. Reggie writes the sentence.
-3. 01c-AER_Interests_in_Common: forks from 01 in September 1970. The London symposium.
-4. 01d-AER_Change_of_Address: forks from 01. Nothing is taken until Alec retires to the Bay at 65 (1975–80).
-5. 01e-AER_Accepted_with_Regret: forks from 01b on 16 June 1967, when Alec's letter arrives. Reggie resigns without asking.
-6. 01f-AER_Asked: forks from 01e in June 1967. Reggie asks first. No to the resignation, yes to a year's leave.
+### 01b: forks from 01 in May 1967
 
-All six are only in a past chat so far. Take exact filenames from the downloaded files.
+*What changes:* Reggie writes the sentence.
+
+1. 01b-AER_Insufficient
+
+### 01c: forks from 01 in September 1970
+
+*What changes:* The London symposium.
+
+1. 01c-AER_Interests_in_Common
+
+### 01d: forks from 01
+
+*What changes:* Nothing is taken until Alec retires to the Bay at 65 (1975–80).
+
+1. 01d-AER_Change_of_Address
+
+### 01e: forks from 01b on 16 June 1967, when Alec's letter arrives
+
+*What changes:* Reggie resigns without asking.
+
+1. 01e-AER_Accepted_with_Regret
+
+### 01f: forks from 01e in June 1967
+
+*What changes:* Reggie asks first. No to the resignation, yes to a year's leave.
+
+1. 01f-AER_Asked
 
 ## Branches off this line
 
