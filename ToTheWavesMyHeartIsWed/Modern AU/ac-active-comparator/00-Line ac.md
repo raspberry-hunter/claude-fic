@@ -4,7 +4,7 @@ line: ac
 book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
-status: open (last written: 21A, EXTRA-12B-3-AC)
+status: open (last written: 21A, EXTRA-12B-4-AC)
 ---
 
 # Active Comparator
@@ -25,7 +25,7 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 
 Two books (C, 9 December 2026; Line Map §5.10).
 
-### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 105k words)
+### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 111k words)
 
 **Trunk (01–08)**
 
@@ -48,10 +48,11 @@ Two books (C, 9 December 2026; Line Map §5.10).
 6. EXTRA-12B-1-AC Investigators' Meeting *(number and kind provisional: C may want it as a main installment, or as the start of a Reggie/Pascual line)*
 7. EXTRA-12B-2-AC Adaptive Design *(Reggie and Pascual adopt; number and kind provisional)*
 8. EXTRA-12B-3-AC Tipping Point *(Tia and Kian, once it starts to feel safe; number and kind provisional)*
-9. 13B-AC Preference Arm
-10. 14B-AC External Validity
+9. EXTRA-12B-4-AC Personal Communication *(Alec and Reggie's emails, July 2026 to March 2030, alongside the three before it; number and kind provisional)*
+10. 13B-AC Preference Arm
+11. 14B-AC External Validity
 
-The Reggie and Pascual pieces (EXTRA-11B-1, 12B-1, 12B-2, 12B-3, and a planned found-documents piece) may be collected as a section of their own, as with the Alec pieces in the main line (Line Map §5.5). Claude proposed it on 22 December 2026 and C liked the plan it was part of; not built yet.
+The Reggie and Pascual pieces (EXTRA-11B-1, and 12B-1 to 12B-4) may be collected as a section of their own, as with the Alec pieces in the main line (Line Map §5.5). Claude proposed it on 22 December 2026 and C liked the plan it was part of; not built yet.
 
 ### Book 2: *AC - Arm A* (70k words; doesn't include the trunk)
 
