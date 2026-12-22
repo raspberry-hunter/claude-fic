@@ -857,7 +857,7 @@ every single time. every time she posts I think I'm ready
 
 Is your son all right?
 
-I ask because the last I heard of him he was the most cheerful person on this board, and he isn't on it. It's hard, finding out it isn't like that for everybody. I found out at university. I'd have been about nineteen. I went round being furious for a month, and I rang my mother up and thanked her, and she thought I was ill.
+I ask because he's always been the most cheerful person on this board, and he isn't on it. It's hard, finding out it isn't like that for everybody. I found out at university. I'd have been about nineteen. I went round being furious for a month, and I rang my mother up and thanked her, and she thought I was ill.
 
 **setter** · 21 Feb 2037, 21:58
 

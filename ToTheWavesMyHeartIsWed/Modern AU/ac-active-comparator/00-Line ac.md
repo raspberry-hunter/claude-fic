@@ -4,7 +4,7 @@ line: ac
 book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
-status: open (last written: 21A, 14B)
+status: open (last written: 21A, EXTRA-12B-1-AC)
 ---
 
 # Active Comparator
@@ -25,7 +25,7 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 
 Two books (C, 9 December 2026; Line Map §5.10).
 
-### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 79k words)
+### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 90k words)
 
 **Trunk (01–08)**
 
@@ -45,8 +45,9 @@ Two books (C, 9 December 2026; Line Map §5.10).
 3. 11B-AC Intention to Treat
 4. EXTRA-11B-1-AC Inter-Rater Reliability *(extra · side piece)*
 5. 12B-AC Confirmatory Trial
-6. 13B-AC Preference Arm
-7. 14B-AC External Validity
+6. EXTRA-12B-1-AC Investigators' Meeting *(number and kind provisional: C may want it as a main installment, or as the start of a Reggie/Pascual line)*
+7. 13B-AC Preference Arm
+8. 14B-AC External Validity
 
 ### Book 2: *AC - Arm A* (70k words; doesn't include the trunk)
 
