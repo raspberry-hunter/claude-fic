@@ -144,7 +144,7 @@ He put one down on Pascual's desk. Pascual didn't drink coffee after nine, and e
 
 "Coffee."
 
-"I can see it's coffee." Pascual looked at the coffee and then at Reggie. Reggie was standing by his desk with the other tray in his hands and a face on him like a summer's day in a picture book, and something else besides, something underneath, that Pascual couldn't place at first. Then he could. It was embarrassment. It was the face of a man who'd been embarrassed so deeply, so recently, that it had gone all the way through and come out the other side as joy. "What's happened? Is it good? Is it Iris? Have you eaten?"
+"I can see it's coffee." Pascual looked at the coffee and then at Reggie. Reggie was standing by his desk with the other tray in his hands and a face on him like a summer's day in a picture book, and something else besides, something underneath, that Pascual couldn't place at first. Then he could. It was embarrassment. There wasn't a great deal of it. It was sitting on top of the joy, a little to one side, like a hat. "What's happened? Is it good? Is it Iris? Have you eaten?"
 
 "Nothing's happened. It's fine. Yes. Yes, I've eaten."
 

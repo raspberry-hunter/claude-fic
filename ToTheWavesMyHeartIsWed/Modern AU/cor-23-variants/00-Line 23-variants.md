@@ -101,6 +101,7 @@ See each variant below. The shared background: By the end of 2025 Reggie and Fra
 2. 24r-COR Steady State
 3. 25r-COR Observer-Reported Outcome
 4. EXTRA-25r-1 Equivalence Margin *(extra · side piece)*
+5. 26r-COR Treatment Interruption
 
 Outtakes, at the end of the book (Line Map §5.9):
 
