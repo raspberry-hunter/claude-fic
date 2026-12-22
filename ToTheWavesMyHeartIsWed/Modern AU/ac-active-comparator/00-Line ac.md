@@ -4,7 +4,7 @@ line: ac
 book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
-status: open (last written: 21A, EXTRA-12B-1-AC)
+status: open (last written: 21A, EXTRA-12B-2-AC)
 ---
 
 # Active Comparator
@@ -25,7 +25,7 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 
 Two books (C, 9 December 2026; Line Map §5.10).
 
-### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 90k words)
+### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 99k words)
 
 **Trunk (01–08)**
 
@@ -46,8 +46,11 @@ Two books (C, 9 December 2026; Line Map §5.10).
 4. EXTRA-11B-1-AC Inter-Rater Reliability *(extra · side piece)*
 5. 12B-AC Confirmatory Trial
 6. EXTRA-12B-1-AC Investigators' Meeting *(number and kind provisional: C may want it as a main installment, or as the start of a Reggie/Pascual line)*
-7. 13B-AC Preference Arm
-8. 14B-AC External Validity
+7. EXTRA-12B-2-AC Adaptive Design *(Reggie and Pascual adopt; number and kind provisional)*
+8. 13B-AC Preference Arm
+9. 14B-AC External Validity
+
+The Reggie and Pascual pieces (EXTRA-11B-1, 12B-1, 12B-2, and a planned found-documents piece) may be collected as a section of their own, as with the Alec pieces in the main line (Line Map §5.5). Claude proposed it on 22 December 2026 and C liked the plan it was part of; not built yet.
 
 ### Book 2: *AC - Arm A* (70k words; doesn't include the trunk)
 
