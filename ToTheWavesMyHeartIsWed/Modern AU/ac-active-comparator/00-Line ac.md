@@ -4,7 +4,7 @@ line: ac
 book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
-status: open (last written: 21A, EXTRA-14B-1-AC)
+status: open (last written: 21A, EXTRA-14B-1-AC; EXTRA-13A-1-AC and EXTRA-10B-1-AC, 21 December 2026)
 ---
 
 # Active Comparator
@@ -25,7 +25,7 @@ None for the trunk: it opens in early 2015, with Frances on Alec's trial data mo
 
 Two books (C, 9 December 2026; Line Map §5.10).
 
-### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 119k words)
+### Book 1: *AC, Part 1 - Arm B* (trunk, then arm B; 125k words)
 
 **Trunk (01–08)**
 
@@ -42,20 +42,21 @@ Two books (C, 9 December 2026; Line Map §5.10).
 
 1. 09B-AC Emergency Unblinding
 2. 10B-AC Long-Term Follow-Up
-3. 11B-AC Intention to Treat
-4. EXTRA-11B-1-AC Inter-Rater Reliability *(extra · side piece)*
-5. 12B-AC Confirmatory Trial
-6. EXTRA-12B-1-AC Investigators' Meeting *(number and kind provisional: C may want it as a main installment, or as the start of a Reggie/Pascual line)*
-7. EXTRA-12B-2-AC Adaptive Design *(Reggie and Pascual adopt; number and kind provisional)*
-8. EXTRA-12B-3-AC Tipping Point *(Tia and Kian, once it starts to feel safe; number and kind provisional)*
-9. EXTRA-12B-4-AC Personal Communication *(Alec and Reggie's emails, July 2026 to March 2030, alongside the three before it; number and kind provisional)*
-10. 13B-AC Preference Arm
-11. 14B-AC External Validity
-12. EXTRA-14B-1-AC File Drawer *(Tia at fifteen; number and kind provisional)*
+3. EXTRA-10B-1-AC Expedited Reporting *(extra · side piece)*
+4. 11B-AC Intention to Treat
+5. EXTRA-11B-1-AC Inter-Rater Reliability *(extra · side piece)*
+6. 12B-AC Confirmatory Trial
+7. EXTRA-12B-1-AC Investigators' Meeting *(number and kind provisional: C may want it as a main installment, or as the start of a Reggie/Pascual line)*
+8. EXTRA-12B-2-AC Adaptive Design *(Reggie and Pascual adopt; number and kind provisional)*
+9. EXTRA-12B-3-AC Tipping Point *(Tia and Kian, once it starts to feel safe; number and kind provisional)*
+10. EXTRA-12B-4-AC Personal Communication *(Alec and Reggie's emails, July 2026 to March 2030, alongside the three before it; number and kind provisional)*
+11. 13B-AC Preference Arm
+12. 14B-AC External Validity
+13. EXTRA-14B-1-AC File Drawer *(Tia at fifteen; number and kind provisional)*
 
 The Reggie and Pascual pieces (EXTRA-11B-1, 12B-1 to 12B-4, and 14B-1) may be collected as a section of their own, as with the Alec pieces in the main line (Line Map §5.5). Claude proposed it on 22 December 2026 and C liked the plan it was part of; not built yet.
 
-### Book 2: *AC - Arm A* (70k words; doesn't include the trunk)
+### Book 2: *AC - Arm A* (75k words; doesn't include the trunk)
 
 **Arm A: Frances leaves**
 
@@ -66,14 +67,15 @@ The Reggie and Pascual pieces (EXTRA-11B-1, 12B-1 to 12B-4, and 14B-1) may be co
 3. 11A-AC Serious Adverse Event
 4. 12A-AC Partial Response
 5. 13A-AC Outcome Assessor
-6. 14A-AC Age-Matched Control
-7. 15A-AC Concordance
-8. 16A-AC Pooled Analysis
-9. 17A-AC Dose Reduction
-10. 18A-AC Multiple Membership
-11. 19A-AC Protocol Amendment
-12. 20A-AC Debriefing
-13. 21A-AC Site Transfer
+6. EXTRA-13A-1-AC Causality Assessment *(extra · side piece)*
+7. 14A-AC Age-Matched Control
+8. 15A-AC Concordance
+9. 16A-AC Pooled Analysis
+10. 17A-AC Dose Reduction
+11. 18A-AC Multiple Membership
+12. 19A-AC Protocol Amendment
+13. 20A-AC Debriefing
+14. 21A-AC Site Transfer
 
 ## Branches off this line
 
