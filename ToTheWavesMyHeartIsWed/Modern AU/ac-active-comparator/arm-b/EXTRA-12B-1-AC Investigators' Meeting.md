@@ -346,13 +346,31 @@ He'd like to meet you very much. He says that you're the only person besides me 
 
 ---
 
-Reggie read it down to *Spilsbury*, and it took about four seconds.
+Reggie read it as far as the fourth line.
+
+"Hold on," he said. "Hold *on*. She's married to *SPILSBURY*?"
+
+"Who's Spilsbury?" said Pascual, from the sofa.
+
+"*A. Spilsbury!* Spilsbury et al.! It's the registry, it's the best paper in the whole field, I've made about six years of students read it—" He'd stood up. He'd got the laptop in his arms like a baby. "Pasc, I took it to *bits*. On the board! I said that Table 3 was going to mislead people for twenty years. And she came along and said *thirdline's right*, and took it to bits some more, and she was *married* to him! She was probably in the same *house*!"
+
+"And now he's coming to the wedding," said Pascual, with enormous pleasure.
+
+"He's coming to the *wedding*!"
+
+"Is he angry?"
+
+"I don't know! I haven't read the rest!"
+
+"So read the rest."
+
+Reggie sat down and read the rest. *You'll be a few seconds ahead of me by now*, said setter, who thought well of him. He was about four seconds behind.
 
 He didn't do it on purpose. It simply went, one piece after another, like a rack of bicycles. *It's about our son. It isn't dangerous.* Twenty months. A small boy with his hand on a cheek, saying *Daddy's very happy*. *She went quiet against him, and that's all I'm going to say about that.* He'd had the lot. He'd had it for years, laid out in front of him in order, with dates. He'd told her a hundred times that he didn't know what it was and didn't need to, and been rather pleased with himself for it.
 
-Then the last bicycle went over, and he said, "Oh, no."
+Then the last bicycle went over, and he said, "Oh, no," in quite a different voice.
 
-"What?" said Pascual, from the sofa.
+"What?" said Pascual.
 
 He was already scrolling. It took him a while to find it. It was the fourteenth of November 2020, in Methods.
 
@@ -391,6 +409,8 @@ I won't ask them anything. I promise.
 
 I've just been and read November 2020 again. I expect you know what I'm going to say. You said "muslin", and I'd only said "cardigan". It was right there, and I told you that it was better than my point. I'm so sorry.
 
+Also, and I do realise that this isn't the moment, you're married to A. SPILSBURY??
+
 ---
 
 **Private message**
@@ -403,6 +423,8 @@ You've got it the wrong way round. You told me it would be worth something, mayb
 It was a better point than yours. It was also wrong. They come apart.
 
 I'm not going to be sorry about it at your wedding, and I'd rather you weren't either. Put me next to somebody who argues.
+
+Yes. Since 2018. I did wonder when you'd get to that.
 
 Frances
 
@@ -944,15 +966,15 @@ Kit had kissed him on both cheeks. Joan had shaken his hand. She'd said it had b
 
 And now they were on the steps in the dark, with a taxi ticking over. Hal was asleep on his feet against his mother's side. Alec Spilsbury had four orders of service sticking out of his breast pocket.
 
-"I'd like to keep these," he said. "If you can spare them. I thought I'd write to you about the clustering. I understand there's a message board—"
+"I'd like to keep three of these," he said. "If you can spare them. I thought I'd write to you about the clustering. I understand there's a message board—"
 
 "No," said Frances.
 
-"I was only going to say that I shouldn't dream of it. It's yours. I'll use a stamp." He turned back to Reggie. His face was tired out, and it looked as though somebody had been over it with a cloth. "Thank you. I don't know how to say what for. You asked my wife a good question once, and I've had the use of it ever since. And it's been a lovely party."
+"I was only going to say that I shouldn't dream of it. It's yours." He took out one of the cards and gave it to Reggie. "That one's for you. It's got my email on it, under the puddings." His face was tired out, and it looked as though somebody had been over it with a cloth. "Thank you. I don't know how to say what for. You asked my wife a good question once, and I've had the use of it ever since. And it's been a lovely party."
 
 He held out his hand, and Reggie took it.
 
-It was the same as before, warm and dry. He'd got a perfectly good joke ready, about stamps. And his throat closed.
+It was the same as before, warm and dry. He'd got a perfectly good joke ready, about attachments. And his throat closed.
 
 It came up out of nowhere. It wasn't misery. It was huge, and there wasn't any bottom to it. It was like standing in a doorway with the lights on behind you, and everyone you'd ever loved in the room, and one of them not. His eyes had simply filled up and gone over. He stood there on the steps with his hand in the man's hand, and couldn't have told you a single thing that was wrong.
 
