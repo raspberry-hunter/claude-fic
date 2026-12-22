@@ -532,9 +532,13 @@ She looked at it. The corners had gone soft. There was some fluff on it.
 
 She sat down on the arm of the sofa. She laughed till she had to hold on to it. She was sitting there stark naked in the sun, with her hair coming down, laughing so hard that she was crying, and it went through him like a bell. He thought, very clearly, that he'd wait outside Royston for the rest of his life.
 
-"Go and get a *new* one," said Frances, when she could. "You idiot. Run."
+"Give it here," said Frances, when she could.
 
-He ran. He hit the fourth step so hard that it cracked like a pistol.
+She wiped her eyes on her wrist. She held it up to the window and looked along all four edges. Then she pressed it between her finger and thumb, and waited, and pressed it again.
+
+"It's still got its air in," she said. "It's perfectly all right." She sounded quite moved. "It's been to *Bermondsey*."
+
+"Twice," said Reggie.
 
 ---
 
