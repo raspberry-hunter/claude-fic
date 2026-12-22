@@ -207,13 +207,13 @@ A new series (own code, numbered from 01) set after EXTRA-25l-1 in the l line. I
 
 01-IC Table 1
 
-### 2.14 Active Comparator (27)
+### 2.14 Active Comparator (28)
 
 A separate AU: Frances meets Alec first (Alec takes Hugh's place); Reggie and Hugh are a short, undramatic pair; the board runs with setter and thirdline. Forks into two arms at 09. Arm B (they make it work) was written first.
 
 **Trunk (8):** 01 Charter · 02 Conditional Power · 03 Closed Session · 04 Futility Boundary · 05 Recommendation to Modify · 06 Prespecified · 07 Safety Signal · 08 Masking (all `-AC`)
 
-**Arm A, Frances leaves; Reggie and Frances; Alec and Callum (13):** 09A Protocol Violation · 10A Withdrawal of Consent · 11A Serious Adverse Event · 12A Partial Response · 13A Outcome Assessor · 14A Age-Matched Control · 15A Concordance · 16A Pooled Analysis · 17A Dose Reduction · 18A Multiple Membership · 19A Protocol Amendment · 20A Debriefing · 21A Site Transfer
+**Arm A, Frances leaves; Reggie and Frances; Alec and Callum (14):** 09A Protocol Violation · 10A Withdrawal of Consent · 11A Serious Adverse Event · 12A Partial Response · 13A Outcome Assessor · EXTRA-13A-1-AC Causality Assessment · 14A Age-Matched Control · 15A Concordance · 16A Pooled Analysis · 17A Dose Reduction · 18A Multiple Membership · 19A Protocol Amendment · 20A Debriefing · 21A Site Transfer
 
 **Arm B, Frances and Alec make it work (6):** 09B Emergency Unblinding · 10B Long-Term Follow-Up · 11B Intention to Treat · EXTRA-11B-1-AC Inter-Rater Reliability · 12B Confirmatory Trial · 13B Preference Arm
 
@@ -341,15 +341,15 @@ The main line's file says it's the root, and its "Previously" is empty. The 23-v
 
 ### 3.2 EXTRAs: what kind each one is
 
-"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 37 EXTRAs are (32 at the move, plus EXTRA-17k-0, added 10 December 2026, EXTRA-23-1, added 16 December 2026, EXTRA-29-2, added 17 December 2026, and EXTRA-15k-1-2 and EXTRA-25r-1, added 18 December 2026):
+"EXTRA" has been used for two different things: side pieces (missing scenes, other POVs, companion pieces) and, once, an alternate take. Sorted, all 38 EXTRAs are (32 at the move, plus EXTRA-17k-0, added 10 December 2026, EXTRA-23-1, added 16 December 2026, EXTRA-29-2, added 17 December 2026, EXTRA-15k-1-2 and EXTRA-25r-1, added 18 December 2026, and EXTRA-13A-1-AC, added 21 December 2026):
 
 | kind | Meaning | Files |
 |---|---|---|
-| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 33 files: every EXTRA not listed below |
+| `side` | A missing scene or companion piece on its own line. Read in place, or skipped. | 34 files: every EXTRA not listed below |
 | `continuation` | Part 2 of a side piece. | EXTRA-31-0b (of 31-0), EXTRA-31-3b (of 31-3), EXTRA-15k-1-2 (of EXTRA-15k-1) |
 | `alternate` | A second take on something that already exists. Not read in sequence. | EXTRA-31-1b Late Responder (of EXTRA-31-1 Run-In) |
 
-The side pieces by line: main (19, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); r (EXTRA-25r-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-0, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm B (EXTRA-11B-1-AC).
+The side pieces by line: main (19, in the table in §2.2); c (EXTRA-23c-1); g (EXTRA-23g-1); g2 (EXTRA-23g2-1); i (EXTRA-23i-1); r (EXTRA-25r-1); e (EXTRA-28e-1); j (EXTRA-17j-1); k (EXTRA-15k-1, EXTRA-17k-0, EXTRA-17k-1); l (EXTRA-24l-1, EXTRA-24l-2, EXTRA-25l-1); AC arm A (EXTRA-13A-1-AC); AC arm B (EXTRA-11B-1-AC).
 
 The other real alternates already have their own markers: the `x` files (retired or kept for comparison) and the 23 variants (their own folder).
 

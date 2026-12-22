@@ -4,7 +4,7 @@ line: ac
 book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
-status: open (last written: 21A, 13B)
+status: open (last written: 21A, 13B; EXTRA-13A-1-AC, 21 December 2026)
 ---
 
 # Active Comparator
@@ -47,7 +47,7 @@ Two books (C, 9 December 2026; Line Map §5.10).
 5. 12B-AC Confirmatory Trial
 6. 13B-AC Preference Arm
 
-### Book 2: *AC - Arm A* (70k words; doesn't include the trunk)
+### Book 2: *AC - Arm A* (75k words; doesn't include the trunk)
 
 **Arm A: Frances leaves**
 
@@ -58,14 +58,15 @@ Two books (C, 9 December 2026; Line Map §5.10).
 3. 11A-AC Serious Adverse Event
 4. 12A-AC Partial Response
 5. 13A-AC Outcome Assessor
-6. 14A-AC Age-Matched Control
-7. 15A-AC Concordance
-8. 16A-AC Pooled Analysis
-9. 17A-AC Dose Reduction
-10. 18A-AC Multiple Membership
-11. 19A-AC Protocol Amendment
-12. 20A-AC Debriefing
-13. 21A-AC Site Transfer
+6. EXTRA-13A-1-AC Causality Assessment *(extra · side piece)*
+7. 14A-AC Age-Matched Control
+8. 15A-AC Concordance
+9. 16A-AC Pooled Analysis
+10. 17A-AC Dose Reduction
+11. 18A-AC Multiple Membership
+12. 19A-AC Protocol Amendment
+13. 20A-AC Debriefing
+14. 21A-AC Site Transfer
 
 ## Branches off this line
 
