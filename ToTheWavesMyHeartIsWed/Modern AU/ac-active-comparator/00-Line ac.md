@@ -4,7 +4,7 @@ line: ac
 book_title: AC, Part 1 - Arm B; AC - Arm A
 branches_from: (none: a separate AU)
 branch_point: (own premise; the arms fork at 09)
-status: open (last written: 21A, EXTRA-14B-1-AC; EXTRA-13A-1-AC and EXTRA-10B-1-AC, 21 December 2026)
+status: open (last written: 21A, EXTRA-14B-1-AC, EXTRA-12B-4-AC-alt; EXTRA-13A-1-AC and EXTRA-10B-1-AC, 21 December 2026)
 ---
 
 # Active Comparator
@@ -55,6 +55,10 @@ Two books (C, 9 December 2026; Line Map §5.10).
 13. EXTRA-14B-1-AC File Drawer *(Tia at fifteen; number and kind provisional)*
 
 The Reggie and Pascual pieces (EXTRA-11B-1, 12B-1 to 12B-4, and 14B-1) may be collected as a section of their own, as with the Alec pieces in the main line (Line Map §5.5). Claude proposed it on 22 December 2026 and C liked the plan it was part of; not built yet.
+
+**Not in the book**
+
+- EXTRA-12B-4-AC-alt Add-On Design: *(alternate)* an AU of arm B from 2030, in which Frances and Pascual propose that Alec and Reggie do something about it. Nothing in arm B follows from it.
 
 ### Book 2: *AC - Arm A* (75k words; doesn't include the trunk)
 
