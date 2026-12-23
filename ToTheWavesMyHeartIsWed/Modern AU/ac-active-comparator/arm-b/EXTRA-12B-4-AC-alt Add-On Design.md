@@ -5,7 +5,7 @@ arm: B
 continues: Personal Communication, loosely
 order: EXTRA-12B-4-alt
 status: claude-draft
-placement: April 2030 – May 2031. An AU of arm B, not part of its sequence; nothing before or after it is affected. A café near King's Cross; the house in Chesterton; the terrace in Leytonstone; a hotel off Russell Square; a church tower. POV Frances Pennock (I, VI), Reggie Tar (II), Alec Spilsbury (V), Pascual Pobil (VIII), Clara (IX); found documents (III, IV, VII) with a charter, messages, an invoice, a committee letter and the Degrees of Freedom board
+placement: April 2030 – May 2031. An AU of arm B, not part of its sequence; nothing before or after it is affected. A café near King's Cross; the house in Chesterton; the terrace in Leytonstone; a hotel off Russell Square; a church tower. POV Frances Pennock (I, VI), Reggie Tar (II, V), Alec Spilsbury (V), Pascual Pobil (VIII), Clara (IX); found documents (III, IV, VII) with a charter, messages, an invoice and the Degrees of Freedom board
 summary: In an add-on trial nobody has to give up the treatment they're already on. Everyone carries on with what's been working, at the full dose, and the new one is given as well. It's the design you use when the standard treatment is too good to take away from anybody. You still need a committee. It should be made up of people who've got nothing to gain from the result, and who would quite like their evenings back.
 line: ac-b
 kind: alternate
@@ -476,6 +476,10 @@ I've been in that room, Pascual. I sat on a committee in it in 2015. It's where 
 
 I've asked mine. He says he did think it was funny there wasn't a bed. He thought that Alec was being TACTFUL
 
+**Frances** 08:17
+
+I asked if he'd like me to change it. He thought about it, and he said that it's got a very good flip chart.
+
 *Wed 12 June 2030*
 
 **Frances** 21:30
@@ -502,7 +506,7 @@ I wasn't letting go. She was right every time.
 
 I've got no skin on my hands. I'm so happy.
 
-*Thu 20 June 2030*
+*Thu 13 June 2030*
 
 **Pascual** 23:55
 
@@ -512,75 +516,131 @@ If you say missing data I'm going to scream
 
 Sensitivity analysis.
 
----
+**Pascual** 23:56
 
-> **To:** Dr A. Spilsbury; Dr R. Tar
->
-> **From:** The Data Monitoring Committee
->
-> **Date:** 23 June 2030
->
-> Dear both,
->
-> The Committee met on Sunday, by telephone, to review the data to date. It notes the following.
->
-> 1. Six Thursdays have now been completed. Recruitment and retention are excellent. Adherence to standard care is very good, and in one household is described as "UP".
->
-> 2. The Committee has been unblinded to the primary outcome, because Pascual asked. There have been no events. The Committee had not been expecting no events.
->
-> 3. The Committee has considered whether there's a fault in the intervention, or in its delivery. It's seen the invoice. It believes that the intervention hasn't been delivered.
->
-> 4. The Committee wishes to be clear that no events is a perfectly good result. If what the participants would like is to sit in the Bedford Room on Thursdays and do statistics, then the Committee is delighted for them, and will stop buying candles. Nobody has to do anything. But the Committee has lived with both participants for some time. It has noticed that when either of them is frightened of something, he does an extremely good piece of work on something else.
->
-> The Committee therefore recommends that the trial continue. It has taken the liberty of ringing the hotel, where it spoke to a very nice woman called Denise. She said that she *had* wondered. For this Thursday there are two bookings in Dr Spilsbury's name. One is for the Bedford Room, as usual. The other is for Room 214, and it hasn't got a flip chart. Either would be quite all right, and the Committee won't ask which until it's told.
->
-> Yours sincerely,
->
-> F. Pennock
->
-> P. Pobil *(TAKE THE BED)*
+I'm ringing that hotel
 
 ---
 
 ## V.
 
-"It's got a bed in it, this one," said Denise kindly, and gave him the key.
+They'd started out on opposite sides of the table.
 
-It had. It had very little else. There were two lamps, and a chair, and a kettle on a tray, and a window with a plane tree in it. Alec had hung up his coat, and then Reggie's coat, and then moved Reggie's coat along slightly. After that there'd been nothing left to do.
+That was the first week. By the second they were on the same side, because of the flip chart. By the third Alec had taken his tie off, and Reggie had taken off his shoes. In the fourth week he'd shut his eyes for a second, during a sum, and when he opened them he was on Alec's shoulder and it was twenty minutes later. Alec had gone on with the sum. He'd done it left-handed, so as not to wake him.
 
-They stood on either side of the bed and looked at it. It might have been a patient.
+Nobody had said anything about it. It was only that you'd be reading the same page, and it was easier if your arms were touching. Reggie had never been so happy in a meeting room. He thought it might be the biscuits.
 
-"There's nothing to write on," said Reggie.
+And now it was the sixth week, and he was sitting on the conference table, in his socks, with a green marker, and he was *right*.
 
-"No."
+"It's the refusals!" he said. "It's not missing at all, it's the *answer*! They're telling you, they're only telling you by not telling you—"
 
-"I think that's what she meant, about when we're frightened of something."
+"So you'd put them in the model." Alec had come round to look. He was standing against the edge of the table, in his shirtsleeves, with his hair on end. "You'd put them in as an *outcome*. Oh, that's—"
 
-"That was Frances," said Alec. "Paragraph four. She'd have done it in one draft." He straightened the lamp. "Are you?"
+"—and it buys you eleven per cent—"
 
-"I'm *terrified*. Are you?"
+"—it's more than that, it's nearer *fifteen*—"
 
-"Yes. I've been trying to think why. I believe that I'm afraid of being bad at it, and of being good at it. I'm not certain which is worse."
+"*Fifteen!*" shouted Reggie.
 
-It made Reggie laugh, and that helped. He'd come in his ironed shirt. He'd done the buttons up wrong, by one, all the way down, and there was a small triangle of skin at the bottom of his throat that oughtn't to have been showing. Alec had been acquainted with that place for four years. He could have drawn it. At a certain point in any argument Reggie would put his head back to look for the answer on the ceiling, and there it was. For four years Alec had looked at the ceiling as well, out of courtesy.
+"You've got green on your face," said Alec. He was laughing. "No. There. Hold still," and he licked his thumb, and wiped it.
+
+He'd done it before he'd thought. You could see that. He'd got two children. He'd got his thumb on Reggie's cheekbone, and his hand round the side of his face, and he'd stopped laughing.
+
+So had Reggie. It was very quiet. He could hear the urn.
+
+He never could decide, afterwards, who it was. There wasn't a gap to put it in. There was Alec's face, about six inches off, looking as if he'd just been told something wonderful, and then there wasn't any six inches.
+
+*Oh*, he thought, *hello*.
+
+He'd supposed that it would be careful. He'd thought they'd have a discussion. It was like going to lean on a door and finding that it was open. Alec's mouth was hot, and he tasted of custard creams, and he wasn't being careful at *all*. He'd got one hand in Reggie's hair, and the other flat on the small of his back, and he pulled him right up to the edge of the table as though he weighed nothing. Reggie said something. It wasn't a word. He'd got his knees on either side of him, and his arms round his neck. He'd still got hold of the pen, and no idea where one put it. He'd think, *well, that's as much as there is*, and then there'd be another lot. It kept on coming, from the other direction, like somebody else's handwriting in the margin. *Yes. And this. And this.*
+
+He waited for the thing that would stop them. There was always a thing. He went and looked for it, in so far as he could look for anything, with Alec's teeth just under his ear. And it wasn't there. They'd *signed* something. There was a man in Leytonstone at this moment who'd be absolutely furious if he stopped.
+
+He started to laugh, and Alec felt it, and lifted his head. He was scarlet. His eyes were nearly black. He looked like someone who'd been dug out of a hedge.
+
+"What?" he said. "Is it all right? Are you—"
+
+"We're *allowed*," said Reggie.
+
+He watched it go across Alec's face, all the way, like the sun coming over a field.
+
+"Good God," said Alec. "So we are," and he kissed him again, slowly this time, as though he'd just found out how much of it there was. Reggie had put his hand in the biscuits. He didn't care. He got hold of the collar of that very blue shirt, and undid the top button, and then he undid the next one, and Alec said his name, right down in his chest, in a voice that Reggie had never heard. He'd have given him the whole fifteen per cent for it.
+
+It was some time before either of them said anything that you could have minuted.
+
+"Paragraph four," said Alec into his neck.
+
+"What?"
+
+"Same day. For anything new."
+
+"Is it *new*?" said Reggie. "It feels as if— Oh, all *right*. Where's my phone? You're standing on it."
+
+They did it side by side, sitting on the table, with their shoulders jammed together. Reggie couldn't hit the keys.
+
+> **Alec** 20:41
+>
+> I've kissed Reggie. Or he's kissed me. We can't establish the order. I'm very happy. I wanted you to know straight away.
+
+> **Frances** 20:42
+>
+> At LAST.
+
+> **Frances** 20:43
+>
+> I'm happy too. I've just checked. Go away.
+
+> **Reggie** 20:41
+>
+> PASC WE KISESD
+
+> **Pascual** 20:41
+>
+> KISESD!!!!!!
+
+> **Pascual** 20:42
+>
+> ARE YOU IN THE MEETING ROOM
+
+> **Pascual** 20:42
+>
+> Go to the desk. Ask for DENISE. I rang her last WEEK. It's 214, it's paid for. TAKE THE BED
+
+They read it together. Alec's ears had gone the colour of the fire extinguisher.
+
+"She'll have *known*," he said. "She brought us shortbread."
+
+"Do you want to?" said Reggie. "You can say no. I'd be just as happy on the table. I'd be happy in the *car park*."
+
+Alec looked at the flip chart, with *REFUSALS = OUTCOME!!* on it in green, underlined three times. He looked at it with real love. Then he put the cap on the pen.
+
+"It'll keep," he said, and held out his hand.
+
+---
+
+"It's got a bed in it, this one," said Denise kindly, and gave them the key. She didn't look at anybody's buttons.
+
+It was a small lift, and very slow. Alec had stood in it once before, in 2015, next to a statistician, and had looked very hard at the doors. He told Reggie about it.
+
+"What did you *do*?"
+
+"Nothing whatever. I talked to her about the spending function."
+
+"That's the most romantic thing I've ever heard," said Reggie, and kissed him as far as the second floor.
+
+It had a bed. It had very little else. There were two lamps, and a chair, and a kettle on a tray, and a window with a plane tree in it. There was nothing to write on. Alec noticed that he'd looked.
+
+He bolted the door. When he turned round, Reggie was standing in the middle of the carpet in his socks, with his shoes in his hand, and he'd gone suddenly shy. His ironed shirt was done up wrong, by one, all the way down. It had been like that since he arrived. There was a small triangle of skin at the bottom of his throat that oughtn't to have been showing. Alec had been acquainted with that place for four years. He could have drawn it. At a certain point in any argument Reggie would put his head back to look for the answer on the ceiling, and there it was. For four years Alec had looked at the ceiling as well, out of courtesy.
 
 He didn't now. It took him a moment to realise that he needn't.
 
-"May I ask you something?" he said. "You can say no. You can say, *ask me next week*. We've got the other room. I'd be very happy in the other room."
+"May I?" he said.
 
-"Who's asking?" said Reggie.
+"May you *what*?" said Reggie, and then he saw where he was looking, and the colour came up his neck to meet it. "Oh. Yes. *Please*."
 
-"I am. I should like to kiss you. I've wanted to since the puddings. I'd like you to know that I'm not carrying out a recommendation."
+Alec crossed the carpet, and put his mouth there.
 
-Reggie had stopped laughing. He'd gone rather pink, and his eyes had got very bright behind the glasses.
-
-"Yes," he said. "Yes. Please. I thought you'd never— I'll come round. No, you come round. No, stay there, I'm coming *round*—"
-
-They met at the bottom corner, where there was no room to stand.
-
-He was shorter than one expected. One forgot, because of the noise. Alec put a hand along the side of his jaw, and felt it move, because he was still talking, he was saying something about the corner of the bed. Then he wasn't. His mouth was warm, and tasted of the hotel's peppermints. He held perfectly still for about a second. It was the only time that Alec had ever known him do it. And then he made a sound in his throat, and got both hands into Alec's shirt, and kissed him back as though somebody had finally let him speak.
-
-It wasn't in the least like being bad at it. Alec had thought that he'd be careful. He'd been a careful man all his life, and he'd got a whole evening of it planned. It went in about the time it takes to drop a glass. He'd got his hand in that ridiculous hair. He'd got his mouth on the place at the bottom of the throat, and he could feel the breath go in under it, and Reggie said "Oh, *God*," quite reverently, and then "Alec. *Alec*," as if he'd been trying to remember the name of something and it had just come to him. They'd sat down. It was either that or fall. He thought, *I'm forty-nine*. He thought, *This is Thursday*. He was so happy that it alarmed him.
+He felt the breath go in under it. He heard the shoes drop, one and then the other. "Oh, *God*," said Reggie, quite reverently, and then "Alec. *Alec*," as if he'd been trying to remember the name of something and it had just come to him. He'd got both hands into the back of the blue shirt, and was holding on. Alec had been a careful man all his life. He'd gone about with one hand on the rail. He undid the buttons that were wrong, and there were a good many of them, and Reggie talked through the first three and then stopped being able to. They'd sat down. It was either that or fall. He thought, *I'm forty-nine*. He thought, *This is Thursday*. He was so happy that it alarmed him.
 
 And from nowhere in particular he thought of Frances. She'd come out to the gate that morning with a sandwich in greaseproof paper, because she'd said that they'd forget to eat. She'd had plasters on both hands. She'd done up his top button for him, and looked at it, and undone it again, and gone in. It came up through the middle of everything else, the way it always had. He'd got nothing to put in front of it, so he let it come.
 
@@ -616,7 +676,11 @@ It was a pleasure to watch it go in. He'd been told about it, but he'd never bee
 
 "I'd been looking forward to you since April," said Alec.
 
-"I've got a *sense*," said Reggie. "I've got an extra— I've been in the wrong end of the *study*! Alec! I'm a *case*! I've been co-applicant for four years on a thing I've *got*! Does it go up with— Is it quicker on the face? It's quicker on the face. You'd want to do the hand first, and then the— Have you got a pen?"
+"And on the *table*? Just now? There were two lots! I thought it was only that I liked it twice as much as anybody!"
+
+"I should think that one of them was mine," said Alec. "I'm so sorry."
+
+"*Don't* be sorry! I've got a *sense*!" said Reggie. "I've got an extra— I've been in the wrong end of the *study*! Alec! I'm a *case*! I've been co-applicant for four years on a thing I've *got*! Does it go up with— Is it quicker on the face? It's quicker on the face. You'd want to do the hand first, and then the— Have you got a pen?"
 
 "I've got two."
 
@@ -640,27 +704,35 @@ Alec looked at him. *Twice*, he thought. That made it twice.
 
 They sat on the edge of the bed, side by side, with their telephones.
 
-> **Alec** 19:52
+> **Alec** 21:24
+>
+> Something else new.
+
+> **Frances** 21:24
+>
+> Already?
+
+> **Alec** 21:26
 >
 > Reggie's sensitive, to me. Weakly, but it's quite real. Neither of us had any idea. Found out six minutes ago. He got you, by accident. It was the sandwich. I wanted you to have it straight away.
 
-> **Frances** 19:54
+> **Frances** 21:28
 >
 > Is he all right?
 
-> **Alec** 19:54
+> **Alec** 21:28
 >
 > He's delighted. He's laughing.
 
-> **Frances** 19:55
+> **Frances** 21:29
 >
 > Are you?
 
-> **Alec** 19:55
+> **Alec** 21:29
 >
 > Yes. Very.
 
-> **Frances** 19:58
+> **Frances** 21:32
 >
 > Then put the phone down, you idiot. Tell me properly when you're home.
 
@@ -694,9 +766,15 @@ She looked at his collar. She looked at both his cuffs, and at his hands.
 
 "You've got no ink on you," said Frances.
 
-"No," said Alec.
+"No," said Alec, and he turned round to hang up his coat.
 
-He'd gone red right down into his shirt. He looked exhausted, and about nineteen. And he looked straight at her, and there wasn't a thing in his face that he was holding down. She waited to see whether it would hurt. It did, a little, in the way that her hands did.
+There was a green line up the back of his shirt. It was a good thick one. It started at the waist, and it wandered a bit in the middle, and it went all the way to the collar.
+
+"You couldn't have done that by yourself," said Frances.
+
+"Done what?" He tried to see over his own shoulder. She watched him work out what it was, and when it must have been. He went red right down into the shirt.
+
+He looked exhausted, and about nineteen. And he looked straight at her, and there wasn't a thing in his face that he was holding down. She waited to see whether it would hurt. It did, a little, in the way that her hands did.
 
 "Good," she said. She meant it. "I'm glad. Sit down. There's tea."
 
@@ -716,11 +794,11 @@ Frances found that she couldn't see the clue she'd been looking at.
 
 "Reggie said that it was like the kitchen light," he said. "When you come home. He'd got it from about a second and a half of you and a sandwich. He laughed out loud. I thought that you might like an independent rater."
 
-"Don't," said Frances. She'd got her face in his shoulder. He smelled of peppermint, and hotel soap, and himself. "You're not to use him as a thermometer. Neither am I. I'd be at it every week. Put it in the charter."
+"Don't," said Frances. She'd got her face in his shoulder. He smelled of hotel soap, and custard creams, and himself. "You're not to use him as a thermometer. Neither am I. I'd be at it every week. Put it in the charter."
 
 "What shall I put?"
 
-"*Reggie isn't a thermometer.*" She wiped her nose on his collar, as it hadn't got ink on it. "Now ask me what I did."
+"*Reggie isn't a thermometer.*" She wiped her nose on the front of his collar, which was clean. "Now ask me what I did."
 
 "What did you do?"
 
@@ -731,6 +809,40 @@ He'd drawn the gas bill towards him. She saw his eyes start to go down it, and t
 "Would you like me to look at it?" he said. "Or would you like me to listen?"
 
 "Oh, *well* done," said Frances. She kissed him. It was one o'clock in the morning, and he'd been up since five. "Listen. And then come to bed. It's Friday, and you're mine till Thursday."
+
+---
+
+*Fri 21 June 2030*
+
+**Frances** 08:10
+
+He's got a green line right up the back of his shirt. It goes from the waist to the collar.
+
+**Pascual** 08:11
+
+How did he get it THERE
+
+**Frances** 08:11
+
+Quite.
+
+*Thu 27 June 2030*
+
+**Pascual** 23:49
+
+WELL???
+
+**Frances** 23:51
+
+Power calculation.
+
+**Pascual** 23:51
+
+They've got a BED
+
+**Frances** 23:52
+
+He says that it's very good to spread the papers out on.
 
 ---
 
