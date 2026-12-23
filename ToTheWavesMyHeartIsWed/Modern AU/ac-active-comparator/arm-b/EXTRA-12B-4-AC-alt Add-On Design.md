@@ -568,43 +568,19 @@ He watched it go across Alec's face, all the way, like the sun coming over a fie
 
 It was some time before either of them said anything that you could have minuted.
 
-"Paragraph four," said Alec into his neck.
+"I've got an envelope," said Reggie into his hair.
 
 "What?"
 
-"Same day. For anything new."
+"In my bag. Pasc gave me it on the doorstep. He said that it was sealed, and I wasn't to open it until I'd stopped talking."
 
-"Is it *new*?" said Reggie. "It feels as if— Oh, all *right*. Where's my phone? You're standing on it."
+They opened it side by side, sitting on the table, with their shoulders jammed together. It took both of them. Their hands weren't much use. It was a sheet off the pad on the fridge, with a picture of a lemon on it.
 
-They did it side by side, sitting on the table, with their shoulders jammed together. Reggie couldn't hit the keys.
-
-> **Alec** 20:41
+> *Go to the desk. Ask for DENISE. It's 214, it's paid for.*
 >
-> I've kissed Reggie. Or he's kissed me. We can't establish the order. I'm very happy. I wanted you to know straight away.
-
-> **Frances** 20:42
+> *You don't HAVE to*
 >
-> At LAST.
-
-> **Frances** 20:43
->
-> I'm happy too. I've just checked. Go away.
-
-> **Reggie** 20:41
->
-> PASC WE KISESD
-
-> **Pascual** 20:41
->
-> KISESD!!!!!!
-
-> **Pascual** 20:42
->
-> ARE YOU IN THE MEETING ROOM
-
-> **Pascual** 20:42
->
-> Go to the desk. Ask for DENISE. I rang her last WEEK. It's 214, it's paid for. TAKE THE BED
+> *TAKE THE BED*
 
 They read it together. Alec's ears had gone the colour of the fire extinguisher.
 
@@ -706,15 +682,15 @@ They sat on the edge of the bed, side by side, with their telephones.
 
 > **Alec** 21:24
 >
-> Something else new.
+> There are two new things. The first is that I've kissed Reggie, or he's kissed me. We can't establish the order.
 
 > **Frances** 21:24
 >
-> Already?
+> At LAST.
 
 > **Alec** 21:26
 >
-> Reggie's sensitive, to me. Weakly, but it's quite real. Neither of us had any idea. Found out six minutes ago. He got you, by accident. It was the sandwich. I wanted you to have it straight away.
+> The second is that he's sensitive, to me. Weakly, but it's quite real. Neither of us had any idea. Found out six minutes ago. He got you, by accident. It was the sandwich. I wanted you to have it straight away.
 
 > **Frances** 21:28
 >
@@ -738,7 +714,7 @@ They sat on the edge of the bed, side by side, with their telephones.
 
 "What did Pascual say?" said Alec.
 
-Reggie showed him. It said *I KNEW IT*, and then *I didn't know it*, and then *ARE YOU IN THE BED*.
+Reggie showed him. He'd put *PASC WE KISESD AND IM SENSITIVE*. Underneath it said *KISESD!!!!!!*, and then *I KNEW IT*, and then *I didn't know the second one*, and then *ARE YOU IN THE BED*.
 
 Alec turned off the lamp that didn't work very well, and left the other on. There was still some light in the plane tree. When he turned round, Reggie had taken his glasses off, and was holding them, as if he couldn't think where people put them.
 
